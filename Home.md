@@ -1,10 +1,5 @@
 # Table of Contents
 
-* [Quickstart: Analysis with OpenCRAVAT](./Quickstart-(Installation-and-Analysis))
-  * [Installing Core](./Quickstart-(Installation-and-Analysis)#installing-core)
-  * [Installing Base Components](./Quickstart-(Installation-and-Analysis)#installing-base-components)
-  * [Installing Annotators](./Quickstart-(Installation-and-Analysis)#installing-annotators)
-  * [Running-Analysis](./Quickstart-(Installation-and-Analysis)#running-analysis)
 * [Tutorial: Writing an Annotator](./Tutorial-(Writing-an-Annotator))
   * [Locating the Modules Directory](./Tutorial-(Writing-an-Annotator)#locating-the-modules-directory)
   * [Starting from the Template](./Tutorial-(Writing-an-Annotator)#starting-from-the-template)
