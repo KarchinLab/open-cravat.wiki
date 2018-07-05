@@ -12,7 +12,7 @@ Id, Chromosome, Position, Strand, Reference-Base, Alternate-Base, Sample. The ta
 | Chromosome | The chomosome, prefixed with `'chr'`. | `'chr22'`, `'chrX'`|
 | Position | The numerical position of the nucleotide along the chromosome transcript. | 112501307, 1804372 |
 | Strand | The strand the variant is on. Either `'+'` or `'-'`. | `'+'`, `'-'` |
-| Reference-Base | The reference nucleotide, or a `'-'` for an insertion. | `'G'`, `'AG'`, `'TTCC'` |
+| Reference-Base | The reference nucleotide, or a `'-'` for an insertion. | `'G'`, `'AG'`, `'TTCC'`,`'-'` |
 | Alternate-Base | The alternate nucleotide, or `'-'` for a deletion.| `'A'`, `'TTC'`, `'-'` |
 | Sample | The sample identifier. | `'s1'`, `'s25'` |
 
@@ -96,10 +96,10 @@ Deletions are written with an ref of the bases to be deleted, and an alt of '-'.
 1  chr1    1234    A   -
 ```
 
-Insertions are written with an ref of '-' and an alt of '-'.
+Insertions are written with an ref of '-' and an alt of the bases to be inserted.
 
 ```text
-1  chr1    1234    A   -
+1  chr1    1234    -   A
 ```
 
 ## crx
