@@ -57,7 +57,7 @@ For example: `cravat-admin install clinvar`
 
 Depending on the size of the data for the annotator, it may take some time to download and install.
 
-####Running Analysis
+#### Running Analysis
 
 To run your analysis you then can just type:
 
