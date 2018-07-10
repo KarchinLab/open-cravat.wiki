@@ -66,31 +66,17 @@ To run your analysis you then can just type:
 This command has lots of command line options you can see by typing cravat –h. By default, it will create text, excel, and sqlite output in the current directoy and will run all of the installed annotators. Command line options can be used to select specific output or to run a subset of the installed annotators.
 
 
-# Table of Contents
+## Open-CRAVAT Documentation Pages
+
+* [1. Installation Instructions](./1.-Installation-Instructions)
+* [2. Running cravat](./2.-Running-cravat)
+* [3. Results](./3.-Results)
+
+## Method Developers 
+
+For variant interpretation methods developers, the following pages describe how to package your method as an open-cravat annotation module and how to publish it to make it available to all open-cravat users.
 
 * [Tutorial: Writing an Annotator](./Tutorial-(Writing-an-Annotator))
-  * [Locating the Modules Directory](./Tutorial-(Writing-an-Annotator)#locating-the-modules-directory)
-  * [Starting from the Template](./Tutorial-(Writing-an-Annotator)#starting-from-the-template)
-  * [Establishing Inputs and Outputs](./Tutorial-(Writing-an-Annotator)#establishing-inputs-and-outputs)
-  * [Adding the Data](./Tutorial-(Writing-an-Annotator)#adding-the-data)
-  * [Adding the Code](./Tutorial-(Writing-an-Annotator)#adding-the-code)
-    * [The `setup` method](./Tutorial-(Writing-an-Annotator)#setup)
-    * [The `annotate` method](./Tutorial-(Writing-an-Annotator)#annotate)
-    * [The `cleanup` method](./Tutorial-(Writing-an-Annotator)#cleanup)
 * [Annotator Reference](./Annotator-Reference)
-  * [`annotator.md`](./Annotator-Reference#annotatormd)
-  * [`annotator.yml`](./Annotator-Reference#annotatoryml)
-    * [Properties](./Annotator-Reference#properties)
-    * [Output Columns](./Annotator-Reference#output-columns)
-  * [`annotator.py`](./Annotator-Reference#annotatorpy)
-    * [`setup`](./Annotator-Reference#setup)
-    * [`annotate`](./Annotator-Reference#annotate)
-    * [`cleanup`](./Annotator-Reference#cleanup)
-  * [`data`](./Annotator-Reference#data)
 * [File Formats](./File-Formats)
-  * [Input Files](./File-Formats#input-files)
-  * [Internal Files](./File-Formats#internal-files)
-  * [Output Files](./File-Formats#output-files)
 * [Publishing an Annotator](./Publishing-an-Annotator)
-  * [Creating an Account](./Publishing-an-Annotator#creating-an-account)
-  * [Publishing](./Publishing-an-Annotator#publishing)
