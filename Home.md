@@ -12,7 +12,7 @@ Please cite:
 
 ## Overview
 
-![CRAVAT_Overview](https://github.com/KarchinLab/open-cravat/wiki/figures/OpenCRAVAT_Overview.png)
+![CRAVAT_Overview](figures/OpenCRAVAT_Overview.png)
 
 Open-CRAVAT is a modular python package that is available in the pip [PyPI repository](https://pypi.org/project/CRAVAT/).  It takes a file of genomic variants as input. The most common input format is a VCF file but other formats are supported. The Open-CRAVAT package includes 3 programs: 
 * **cravat** runs variant analysis
@@ -23,7 +23,7 @@ The type of analysis performed by cravat is dependent on which annotators have b
 
 ## Open-CRAVAT Processing
 
-![CRAVAT_Components](https://github.com/KarchinLab/open-cravat/wiki/figures/OpenCRAVAT_Components.png)
+![CRAVAT_Components](figures/OpenCRAVAT_Components.png)
 
 When the cravat program is run, it will execute a series of modules required for variant analysis.  First, the appropriate converter will be run to parse the input variant file.  Next, a mapper module will determine the transcripts and associated genes affected by each variant including protein impact.  Then cravat runs all of the requested/installed annotation modules and after all annotation is complete, an aggregator program collects and collates the results into a SQLite database.  Finally, reporter modules are run to produce the requested format of results.    
   
