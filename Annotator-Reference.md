@@ -32,7 +32,7 @@ The YAML file defines the input and output interfaces between an annotator and t
 | `input_format`   |          |                      | The input file type. Accepted values are `.crv`, `.crx`, and `.crg`. When omitted, the default is `.crv`. |
 | `output_columns` | X        | X                    | A list of the output columns from the annotator. See [Output Columns](#output-columns) sub-section for more details. |
 | `description`    |          | X                    | A short description of the module's purpose and use. |
-| `developer`      |          | X                    | The developer (likely specified as an email address). |
+| `developer`      |          | X                    | Information about the developer. Subkeys: name, email, organization, website, citation. |
 
 ### Output Columns
 
