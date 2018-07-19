@@ -13,6 +13,7 @@ Upon creating an account, a confirmation email is sent to the user. The email co
 Once an account has been created and verified, publish a cravat module with:
 
 ```
-cravat-admin publish -u user@host.com -p pw1234 -d module_name
+cravat-admin publish -u user@host.com -p pw1234 -d|c module_name
 ```
+The option -d and -c are mutually exclusive and one of them is mandatory. If your module has data (under your_module/data folder), -d option should be given. If no data, then -c option should be used.
 
