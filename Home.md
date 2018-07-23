@@ -31,11 +31,11 @@ When the cravat program is run, it will execute a series of modules required for
 
 To install open CRAVAT you need [Python 3.5 or newer](www.python.org). There are two steps in installing Open-CRAVAT, installing Open-CRAVAT pip package and installing the base components of Open-CRAVAT which are essential in the operation of Open-CRAVAT.
 
-#### 1) Install Python Package
+#### Install Python Package
 
 `pip install cravat`
 
-#### 2) Install Base Components
+#### Install Base Components
 
 `cravat-admin install-base`
 
@@ -73,7 +73,7 @@ For example: `cravat-admin install clinvar`
 
 Depending on the size of the data for the annotator, it may take some time to download and install.
 
-#### Running Analysis
+#### Run Analysis
 
 To run your analysis you then can just type:
 
