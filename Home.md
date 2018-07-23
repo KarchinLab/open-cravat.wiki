@@ -29,21 +29,37 @@ When the cravat program is run, it will execute a series of modules required for
   
 ## Quick Start
 
-To install open CRAVAT you need Python 3.5 or newer.
+To install open CRAVAT you need [Python 3.5 or newer](www.python.org). There are two steps in installing Open-CRAVAT, installing Open-CRAVAT pip package and installing the base components of Open-CRAVAT which are essential in the operation of Open-CRAVAT.
 
-#### Install Python Package
+#### 1) Install Python Package
 
 `pip install cravat`
 
-#### Install Base Components
-
-Then you need some base components. One is big so will take ~15 minutes to install.
+#### 2) Install Base Components
 
 `cravat-admin install-base`
 
+One of them, hg38 gene mapper, can take ~15 minutes to install.
+
+#### Test Run
+
+Open-CRAVAT is now ready to use. With the base components installed, Open-CRAVAT can annotate variants with genes and sequence ontology. If you want more annotation, you can pick and choose annotation modules and use them, as shown in "Install Annotators" section.
+
+If you want, you can test if open-cravat is working properly using a built-in test input. Make the test input file with
+
+`cravat-admin make-example-input .`
+
+which will create example_input.tsv in the current working directory. If you want to create the file in another directory, replace "." with the path to the directory.
+
+Then, run Open-CRAVAT analysis on the test input file with
+
+`cravat example_input.tsv`
+
+If example_input.tsv is not in the current working directory, use the full path to example_input.tsv instead of just "example_input.tsv". The run will create a bunch of files, all with the prefix "example_input.tsv.". The final result file is example_input.tsv.xlsx which can be opened with Excel.
+
 #### Install Annotators
 
-Then you can search for annotators to install with the command
+You can search for annotators to install with the command
 
 `cravat-admin ls –a`
 
