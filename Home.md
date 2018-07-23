@@ -92,7 +92,7 @@ This command has lots of command line options you can see by typing cravat –h.
 
 For variant interpretation methods developers, the following pages describe how to package your method as an open-cravat annotation module and how to publish it to make it available to all open-cravat users.
 
-* [Tutorial: Writing an Annotator](./Tutorial-(Writing-an-Annotator))
+* [Tutorial: Writing an Annotator](./4.-Developer-Tutorial-(Annotators))
 * [Annotator Reference](./Annotator-Reference)
 * [File Formats](./File-Formats)
 * [Publishing an Annotator](./Publishing-an-Annotator)
