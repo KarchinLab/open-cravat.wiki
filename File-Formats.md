@@ -123,6 +123,53 @@ crx files (.crx) are an e**x**tended version of .crv files. They describe varian
 2   chr7    140834746   A   T   BRAF    ENST00000288602.10  {"BRAF":[["P15056","S123T","MIS","ENST00000288602.10","T367A"]]}
 ```
 
+#### All Mappings
+The all mappings column contains a json object describing the genes, transcripts, and proteins that a variant affected. It has the following format,
+
+```JSON
+{
+  "gene": [
+    [
+      "protein 1",
+      "amino acid change 1",
+      "sequence ontology 1",
+      "transcript 1",
+      "rna change 1"
+    ],
+    [
+      "protein 2",
+      "amino acid change 2",
+      "sequence ontology 2",
+      "transcript 2",
+      "rna change 2"
+    ]
+  ]
+}
+```
+
+Sequence ontologies are written with three letter abbreviations.
+
+| **Abbv** | **Sequence Ontology** |
+| :-: | :-: |
+| 2KD | 2 Kb downstream from gene |
+| 2KU | 2 Kb upstream from gene |
+| UT3 | In the 3' UTR |
+| UT5 | In the 5' UTR |
+| INT | In an intron |
+| UNK | Unknown sequence ontology |
+| SYN | Synonomous |
+| MIS | Missense |
+| CSS | Complex substitution |
+| IDV | Inframe deletion |
+| IIV | Inframe insertion |
+| STL | Stoploss |
+| SPL | Splice site affected |
+| STG | Stopgain |
+| FD2 | 2 base frameshift deletion |
+| FD1 | 1 base frameshift deletion |
+| FI2 | 2 base frameshift insertion |
+| FI1 | 1 base frameshift insertion |
+
 ## Output Files
 
 Every run of a CRAVAT annotator will produce three files: an output file, a log file, and an error file. These files will be constructed from the name of the input file and the name of the annotator, and will be suffixed with the extensions `.var`, `.log`, and `.err` respectively.
