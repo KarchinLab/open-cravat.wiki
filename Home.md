@@ -33,7 +33,7 @@ To install open CRAVAT you need [Python 3.5 or newer](www.python.org). There are
 
 #### Install Python Package
 
-`pip install cravat`
+`pip install open-cravat`
 
 #### Install Base Components
 
