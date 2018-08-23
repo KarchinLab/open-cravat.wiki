@@ -53,7 +53,7 @@ which will create example_input.tsv in the current working directory. If you wan
 
 Then, run Open-CRAVAT analysis on the test input file with
 
-`cravat example_input.tsv`
+`cravat ./example_input.tsv`
 
 If example_input.tsv is not in the current working directory, use the full path to example_input.tsv instead of just "example_input.tsv". The run will create a bunch of files, all with the prefix "example_input.tsv.". The final result file is example_input.tsv.xlsx which can be opened with Excel.
 
