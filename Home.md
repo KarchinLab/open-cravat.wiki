@@ -82,7 +82,7 @@ This command has various command line options you can see by typing cravat –h.
 
 ## Method Developers 
 
-For variant interpretation methods developers, the following pages describe how to package your method as an Open-CRAVAT annotation module and how to publish it to make it available to all open-cravat users.
+For variant interpretation methods developers, the following pages describe how to package your method as an Open-CRAVAT annotation module and how to publish it to make it available to all Open-CRAVAT users.
 
 * [Tutorial: Writing an Annotator](./4.-Developer-Tutorial-(Annotators))
 * [Annotator Reference](./Annotator-Reference)
