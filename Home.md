@@ -54,7 +54,7 @@ As of 9/24/2018, openCRAVAT has the following annotators available, with more on
   
 ## Quick Start
 
-To install open CRAVAT you need [Python 3.5 or newer](www.python.org). There are two steps in installing Open-CRAVAT, installing Open-CRAVAT pip package and installing the base components of Open-CRAVAT which are essential in the operation of Open-CRAVAT.
+To install Open-CRAVAT you need [Python 3.5 or newer](www.python.org). There are two steps in installing Open-CRAVAT, installing Open-CRAVAT pip package and installing the base components of Open-CRAVAT which are essential in the operation of Open-CRAVAT.
 
 #### Install Python Package
 
@@ -70,7 +70,7 @@ One of them, hg38 gene mapper, can take ~15 minutes to install.
 
 Open-CRAVAT is now ready to use. With the base components installed, Open-CRAVAT can annotate variants with genes and sequence ontology. If you want more annotation, you can pick and choose annotation modules and use them, as shown in "Install Annotators" section.
 
-If you want, you can test if open-cravat is working properly using a built-in test input. Make the test input file with
+If you want, you can test if Open-CRAVAT is working properly using a built-in test input. Make the test input file with
 
 `cravat-admin make-example-input .`
 
@@ -104,7 +104,7 @@ To run your analysis you then can just type:
 
 `cravat <input file>`
 
-This command has lots of command line options you can see by typing cravat –h. By default, it will create text, excel, and sqlite output in the current directoy and will run all of the installed annotators. Command line options can be used to select specific output or to run a subset of the installed annotators.
+This command has various command line options you can see by typing cravat –h. By default, it will create text, excel, and SQLite output in the current directory and will run all of the installed annotators. Command line options can be used to select specific output or to run a subset of the installed annotators.
 
 
 ## Open-CRAVAT Documentation Pages
@@ -115,7 +115,7 @@ This command has lots of command line options you can see by typing cravat –h.
 
 ## Method Developers 
 
-For variant interpretation methods developers, the following pages describe how to package your method as an open-cravat annotation module and how to publish it to make it available to all open-cravat users.
+For variant interpretation methods developers, the following pages describe how to package your method as an Open-CRAVAT annotation module and how to publish it to make it available to all Open-CRAVAT users.
 
 * [Tutorial: Writing an Annotator](./4.-Developer-Tutorial-(Annotators))
 * [Annotator Reference](./Annotator-Reference)
