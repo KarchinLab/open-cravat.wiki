@@ -17,7 +17,40 @@ The type of analysis performed by cravat is dependent on which annotators have b
 
 ![CRAVAT_Components](figures/OpenCRAVAT_Components.png)
 
-When the cravat program is run, it will execute a series of modules required for variant analysis.  First, the appropriate converter will be run to parse the input variant file.  Next, a mapper module will determine the transcripts and associated genes affected by each variant including protein impact.  Then cravat runs all of the requested/installed annotation modules and after all annotation is complete, an aggregator program collects and collates the results into a SQLite database.  Finally, reporter modules are run to produce the requested format of results.    
+When the cravat program is run, it will execute a series of modules required for variant analysis.  First, the appropriate converter will be run to parse the input variant file.  Next, a mapper module will determine the transcripts and associated genes affected by each variant including protein impact.  Then cravat runs all of the requested/installed annotation modules and after all annotation is complete, an aggregator program collects and collates the results into a SQLite database.  Finally, reporter modules are run to produce the requested format of results.
+
+## Available Annotators
+
+As of 9/24/2018, openCRAVAT has the following annotators available, with more on the way.
+
+- Cancer Genome Census
+- Cancer Genome Landscape
+- CHASMplus
+- ClinVar
+- COSMIC
+- COSMIC Gene
+- dbSNP
+- Denovo-DB
+- ESP6500
+- gnomAD
+- Gene Ontology
+- GRASP-GWAS
+- HGVS Format
+- MuPIT
+- MutPred
+- NCBI Gene
+- ncRNA
+- NDEx
+- PhD-SNPg
+- Pseudogene
+- PubMed
+- Repeat Sequences
+- REVEL
+- TARGET
+- Annotator template
+- 1000 Genomes
+- VEST
+
   
 ## Quick Start
 
