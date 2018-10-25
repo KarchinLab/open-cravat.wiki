@@ -6,13 +6,12 @@ openCRAVAT comes with a web interface that can be used to install annotators, su
 
 ## Startup
 
-The web interface is started by running a local web server, then connecting it using a browser. Both these actions can be taken by running a single command in any command shell. The command
-
+The web interface is started by running a local web server, then connecting it using a browser. Both these actions can be taken by running the following command in any command shell.
 ```
 wcravat
 ```
 
-will start the gui server, and open a tab in your default browser to connect to the submit page.
+This will start a python server in the shell it was run in. Closing the command line shell will shutdown the server.
 
 ## Submitting Jobs
 
