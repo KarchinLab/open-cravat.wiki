@@ -74,13 +74,13 @@ If you want, you can test if Open-CRAVAT is working properly using a built-in te
 
 `cravat-admin make-example-input .`
 
-which will create example_input.tsv in the current working directory. If you want to create the file in another directory, replace "." with the path to the directory.
+which will create example_input in the current working directory. If you want to create the file in another directory, replace "." with the path to the directory.
 
 Then, run Open-CRAVAT analysis on the test input file with
 
-`cravat ./example_input.tsv`
+`cravat ./example_input`
 
-If example_input.tsv is not in the current working directory, use the full path to example_input.tsv instead of just "example_input.tsv". The run will create a bunch of files, all with the prefix "example_input.tsv.". The final result file is example_input.tsv.xlsx which can be opened with Excel.
+If example_input is not in the current working directory, use the full path to example_input instead of just "example_input". The run will create a bunch of files, all with the prefix "example_input.". The final result file is example_input.xlsx which can be opened with Excel.
 
 #### Install Annotators
 
