@@ -39,3 +39,5 @@ Clicking on one of the panels will open up a detail panel for that module.
 The detail panel has documentation and attribution information submitted by the developer of the module.
 
 The "Install" button on the top right will install that module. Once clicked, the panel can be closed. The install will proceed in the background. Multiple installs can be queued at once, and will be managed in the order they were clicked. Modules will not install simultaneously. You can see install status at the bottom of each modules panel in the module overview, or in the top right of a module's detail panel.
+
+Modules can be deleted, or updated, in a similar way. The "Install" button will changed based on the install status of the module.
