@@ -2,7 +2,7 @@
 
 ## Overview
 
-openCRAVAT comes with a web interface that can be used to install annotators, submit, and view jobs.
+openCRAVAT comes with a web interface that can be used to install annotators, submit jobs, and launch the CRAVAT viewer.
 
 ## Starting
 
