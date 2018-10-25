@@ -109,9 +109,10 @@ This command has various command line options you can see by typing cravat –h.
 
 ## Open-CRAVAT Documentation Pages
 
-* [1. Installation Instructions](./1.-Installation-Instructions)
-* [2. Running cravat](./2.-Running-cravat)
-* [3. Results](./3.-Results)
+* [Installation Instructions](./1.-Installation-Instructions)
+* [Web Interface](./5-Web-Interface.md)
+* [Running cravat](./2.-Running-cravat)
+* [Results](./3.-Results)
 
 ## Method Developers 
 
