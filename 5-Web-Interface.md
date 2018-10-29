@@ -2,17 +2,16 @@
 
 ## Overview
 
-openCRAVAT comes with a web interface that can be used to install annotator, submit, and view jobs.
+openCRAVAT comes with a web interface that can be used to install annotators, submit jobs, and launch the CRAVAT viewer.
 
-## Starting
+## Startup
 
-The web interface is started by running a local web server, then connecting it using a browser. Both these actions can be taken by running a single command in any command shell. The command
-
+The web interface is started by running a local web server, then connecting it using a browser. Both these actions can be taken by running the following command in any command shell.
 ```
 wcravat
 ```
 
-will start the gui server, and open a tab in your default browser to connect to the submit page.
+This will start a python server in the shell it was run in. Closing the command line shell will shutdown the server.
 
 ## Submitting Jobs
 
@@ -40,3 +39,5 @@ Clicking on one of the panels will open up a detail panel for that module.
 The detail panel has documentation and attribution information submitted by the developer of the module.
 
 The "Install" button on the top right will install that module. Once clicked, the panel can be closed. The install will proceed in the background. Multiple installs can be queued at once, and will be managed in the order they were clicked. Modules will not install simultaneously. You can see install status at the bottom of each modules panel in the module overview, or in the top right of a module's detail panel.
+
+Modules can be deleted, or updated, in a similar way. The "Install" button will changed based on the install status of the module.
