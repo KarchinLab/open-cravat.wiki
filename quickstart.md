@@ -4,7 +4,7 @@ A basic install of openCRAVAT consists of three components: python, the `open-cr
 
 ## Install python
 
-Follow the instructions on [python.org](www.python.org) to install python version 3.5 or newer. You must included pip, python's package manager in your install.
+Follow the instructions on [python.org](http://www.python.org) to install python version 3.5 or newer. You must included pip, python's package manager in your install.
 
 ## Install open-cravat package
 
