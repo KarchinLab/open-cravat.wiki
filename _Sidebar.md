@@ -1,8 +1,8 @@
 # Contents
 
-* [Home](Home.md)
-* [Quickstart](quickstart.md)
+* [Home](./Home)
+* [Quickstart](./quickstart)
 * [Installation Instructions](./1.-Installation-Instructions)
-* [Web Interface](./5-Web-Interface.md)
+* [Web Interface](./5-Web-Interface)
 * [Running cravat](./2.-Running-cravat)
 * [Results](./3.-Results)
