@@ -18,7 +18,7 @@ Depending on your python configuration, the base command for pip may be be `pip3
 
 ## Install base modules
 
-Now that the openCRAVAT python package is installed, you must install the base cravat modules. This can be done either through openCRAVAT's web interface, or though the command line interface. This quickstart will continue with instructions using the web interface. Command line instructions are available in the [command line quickstart page](./command-line-quickstart).
+Now that the openCRAVAT python package is installed, you must install the base cravat modules. This can be done either through openCRAVAT's web interface, or though the command line interface. This quickstart will continue with instructions using the web interface. Command line instructions are available in the [command line quickstart page](quickstart-command-line).
 
 ### Starting the web interface
 
