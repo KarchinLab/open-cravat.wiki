@@ -1,70 +1,67 @@
-# Quick Start
+# Quickstart
 
-To install Open-CRAVAT you need [Python 3.5 or newer](www.python.org). There are two steps in installing Open-CRAVAT, installing Open-CRAVAT pip package and installing the base components of Open-CRAVAT which are essential in the operation of Open-CRAVAT.
+A basic install of openCRAVAT consists of three components: python, the `open-cravat` python package, and a base set of reference data, loaded using openCRAVAT's module manager.
 
-#### Install Python Package
+## Install python
 
-`pip3 install open-cravat`
+Follow the instructions on [python.org](www.python.org) to install python version 3.5 or newer. You must included pip, python's package manager in your install.
 
-#### Install Base Components
+## Install open-cravat package
 
-`cravat-admin install-base`
+Run the following command to install the openCRAVAT pip package.
 
-One of them, hg38 gene mapper, can take ~15 minutes to install.
+```
+pip install open-cravat
+```
 
-#### Test Run
+Depending on your python configuration, the base command for pip may be be `pip3` instead of `pip`. If you are using [anaconda](https://www.anaconda.com/), the base command is `conda`.
 
-Open-CRAVAT is now ready to use. With the base components installed, Open-CRAVAT can annotate variants with genes and sequence ontology. If you want more annotation, you can pick and choose annotation modules and use them, as shown in "Install Annotators" section.
+## Install base modules
 
-If you want, you can test if Open-CRAVAT is working properly using a built-in test input. Make the test input file with
+Now that the openCRAVAT python package is installed, you must install the base cravat modules. This can be done either through openCRAVAT's web interface, or though the command line interface. This quickstart will continue with instructions using the web interface. Command line instructions are available in the [command line quickstart page](./command-line-quickstart).
 
-`cravat-admin make-example-input .`
+### Starting the web interface
 
-which will create example_input in the current working directory. If you want to create the file in another directory, replace "." with the path to the directory.
+The web interface is started by running a local web server, then connecting it using a browser. Both these actions can be taken by running the following command in any command shell.
 
-Then, run Open-CRAVAT analysis on the test input file with
+```
+wcravat
+```
 
-`cravat ./example_input`
+This will start a python server in the shell it was run in. It will also open your default web browser to the main page of the web interface. Closing the command line shell will shutdown the server.
 
-If example_input is not in the current working directory, use the full path to example_input instead of just "example_input". The run will create a bunch of files, all with the prefix "example_input.". The final result file is example_input.xlsx which can be opened with Excel.
+### Installing base modules
 
-#### Install Annotators
+The initial page of the web interface looks like this.
 
-You can search for annotators to install with the command
+![](figures/submit-page-blank.png)
 
-`cravat-admin ls –a`
+This page will be used later to submit jobs. For now, click on the store tab in the top left to bring up the module store. It should look like this.
 
-This also tells you which annotators you have installed.
+![](figures/install-base.png)
 
-To install a new one:
+Click the **Install base components** button in the yellow area. This will start downloading the modules. One of the modules, UCSC hg38 Gene Mapper, requires approximately 2 Gb of reference data, and may not download quickly. Download progress will appear in the bottom of each module's panel. Leaving the page will not affect the downloads.
 
-`cravat-admin install <annotator name>`
+### Install an annotator
 
-For example: `cravat-admin install clinvar`
+Once the base install is finished, refresh the page and navigate back to the store tab. It should now default to showing available annotators.
 
-Depending on the size of the data for the annotator, it may take some time to download and install.
+![](figures/store-page.jpg)
 
-#### Run Analysis
+We will install the clinvar module, because it is relatively small. Clicking on the ClinVar panel will open up a detail panel for that module.
 
-To run your analysis you then can just type:
+![](figures/store-page-detail.jpg)
 
-`cravat <input file>`
+The "Install" button on the top right will install ClinVar. Wait until the install is finished, then navigate back to the Jobs tab to submit a test job.
 
-This command has various command line options you can see by typing cravat –h. By default, it will create text, excel, and SQLite output in the current directory and will run all of the installed annotators. Command line options can be used to select specific output or to run a subset of the installed annotators.
+## Submitting a job
 
+![](figures/submit-page-blank.png)
 
-## Open-CRAVAT Documentation Pages
+To submit a test job, click on either the **CRAVAT format** or **VCF format** buttons in the variants panel at the left, underneath the text box. This will load in a few example variants. Next, click the annotate button at the bottom to submit the job.
 
-* [Installation Instructions](./1.-Installation-Instructions)
-* [Web Interface](./5-Web-Interface.md)
-* [Running cravat](./2.-Running-cravat)
-* [Results](./3.-Results)
+After submission, a new row should appear at the top of the jobs table on the right. The status column should say "Submitted". As the job runs, you can click the **Refresh Table** button to view the current status of the job. 
 
-## Method Developers 
+![](figures/submit-page.jpg)
 
-For variant interpretation methods developers, the following pages describe how to package your method as an Open-CRAVAT annotation module and how to publish it to make it available to all Open-CRAVAT users.
-
-* [Tutorial: Writing an Annotator](./4.-Developer-Tutorial-(Annotators))
-* [Annotator Reference](./Annotator-Reference)
-* [File Formats](./File-Formats)
-* [Publishing an Annotator](./Publishing-an-Annotator)
+When a job is finished, launch the web viewer in a new tab by clicking the **Launch** button. This will open up the results viewer in a new tab. Instructions for using the results viewer are available [here](./3.-Results#interactive-viewer)
