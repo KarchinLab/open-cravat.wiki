@@ -1,6 +1,6 @@
 # Quickstart
 
-A basic install of openCRAVAT consists of three components: python, the `open-cravat` python package, and a base set of reference data, loaded using openCRAVAT's module manager.
+A basic install of OpenCRAVAT consists of three components: python, the `open-cravat` python package, and a base set of reference data, loaded using OpenCRAVAT's module manager.
 
 ## Install python
 
@@ -8,7 +8,7 @@ Follow the instructions on [python.org](http://www.python.org) to install python
 
 ## Install open-cravat package
 
-Run the following command to install the openCRAVAT pip package.
+Run the following command to install the OpenCRAVAT pip package.
 
 ```
 pip install open-cravat
@@ -18,7 +18,7 @@ Depending on your python configuration, the base command for pip may be be `pip3
 
 ## Install base modules
 
-Now that the openCRAVAT python package is installed, you must install the base cravat modules. This can be done either through openCRAVAT's web interface, or though the command line interface. This quickstart will continue with instructions using the web interface. Command line instructions are available in the [command line quickstart page](quickstart-command-line).
+Now that the OpenCRAVAT python package is installed, you must install the base cravat modules. This can be done either through OpenCRAVAT's web interface, or though the command line interface. This quickstart will continue with instructions using the web interface. Command line instructions are available in the [command line quickstart page](quickstart-command-line).
 
 ### Starting the web interface
 
