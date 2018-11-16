@@ -14,11 +14,15 @@ One of the base components, hg38 gene mapper, requires downloading 2 Gb of data,
 
 You can search for annotators to install with the command
 
-`cravat-admin ls –a`
+`cravat-admin ls -a -t annotator`
 
 This also tells you which annotators you have installed.
 
-To install a new one use:
+You can also use regular expressions to filter annotators by their names.
+
+`cravat-admin ls -a cosmic.* -t annotator`
+
+To install an annotator use:
 
 `cravat-admin install <annotator name>`
 
