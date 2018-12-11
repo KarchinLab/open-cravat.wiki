@@ -11,3 +11,4 @@
   * [Annotator Reference](./Annotator-Reference)
   * [File Formats](./File-Formats)
   * [Publishing an Annotator](./Publishing-An-Annotator)
+* [Release Notes](./Release-Notes)
