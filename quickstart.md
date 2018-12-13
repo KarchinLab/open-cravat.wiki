@@ -14,12 +14,6 @@ Run the following command to install the OpenCRAVAT pip package.
 pip install open-cravat
 ```
 
-If you have a problem with admin privilege in installation, use
-
-```
-pip install --user open-cravat
-```
-
 Depending on your python configuration, the base command for pip may be be `pip3` instead of `pip`. If you are using [anaconda](https://www.anaconda.com/), the base command is `conda`.
 
 ## Install base modules
