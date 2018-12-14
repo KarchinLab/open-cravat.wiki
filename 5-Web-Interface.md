@@ -41,3 +41,7 @@ The detail panel has documentation and attribution information submitted by the 
 The "Install" button on the top right will install that module. Once clicked, the panel can be closed. The install will proceed in the background. Multiple installs can be queued at once, and will be managed in the order they were clicked. Modules will not install simultaneously. You can see install status at the bottom of each modules panel in the module overview, or in the top right of a module's detail panel.
 
 Modules can be deleted, or updated, in a similar way. The "Install" button will changed based on the install status of the module.
+
+## Stopping the web interface
+
+On the terminal where you started wcravat, press Ctrl-c. On some operating systems, Ctrl-c may be well executed with wcravat. In that case, press Ctrl-break. If your computer does not have a break key, usually there is a key combination that produces the effect of a break key. Examples of alternative key combinations for ctrl-break are: Ctrl+Fn+Esc, Ctrl+Fn+B, Ctrl+Fn+F11, Ctrl+Fn+Shift.
