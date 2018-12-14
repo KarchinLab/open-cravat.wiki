@@ -16,6 +16,8 @@ pip install open-cravat
 
 Depending on your python configuration, the base command for pip may be be `pip3` instead of `pip`. If you are using [anaconda](https://www.anaconda.com/), the base command is `conda`.
 
+If you use Windows and if your Python 3 is installed inside of a system-level folder such as "C:\Program Files", you may have a problem with running open-cravat without the admin privilege. In this case, we recommend installing Python 3 outside of system-level folders and then installing open-cravat.
+
 ## Install base modules
 
 Now that the OpenCRAVAT python package is installed, you must install the base cravat modules. This can be done either through OpenCRAVAT's web interface, or though the command line interface. This quickstart will continue with instructions using the web interface. Command line instructions are available in the [command line quickstart page](quickstart-command-line).
