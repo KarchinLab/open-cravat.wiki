@@ -30,23 +30,24 @@ Improvements in cravat:
 - Fixed minor bugs.
 
 Improvements in modules (get them with cravat-admin install or wcravat's Store):
-- Added Mutation Assessor annotation module.
-- Added FATHMM annotation module.
-- Added PhyloP annotation module.
-- Added phastcons annotation module.
-- Added RVIS annotation module.
-- Added GHIS annotation module.
-- Added ExAC annotation module.
-- Added Essential genes annotation module.
-- Added GTEx annotation module.
-- Added UK10K Cohort annotation module.
-- Added Gerp++ annotation module.
-- Added LoFtool annotation module.
-- Added new sequence ontology codes and display names to hg38 mapper module.
-- Added the functionality of handling empty reference bases to hg38 mapper module.
-- Improved VEST widget module.
-- Fixed bugs in GRASP annotator module.
-- Fixed Sequence Ontology Sample Summary widget module.
+- Added Mutation Assessor annotation module (mutation_assessor).
+- Added FATHMM annotation module (fathmm).
+- Added PhyloP annotation module (phylop).
+- Added phastcons annotation module (phastcons).
+- Added RVIS annotation module (rvis).
+- Added GHIS annotation module (ghis).
+- Added ExAC gene annotation module (exac_gene).
+- Added Essential genes annotation module (ess_gene).
+- Added GTEx annotation module (gtex).
+- Added UK10K Cohort annotation module (uk10k_cohort).
+- Added Gerp++ annotation module (gerp).
+- Added LoFtool annotation module (loftool).
+- Improved ClinVar annotation module (clinvar).
+- Added new sequence ontology codes and display names to hg38 mapper module (hg38).
+- Added the functionality of handling empty reference bases to hg38 mapper module (hg38).
+- Improved VEST widget module (wgvest).
+- Fixed bugs in GRASP annotator module (grasp).
+- Fixed Sequence Ontology Sample Summary widget module (wgsosamplesummary).
 
 ## 0.0.140
 December 5, 2018
