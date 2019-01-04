@@ -6,6 +6,8 @@ A basic install of OpenCRAVAT consists of three components: python, the `open-cr
 
 Follow the instructions on [python.org](http://www.python.org) to install python version 3.5 or newer. You must included pip, python's package manager in your install.
 
+**For Mac OS:** We recommend installing Python 3 using the installation file provided at [python.org](http://www.python.org) instead of using any other manual way of installing Python 3. After installing Python 3, a new terminal should be opened and used in executing the below commands. Any terminal session which was already open before installing Python 3 will not work properly with open-cravat commands.
+
 ## Install open-cravat package
 
 Run the following command to install the OpenCRAVAT pip package.
