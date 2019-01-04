@@ -54,7 +54,7 @@ As of 9/24/2018, openCRAVAT has the following annotators available, with more on
   
 ## Quick Start
 
-To install Open-CRAVAT you need [Python 3.5 or newer](www.python.org). There are two steps in installing Open-CRAVAT, installing Open-CRAVAT pip package and installing the base components of Open-CRAVAT which are essential in the operation of Open-CRAVAT.
+To install Open-CRAVAT you need [Python 3.5 or newer](http://www.python.org). There are two steps in installing Open-CRAVAT, installing Open-CRAVAT pip package and installing the base components of Open-CRAVAT which are essential in the operation of Open-CRAVAT.
 
 #### Install Python Package
 
