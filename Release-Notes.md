@@ -7,7 +7,7 @@ Patch release for bugs:
 - wcravat server stops cleanly with cntrl-C.
 - Updated Mac and Linux install instructions.
 - Fixed favicon.ico error on Chrome.
-- cravat reads various encoding correctly and always writes in UTF-8 across platforms.
+- cravat detects and reads input files according to their encoding and always writes in UTF-8 across platforms.
 
 ## 1.3.0
 January 5, 2019
