@@ -6,6 +6,8 @@ Patch release for bugs:
 - Handle summary widget issues so that results will still be presented (filters on some jobs locking up results).
 - wcravat server stops cleanly with cntrl-C.
 - Updated Mac and Linux install instructions.
+- Fixed favicon.ico error on Chrome.
+- cravat reads various encoding correctly and always writes in UTF-8 across platforms.
 
 ## 1.3.0
 January 5, 2019
