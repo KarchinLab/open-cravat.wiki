@@ -1,3 +1,12 @@
+## 1.3.1
+January 10, 2019
+
+Patch release for bugs:
+- Fixed bug that prevented excel spreadsheet download in the wcravat jobs page.
+- Handle summary widget issues so that results will still be presented (filters on some jobs locking up results).
+- wcravat server stops cleanly with cntrl-C.
+- Updated Mac and Linux install instructions.
+
 ## 1.3.0
 January 5, 2019
 
