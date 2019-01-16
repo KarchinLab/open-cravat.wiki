@@ -1,7 +1,7 @@
 This section explains how to publish an annotator to the Cravat store.
 
 ## Creating an Account
-Publishing an annotator to the Cravat store requires an account. To create an account, use the command-lie utility `cravat-admin create-account`. `create-account` requires two arguments, an email username, and a password.
+Publishing an annotator to the Cravat store requires an account. To create an account, use the command-line utility `cravat-admin create-account`. `create-account` requires two arguments, an email username, and a password.
 
 ```bash
 $ cravat-admin create-account user@host.com pw1234
