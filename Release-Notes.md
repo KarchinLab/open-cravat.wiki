@@ -10,7 +10,7 @@ Result Viewer
 * Columns of the result table can no longer be nested in another column group.
 * Added new help dialog functionality for each widget (e.g. IGV widget). 
 * Fixed issues with browser zoom.
-* Fixed various bugs.
+* Bug fixes
 
 CRAVAT web GUI
 * Added functionality to navigate between different module dialogs in store using arrow keys.
@@ -18,7 +18,7 @@ CRAVAT web GUI
 * Added separate input examples for hg18, hg19, and hg38.
 * Module detail panel in web store describes the output columns of the shown module.
 * Updated look and feel of the web submit and the web store.
-* Fixed various bugs
+* Bug fixes
 
 cravat
 * Dependencies (between modules and between open-cravat and modules) are resolved before module installation and update.
