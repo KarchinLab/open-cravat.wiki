@@ -2,7 +2,6 @@
 (Coming soon)
 
 
-Kym's edit:
 Result Viewer
 * Revamped the Summary tab.
 * Fixed the load filter for the cases where samples were searched with "not".
