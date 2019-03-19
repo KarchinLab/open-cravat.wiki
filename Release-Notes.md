@@ -1,3 +1,36 @@
+## 1.4.0
+(Coming soon)
+
+
+Kym's edit:
+Result Viewer
+* Revamped the Summary tab.
+* Fixed the load filter for the cases where samples were searched with "not".
+* Added context-menu to the result table columns.
+* Result table cell value area can be expanded to display large text strings.
+* Columns of the result table can no longer be nested in another column group.
+* Added new help dialog functionality for each widget (e.g. IGV widget). 
+* Fixed issues with browser zoom.
+* Fixed various bugs.
+
+CRAVAT web GUI
+* Added functionality to navigate between different module dialogs in store using arrow keys.
+* Decluttered the interface of the web store by completely hiding base components.
+* Added separate input examples for hg18, hg19, and hg38.
+* Module detail panel in web store describes the output columns of the shown module.
+* Updated look and feel of the web submit and the web store.
+* Fixed various bugs
+
+cravat
+* Dependencies (between modules and between open-cravat and modules) are resolved before module installation and update.
+* Decluttering of the log file for better readability.
+* Each run creates an .err file which explicitly reports each variant with an error.
+* Added the capability of cravat-admin to privately publish modules.
+
+Others
+* Added web links to the ID columns of Clinvar, COSMIC, dbSNP, UniProt, and denovo-db.
+* Improved the default column size and widget layout for several modules.
+
 ## 1.3.2
 January 31, 2019
 
