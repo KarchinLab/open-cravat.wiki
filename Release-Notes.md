@@ -1,5 +1,5 @@
 ## 1.4.0
-(Coming soon)
+March 21, 2019
 
 
 Result Viewer
