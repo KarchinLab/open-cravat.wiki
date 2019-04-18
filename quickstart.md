@@ -1,8 +1,22 @@
 # Quickstart
 
+## NEW! Windows and Mac OS Installers
+
+You can bypass the installation steps below by using Windows or Mac OS Installer of OpenCRAVAT. 
+
+[Windows installer](http://karchinlab.org/opencravat/installers/open-cravat-1.4.2.exe)
+
+[Mac OS installer](http://karchinlab.org/opencravat/installers/OpenCRAVAT.dmg)
+
+**Windows users**: you may get a security warning while running the installer, but the installer is safe.
+
+**Mac OS users**: running the OpenCRAVAT app may be prevented by your computer due to the fact that it is not from the App Store and the developer is not registered with Apple. If this happens, click the Apple menu, select System Preferences, and click "Open Anyway" for OpenCRAVAT. Once this step is done, OpenCRAVAT app will open normally afterwards.
+
 A basic install of OpenCRAVAT consists of three components: python, the `open-cravat` python package, and a base set of reference data, loaded using OpenCRAVAT's module manager.
 
-## Install python
+## Installing without an Installer
+
+### Install python
 
 Follow the instructions on [python.org](http://www.python.org) to install python version 3.5 or newer. You must included pip, python's package manager in your install.
 
@@ -10,7 +24,7 @@ Follow the instructions on [python.org](http://www.python.org) to install python
 
 **For Ubuntu:** pip3 provided by apt does not install executables properly. We recommend the following steps before proceeding. `sudo apt remove python-pip` if pip3 has already been installed with apt. Then `wget https://bootstrap.pypa.io/get-pip.py` and `sudo python3 get-pip.py`.
 
-## Install open-cravat package
+### Install open-cravat package
 
 Run the following command to install the OpenCRAVAT pip package.
 
@@ -22,7 +36,7 @@ Depending on your python configuration, the base command for pip may be be `pip3
 
 If you use Windows and if your Python 3 is installed inside of a system-level folder such as "C:\Program Files", you may have a problem with running open-cravat without the admin privilege. In this case, we recommend installing Python 3 outside of system-level folders and then installing open-cravat.
 
-## Install base modules
+### Install base modules
 
 Now that the OpenCRAVAT python package is installed, you must install the base cravat modules. This can be done either through OpenCRAVAT's web interface, or though the command line interface. This quickstart will continue with instructions using the web interface. Command line instructions are available in the [command line quickstart page](quickstart-command-line).
 
@@ -60,7 +74,7 @@ We will install the clinvar module, because it is relatively small. Clicking on 
 
 The "Install" button on the top right will install ClinVar. Wait until the install is finished, then navigate back to the Jobs tab to submit a test job.
 
-## Submitting a job
+### Submitting a job
 
 ![](figures/submit-page-blank.png)
 
@@ -72,6 +86,6 @@ After submission, a new row should appear at the top of the jobs table on the ri
 
 When a job is finished, launch the web viewer in a new tab by clicking the **Launch** button. This will open up the results viewer in a new tab. Instructions for using the results viewer are available [here](./3.-Results#interactive-viewer)
 
-## Stopping the web interface
+### Stopping the web interface
 
 On the terminal where you started `wcravat`, press Ctrl-c. On some operating systems, Ctrl-c may be well executed with wcravat. In that case, press Ctrl-break. If your computer does not have a break key, usually there is a key combination that produces the effect of a break key. Examples of alternative key combinations for ctrl-break are: Ctrl+Fn+Esc, Ctrl+Fn+B, Ctrl+Fn+F11, Ctrl+Fn+Shift.
