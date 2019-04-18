@@ -1,3 +1,34 @@
+## 1.4.2
+April 19, 2019
+
+Installers
+* Releasing Windows and Mac installers. No more pip installation is needed if these installers are used.
+
+cravat core
+* cravat can process multiple vcf-format input files at once.
+* cravat better handles status and error logging.
+*Annotation modules run in multiple execution of cravat with the same input are accummulatively logged in the job status file for the input.
+
+cravat GUI
+* open-cravat command-line terminal can be launched from the GUI.
+
+Web Store
+* Improved launch speed.
+* Fixed alphabetical name sorting of modules.
+
+Result Viewer
+* Simplified and improved the default settings of the basic load-filter.
+* Added context menu to the column groups for each module on the result tables.
+* Improved the layout and user experience of the table columns and widgets.
+* Improved launching speed.
+* hg19 coordinates, samples, and tags appear right next to Variant Annotation columns.
+* Summary widgets without any result will hide themselves.
+* Fixed wrong drag-and-drop of column headers
+
+Modules
+* Improved the speed of REVEL module.
+* Smarter detection of vcf input format (vcf-converter)
+
 ## 1.4.1
 March 21, 2019
 
