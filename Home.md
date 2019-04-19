@@ -61,19 +61,19 @@ Submitting multiple input files is supported by Open-CRAVAT. The system will aut
 
 ### NEW! Windows and Mac OS Installers
 
-You can bypass the installation steps below by using Windows or Mac OS Installer of OpenCRAVAT. 
+Installation programs for Windows and Mac OS are now available for OpenCRAVAT. 
 
 [Windows installer](http://karchinlab.org/opencravat/installers/open-cravat-1.4.2.exe)
 
 [Mac OS installer](http://karchinlab.org/opencravat/installers/OpenCRAVAT.dmg)
 
-**Windows users**: you may get a security warning while running the installer, but the installer is safe. "OpenCRAVAT" icon will be created on the Desktop and the Start Menu. Open it to launch the web interface of Open-CRAVAT.
+**Windows users**: you may get a security warning about Microsoft Defender stopping an unrecognized application from running.  If you do, select the 'More' link and then use the 'Run Anyway' button to install OpenCRAVAT. An "OpenCRAVAT" icon will be created on the Desktop and the Start Menu. Open it to launch the web interface of Open-CRAVAT.
 
 **Mac OS users**: Double-click the downloaded OpenCRAVAT.dmg file to mount it on your computer and "OpenCRAVAT" icon will appear on the Desktop. Double-click the icon and a Finder window will appear. Drag "OpenCRAVAT" app icon in the Finder window and drop it on "Applications" folder icon. This will install OpenCRAVAT in your Application folder. Double-click the app icon to launch the web interface of Open-CRAVAT. Running this OpenCRAVAT app may be prevented by your computer due to the fact that it is not from the App Store and the developer is not registered with Apple. If this happens, click the Apple menu, select System Preferences, and click "Open Anyway" for OpenCRAVAT. Once this step is done, OpenCRAVAT app will open normally afterwards.
 
-### Installing Open-CRAVAT without an Installer
+### Installing Open-CRAVAT Python package
 
-To install Open-CRAVAT you need [Python 3.5 or newer](http://www.python.org). There are two steps in installing Open-CRAVAT, installing Open-CRAVAT pip package and installing the base components of Open-CRAVAT which are essential in the operation of Open-CRAVAT.
+If you prefer installing the Open-CRAVAT Python package directly rather than using the installers, you need Python 3.5 or newer](http://www.python.org). There are two steps in installing Open-CRAVAT, installing Open-CRAVAT pip package and installing the base components of Open-CRAVAT which are essential in the operation of Open-CRAVAT.
 
 **For Mac OS:** We recommend installing Python 3 using the installation file provided at [python.org](http://www.python.org) instead of using any other manual way of installing Python 3. After installing Python 3, a new terminal should be opened and used in executing the below commands. Any terminal session which was already open before installing Python 3 will not work properly with open-cravat commands.
 
