@@ -21,35 +21,67 @@ When the cravat program is run, it will execute a series of modules required for
 
 ## Available Annotators
 
-As of 9/24/2018, openCRAVAT has the following annotators available, with more on the way.
+As of 4/19/2019, openCRAVAT has the following annotators available, with more on the way.
 
-- Cancer Genome Census
-- Cancer Genome Landscape
+- ATAC-seq
+- BioGRID
+- BRCA1 Multiplex Assay
+- Cancer Gene Census
+- Cancer Gene Landscape
 - CHASMplus
+- CIViC
+- CIViC Gene
 - ClinVar
 - COSMIC
 - COSMIC Gene
 - dbSNP
 - Denovo-DB
 - ESP6500
+- Essential Genes
+- ExAC Gene and CNV
+- FATHMM
+- Flanking Sequence
+- GERP++
+- GHIS
 - gnomAD
+- gnomAD Gene
 - Gene Ontology
-- GRASP-GWAS
+- GRASP
+- GTEx
 - HGVS Format
+- IntAct
+- InterPro
+- Promoter IR
+- LINSIGHT
+- LoFtool
 - MuPIT
+- Mutation Assessor
 - MutPred
 - NCBI Gene
 - ncRNA
 - NDEx
+- Phast Cons
 - PhD-SNPg
+- p(HI)
+- PhyloP
+- P(rec)
 - Pseudogene
 - PubMed
 - Repeat Sequences
 - REVEL
+- RVIS
+- SiPhy
 - TARGET
-- Annotator template
 - 1000 Genomes
+- 1000 Genomes-Ad Mixed American
+- 1000 Genomes-African
+- 1000 Genomes-East Asian
+- 1000 Genomes-European
+- 1000 Genomes-South Asian
+- UK10k Cohorts
+- UniProt
 - VEST
+- VISTA Enhancer Browser
 
 ## System Capabilities
 
