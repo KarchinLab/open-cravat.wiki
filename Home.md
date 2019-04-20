@@ -105,7 +105,7 @@ Installation programs for Windows and Mac OS are now available for OpenCRAVAT.
 
 ### Installing Open-CRAVAT Python package
 
-If you prefer installing the Open-CRAVAT Python package directly rather than using the installers, you need Python 3.5 or newer](http://www.python.org). There are two steps in installing Open-CRAVAT, installing Open-CRAVAT pip package and installing the base components of Open-CRAVAT which are essential in the operation of Open-CRAVAT.
+If you prefer installing the Open-CRAVAT Python package directly rather than using the installers, you need Python 3.6 or newer](http://www.python.org). There are two steps in installing Open-CRAVAT, installing Open-CRAVAT pip package and installing the base components of Open-CRAVAT which are essential in the operation of Open-CRAVAT.
 
 **For Mac OS:** We recommend installing Python 3 using the installation file provided at [python.org](http://www.python.org) instead of using any other manual way of installing Python 3. After installing Python 3, a new terminal should be opened and used in executing the below commands. Any terminal session which was already open before installing Python 3 will not work properly with open-cravat commands.
 
