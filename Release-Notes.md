@@ -1,3 +1,14 @@
+## 1.4.3
+April 30, 2019
+
+GUI
+* Improved the launch speed.
+* Detects the absence of the server and prevents further operation.
+* Multiple open-cravat GUI browser tabs work properly with install/update.
+
+Web store
+* Prevents installation/update of modules if free disk space is not enough.
+
 ## 1.4.2
 April 19, 2019
 
