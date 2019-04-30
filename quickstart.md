@@ -6,7 +6,7 @@ A basic install of OpenCRAVAT consists of three components: python, the `open-cr
 
 Windows and Mac OS installation programs are now available for OpenCRAVAT. 
 
-[Windows installer](http://karchinlab.org/opencravat/installers/open-cravat-1.4.2.exe)
+[Windows installer](http://karchinlab.org/opencravat/installers/open-cravat-1.4.3.exe)
 
 [Mac OS installer](http://karchinlab.org/opencravat/installers/OpenCRAVAT.dmg)
 
