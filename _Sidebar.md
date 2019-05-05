@@ -13,3 +13,4 @@
   * [Publishing an Annotator](./Publishing-An-Annotator)
 * [Release Notes](./Release-Notes)
 * [Update Instructions](./Update-Instructions)
+* [Uninstallation](./Uninstallation)
