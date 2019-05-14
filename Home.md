@@ -177,3 +177,7 @@ For variant interpretation methods developers, the following pages describe how 
 * [Annotator Reference](./Annotator-Reference)
 * [File Formats](./File-Formats)
 * [Publishing an Annotator](./Publishing-an-Annotator)
+
+## How to cite
+
+Masica, D. L., Douville, C., Tokheim, C., Bhattacharya, R., Kim, R., Moad, K., ... & Karchin, R. (2017). CRAVAT 4: cancer-related analysis of variants toolkit. Cancer research, 77(21), e35-e38.
