@@ -21,11 +21,11 @@ Id, Chromosome, Position, Strand, Reference-Base, Alternate-Base, Sample. The ta
 The following is a basic example of a CRAVAT input file:
 
 ```txt
-var001  chr2    112501307   +   C   A   
-var002  chr14   104770363   +   T   A   s1
-var003  chrX    71127984    +   A   G   s2
-var004  chr14   91974629    +   T   G   s3
-var005  chr12   57094662    +   G   T   s4
+chr2    112501307   +   C   A   s1    var001
+chr14   104770363   +   T   A   s1    var002
+chrX    71127984    +   A   G   s2    var003
+chr14   91974629    +   T   G   s3    var004
+chr12   57094662    +   G   T   s4    var005
 ...
 ```
 
