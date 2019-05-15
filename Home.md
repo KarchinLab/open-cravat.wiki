@@ -95,7 +95,7 @@ Submitting multiple input files is supported by OpenCRAVAT. The system will auto
 
 Installation programs for Windows and Mac OS are now available for OpenCRAVAT. 
 
-[Windows installer](http://karchinlab.org/opencravat/installers/opencravat-1.4.3.exe)
+[Windows installer](http://karchinlab.org/opencravat/installers/open-cravat-1.4.3.exe)
 
 [Mac OS installer](http://karchinlab.org/opencravat/installers/OpenCRAVAT.dmg)
 
