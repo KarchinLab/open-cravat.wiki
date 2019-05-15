@@ -8,13 +8,13 @@ Id, Chromosome, Position, Strand, Reference-Base, Alternate-Base, Sample. The ta
 
 | Column | Description | Example |
 | :----- | :---------- | :------ | 
-| ID    | An arbitrary identifier for this row's variant. Also used in output. | `'var001'`, `'TR93'` |
 | Chromosome | The chomosome, prefixed with `'chr'`. | `'chr22'`, `'chrX'`|
 | Position | The numerical position of the nucleotide along the chromosome transcript. | 112501307, 1804372 |
 | Strand | The strand the variant is on. Either `'+'` or `'-'`. | `'+'`, `'-'` |
 | Reference-Base | The reference nucleotide, or a `'-'` for an insertion. | `'G'`, `'AG'`, `'TTCC'`,`'-'` |
 | Alternate-Base | The alternate nucleotide, or `'-'` for a deletion.| `'A'`, `'TTC'`, `'-'` |
 | Sample | The sample identifier. | `'s1'`, `'s25'` |
+| Tag    | Optional: Arbitrary identifiers or category tags associated with the variant - delimited by semi-colon. | `'var001'`, `'TR93;cancer'` |
 
 ### Example
 
