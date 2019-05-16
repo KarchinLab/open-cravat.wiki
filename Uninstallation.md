@@ -7,5 +7,6 @@ Open "Apps & features" (or "Programs and Features"), select open-cravat, and sel
 
 ## Uninstalling Mac OS installer-based open-cravat
 There are two methods. 
-1. Open "Applications" with Finder. Move "OpenCRAVAT" to Trash.
+1. Open "Applications" with Finder. Move "OpenCRAVAT" to Trash. 
+<br> **or** 
 2. Open Terminal. Run `rm -rf /Applications/OpenCRAVAT.app" with admin privilege.
