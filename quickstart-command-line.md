@@ -26,13 +26,13 @@ To install an annotator use:
 
 `cravat-admin install <annotator name>`
 
-For this quickstart, we'll install the clinvar annotator, because it's small and installs easily. Run the following command
+For this Quickstart, we install the ClinVar annotator as an example. Run the following command
 
 `cravat-admin install clinvar`
 
 ## Test Run
 
-OpenCRAVAT is now ready to use. With the base components installed, OpenCRAVAT can annotate variants with genes and sequence ontology. We've also installed the clinvar annotator. If you want more annotation, you can pick and choose annotation modules.
+OpenCRAVAT is now ready to use. With the base components installed, OpenCRAVAT can annotate variants with genes and sequence ontology. We've also installed the ClinVar annotator. 
 
 If you want, you can test if OpenCRAVAT is working properly using a built-in test input. Create a new directory, and make it the working directory. Make the test input file with
 
@@ -40,13 +40,13 @@ If you want, you can test if OpenCRAVAT is working properly using a built-in tes
 
 which will create example_input in the current working directory. If you want to create the file in another directory, replace "." with the path to the directory.
 
-Then, run OpenCRAVAT analysis on the test input file with
+Then, run OpenCRAVAT on the test input file with
 
 `cravat ./example_input`
 
 If example_input is not in the current working directory, use the full path to example_input instead of just "example_input". The run will create many files, all with the prefix "example_input.".
 
-Once the job is finished, it will create a sqlite database with the results. This sqlite database may be opened in the OpenCRAVAT web viewer with the command
+Once the job is finished, it will create a sqlite database with the results. This sqlite database can be opened in the OpenCRAVAT web viewer with the command
 
 `cravat-view example_input.sqlite`
 
