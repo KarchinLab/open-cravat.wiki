@@ -22,7 +22,7 @@ Continue this Quickstart from "install base modules".
 
 ## Installing Python Package manually
 
-If you would prefer to install the OpenCRAVAT Python package using pip, follow the instructions below.
+Alternatively, the OpenCRAVAT Python package can be installed using pip following the instructions below.
 
 ### Install python
 
