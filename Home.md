@@ -34,84 +34,8 @@ In most cases, OpenCRAVAT can process approximately **1 million variants per hou
 
 Submitting multiple input files is supported by OpenCRAVAT. The system will automatically merge and deduplicate your input files, and will only process each unique variant once. As a result, expected runtime for multiple input files depends on the uniqueness of the variants in each file. Runtimes will be the same as if each unique variant was submitted in a single file. OpenCRAVAT can process arbitrarily large numbers of input files. However, it may be hard to navigate the web viewer when more than 10 input files are used.
   
-## Quick Start
-
-### NEW! Windows and Mac OS Installers
-
-Installation programs for Windows and Mac OS are now available for OpenCRAVAT. 
-
-
-
-**Windows users**: [Windows installer](http://karchinlab.org/opencravat/installers/open-cravat-1.4.3.exe)
-
-Windows Defender may indicate that it prevented an unknown application from running. If so, click the 'More' link on the message and then select 'Run Anyway'. An "OpenCRAVAT" icon will be created on the Desktop and the Start Menu. Double-click the OpenCRAVAT icon to launch the web interface. Continue this Quickstart from "install base modules".
-
-**Mac OS users**: [Mac OS installer](http://karchinlab.org/opencravat/installers/OpenCRAVAT.dmg) 
-1. Double-click the downloaded OpenCRAVAT.dmg file to mount it on your computer. After doing so, the "OpenCRAVAT" icon will appear on the Desktop. 
-2. Double-click the icon and a Finder window will appear. 
-3. Drag the "OpenCRAVAT" icon in the Finder window and drop it on "Applications" folder icon. This will install OpenCRAVAT in your Application folder. 
-4. Double-click the OpenCRAVAT icon to launch the web interface. Running this OpenCRAVAT app may be prevented by your computer, as the developer is not registered with Apple. If this happens, click the Apple menu, select System Preferences, and click "Open Anyway" for OpenCRAVAT. Once this step is done, the OpenCRAVAT app will open normally. 
-### Installing OpenCRAVAT Python package
-
-If you prefer installing the OpenCRAVAT Python package directly rather than using the installers, you need Python 3.6 or newer](http://www.python.org). There are two steps in installing OpenCRAVAT, installing OpenCRAVAT pip package and installing the base components of OpenCRAVAT which are essential in the operation of OpenCRAVAT.
-
-**For Mac OS:** We recommend installing Python 3 using the installation file provided at [python.org](http://www.python.org) instead of using any other manual way of installing Python 3. After installing Python 3, a new terminal should be opened and used in executing the below commands. Any terminal session which was already open before installing Python 3 will not work properly with open-cravat commands.
-
-**For Ubuntu:** pip3 provided by apt does not install executables properly. We recommend the following steps before proceeding. `sudo apt remove python-pip` if pip3 has already been installed with apt. Then `wget https://bootstrap.pypa.io/get-pip.py` and `sudo python3 get-pip.py`.
-
-#### Install Python Package
-
-`pip3 install open-cravat`
-
-#### Install Base Components
-
-`cravat-admin install-base`
-
-One of them, hg38 gene mapper, can take ~15 minutes to install.
-
-#### Test Run
-
-OpenCRAVAT is now ready to use. With the base components installed, OpenCRAVAT can annotate variants with genes and sequence ontology. If you want more annotation, you can pick and choose annotation modules and use them, as shown in "Install Annotators" section.
-
-If you want, you can test if OpenCRAVAT is working properly using a built-in test input. Make the test input file with
-
-`cravat-admin make-example-input .`
-
-which will create example_input in the current working directory. If you want to create the file in another directory, replace "." with the path to the directory.
-
-Then, run OpenCRAVAT analysis on the test input file with
-
-`cravat ./example_input`
-
-If example_input is not in the current working directory, use the full path to example_input instead of just "example_input". The run will create a bunch of files, all with the prefix "example_input.". The final result file is example_input.xlsx which can be opened with Excel.
-
-#### Install Annotators
-
-You can search for annotators to install with the command
-
-`cravat-admin ls –a`
-
-This also tells you which annotators you have installed.
-
-To install a new one:
-
-`cravat-admin install <annotator name>`
-
-For example: `cravat-admin install clinvar`
-
-Depending on the size of the data for the annotator, it may take some time to download and install.
-
-#### Run Analysis
-
-To run your analysis you then can just type:
-
-`cravat <input file>`
-
-This command has various command line options you can see by typing cravat –h. By default, it will create text, excel, and SQLite output in the current directory and will run all of the installed annotators. Command line options can be used to select specific output or to run a subset of the installed annotators.
-
-
 ## OpenCRAVAT Documentation Pages
-
+* [Quickstart Introduction](./quickstart)
 * [Installation Instructions](./1.-Installation-Instructions)
 * [Web Interface](./5-Web-Interface.md)
 * [Running cravat](./2.-Running-cravat)
