@@ -40,14 +40,17 @@ Submitting multiple input files is supported by OpenCRAVAT. The system will auto
 
 Installation programs for Windows and Mac OS are now available for OpenCRAVAT. 
 
-[Windows installer](http://karchinlab.org/opencravat/installers/open-cravat-1.4.3.exe)
 
-[Mac OS installer](http://karchinlab.org/opencravat/installers/OpenCRAVAT.dmg)
 
-**Windows users**: you may get a security warning about Microsoft Defender stopping an unrecognized application from running.  If you do, select the 'More' link and then use the 'Run Anyway' button to install OpenCRAVAT. An "OpenCRAVAT" icon will be created on the Desktop and the Start Menu. Open it to launch the web interface of OpenCRAVAT.
+**Windows users**: [Windows installer](http://karchinlab.org/opencravat/installers/open-cravat-1.4.3.exe)
 
-**Mac OS users**: Double-click the downloaded OpenCRAVAT.dmg file to mount it on your computer and "OpenCRAVAT" icon will appear on the Desktop. Double-click the icon and a Finder window will appear. Drag "OpenCRAVAT" app icon in the Finder window and drop it on "Applications" folder icon. This will install OpenCRAVAT in your Application folder. Double-click the app icon to launch the web interface of OpenCRAVAT. Running this OpenCRAVAT app may be prevented by your computer due to the fact that it is not from the App Store and the developer is not registered with Apple. If this happens, Go to the folder where OpenCRAVAT is installed (e.g., /Applications) and use ctrl-click to open. Choose open from the shortcut menu. Click open. Once this step is done, OpenCRAVAT app will open normally afterwards.
+Windows Defender may indicate that it prevented an unknown application from running. If so, click the 'More' link on the message and then select 'Run Anyway'. An "OpenCRAVAT" icon will be created on the Desktop and the Start Menu. Double-click the OpenCRAVAT icon to launch the web interface. Continue this Quickstart from "install base modules".
 
+**Mac OS users**: [Mac OS installer](http://karchinlab.org/opencravat/installers/OpenCRAVAT.dmg) 
+1. Double-click the downloaded OpenCRAVAT.dmg file to mount it on your computer. After doing so, the "OpenCRAVAT" icon will appear on the Desktop. 
+2. Double-click the icon and a Finder window will appear. 
+3. Drag the "OpenCRAVAT" icon in the Finder window and drop it on "Applications" folder icon. This will install OpenCRAVAT in your Application folder. 
+4. Double-click the OpenCRAVAT icon to launch the web interface. Running this OpenCRAVAT app may be prevented by your computer, as the developer is not registered with Apple. If this happens, click the Apple menu, select System Preferences, and click "Open Anyway" for OpenCRAVAT. Once this step is done, the OpenCRAVAT app will open normally. 
 ### Installing OpenCRAVAT Python package
 
 If you prefer installing the OpenCRAVAT Python package directly rather than using the installers, you need Python 3.6 or newer](http://www.python.org). There are two steps in installing OpenCRAVAT, installing OpenCRAVAT pip package and installing the base components of OpenCRAVAT which are essential in the operation of OpenCRAVAT.
