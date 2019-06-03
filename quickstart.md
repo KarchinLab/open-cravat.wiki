@@ -62,10 +62,6 @@ The initial page of the web interface looks like this.
 
 ![](figures/submit-page-blank.png)
 
-This page will be used later to submit jobs. For now, click on the Store tab in the top left to bring up the module store. It should look like this.
-
-![](figures/install-base.png)
-
 Click the **Install base components** button in the yellow area. This will start downloading the modules. One of the modules, UCSC hg38 Gene Mapper, requires approximately 2 Gb of reference data, and may not download quickly. Download progress will appear in the bottom of each module's panel. Leaving the page will not affect the downloads.
 
 ## Install an annotator
