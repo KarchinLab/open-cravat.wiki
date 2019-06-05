@@ -34,15 +34,6 @@ Submitting multiple input files is supported by OpenCRAVAT. The system will auto
 ## Getting Started
 For a simple introduction to running OpenCRAVAT, please consult the [Quickstart guide](./quickstart).
 
-## Method Developers 
-
-For variant interpretation methods developers, the following pages describe how to package your method as an OpenCRAVAT annotation module and how to publish it to make it available to all OpenCRAVAT users.
-
-* [Tutorial: Writing an Annotator](./4.-Developer-Tutorial-(Annotators))
-* [Annotator Reference](./Annotator-Reference)
-* [File Formats](./File-Formats)
-* [Publishing an Annotator](./Publishing-an-Annotator)
-
 ## How to cite
 
 Masica, D. L., Douville, C., Tokheim, C., Bhattacharya, R., Kim, R., Moad, K., ... & Karchin, R. (2017). CRAVAT 4: cancer-related analysis of variants toolkit. Cancer research, 77(21), e35-e38.
