@@ -6,12 +6,9 @@
 
 ![CRAVAT_Overview](figures/OpenCRAVAT_Overview.png)
 
-OpenCRAVAT is a modular python package that is available in the pip [PyPI repository](https://pypi.org/project/open-cravat/).  It takes a file of genomic variants as input. The most common input format is a VCF file but other formats are supported. The OpenCRAVAT package includes 3 programs: 
-* **cravat** runs variant analysis
-* **cravat_admin** configures cravat including getting modules from the CRAVAT Store
-* **cravat_view** is used to interactively visualize, sort, filter, and explore cravat results
+OpenCRAVAT is a modular python package that is available in the pip [PyPI repository](https://pypi.org/project/open-cravat/).  It takes a file of genomic variants as input. The most common input format is a VCF file but other formats are supported including dbSNP identifiers, 23&Me and Ancestry.com file formats. 
 
-The type of analysis performed by cravat is dependent on which annotators have been installed.  The CRAVAT Store contains all of the available annotators and can be browsed with the cravat_admin tool.  In the near future, we will have a graphical CRAVAT Store in cravat_view program.  Some annotators include large reference databases so they take time to install and use considerable disk space.  OpenCRAVAT provides several output formats including text reports, Excel spreadsheets, and a SQLite database of results used by cravat_view.
+The analysis performed by OpenCRAVAT depends upon user-selected annotation and visualization options, available for download from the free OpenCRAVAT Store. In addition to the interactive user interface, OpenCRAVAT provides several output formats including text reports, Excel spreadsheets, and a SQLite database of results used by cravat_view.
 
 ## OpenCRAVAT Processing
 
