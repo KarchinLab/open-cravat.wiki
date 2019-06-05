@@ -1,6 +1,6 @@
 # Quickstart
 
-A basic install of OpenCRAVAT consists of three components: python, the `open-cravat` python package, and a base set of reference data. 
+OpenCRAVAT consists of three components: python, the `open-cravat` python package, and a base set of reference data. 
 
 ## NEW! Installing with Windows or Mac OS Installer
 
