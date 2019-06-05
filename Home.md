@@ -34,12 +34,8 @@ In most cases, OpenCRAVAT can process approximately **1 million variants per hou
 
 Submitting multiple input files is supported by OpenCRAVAT. The system will automatically merge and deduplicate your input files, and will only process each unique variant once. As a result, expected runtime for multiple input files depends on the uniqueness of the variants in each file. Runtimes will be the same as if each unique variant was submitted in a single file. OpenCRAVAT can process arbitrarily large numbers of input files. However, it may be hard to navigate the web viewer when more than 10 input files are used.
   
-## OpenCRAVAT Documentation Pages
-* [Quickstart Introduction](./quickstart)
-* [Installation Instructions](./1.-Installation-Instructions)
-* [Web Interface](./5-Web-Interface.md)
-* [Running cravat](./2.-Running-cravat)
-* [Results](./3.-Results)
+## Getting Started
+For a simple introduction to running OpenCRAVAT, please consult the [Quickstart guide](./quickstart).
 
 ## Method Developers 
 
