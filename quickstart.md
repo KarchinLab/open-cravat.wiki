@@ -70,18 +70,18 @@ We will install the ClinVar module, as it is relatively small. Clicking on the C
 
 ![](figures/ClinVar_screenshot.png)
 
-The "Install" button on the top right will install ClinVar. Wait until the install is finished, then navigate back to the Jobs tab to submit a test job.
+The "Install" button on the top right will install ClinVar. After the installation is finished, navigate back to the Jobs tab to submit a test job.
 
 ## Submitting a job
 
 ![](figures/Submission_screen.png)
 
-To submit a test job, click on either the **CRAVAT format** or **VCF format** buttons in the variants panel at the left, underneath the text box. This will load in a few example variants. Next, click the annotate button at the bottom to submit the job.
+To submit a test job, click on either the **VCF** or **tsv** buttons underneath the text box in the **Variants** panel. This will load in a few example variants. Next, click the **Annotate** button at the bottom to submit the job.
 
-After submission, a new row should appear at the top of the jobs table on the right. The status column should say "Submitted". As the job runs, you can click the **Refresh Table** button to view the current status of the job. 
+After submission, a new row should appear in the jobs table on the right. The status column should say "Submitted". As the job runs, the status column will update to reflect the job status. 
 
 When a job is finished, launch the web viewer in a new tab by clicking the **Launch** button. This will open up the results viewer in a new tab. Instructions for using the results viewer are available [here](./3.-Results#interactive-viewer)
 
 ## Stopping the web interface
 
-On the terminal where you started `wcravat`, press Ctrl-c. On some operating systems, Ctrl-c may be well executed with wcravat. In that case, press Ctrl-break. If your computer does not have a break key, usually there is a key combination that produces the effect of a break key. Examples of alternative key combinations for ctrl-break are: Ctrl+Fn+Esc, Ctrl+Fn+B, Ctrl+Fn+F11, Ctrl+Fn+Shift.
+In the terminal that is running `wcravat`, press Ctrl-c. On some operating systems, Ctrl-c may be not execute correctly. In that case, press Ctrl-break. If your computer does not have a break key, usually there is a key combination with the same effect such as: Ctrl+Fn+Esc, Ctrl+Fn+B, Ctrl+Fn+F11, Ctrl+Fn+Shift.
