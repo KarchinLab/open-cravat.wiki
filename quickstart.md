@@ -26,7 +26,7 @@ Alternatively, the OpenCRAVAT Python package can be installed using pip followin
 
 Follow the instructions on [python.org](http://www.python.org) to install python version 3.6 or newer. You must include pip, python's package manager, in your install.
 
-**For Mac OS:** We recommend installing Python 3 using the installation file provided at [python.org](http://www.python.org). After installing Python 3, a new terminal should be opened and used to execute the following commands. Any terminal session which was already open before installing Python 3 will not properly perform open-cravat commands.
+**For Mac OS:** We recommend installing Python 3 using the installation file provided at [python.org](http://www.python.org). After installing Python 3, a new terminal should be opened and used to execute the following commands. 
 
 **For Ubuntu:** pip3 provided by apt does not install executables properly. We recommend the following steps before proceeding. `sudo apt remove python-pip` if pip3 has already been installed with apt. Then `wget https://bootstrap.pypa.io/get-pip.py` and `sudo python3 get-pip.py`.
 
@@ -62,7 +62,7 @@ Click the **Install system modules** button to download the required system file
 
 ## Install an annotator
 
-Once the base install is finished, refresh the page and navigate back to the store tab. It should now show available annotators.
+Once the base install is finished, navigate to the store tab. It should now show available annotators.
 
 ![](figures/store_screenshot.png)
 
