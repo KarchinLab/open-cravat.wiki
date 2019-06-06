@@ -60,7 +60,7 @@ This will start a python server in the shell it was run in. It will also open yo
 
 The initial page of the web interface looks like this.
 
-![](figures/submit-page-blank.png)
+![](figures/initial_submit.png)
 
 Click the **Install base components** button in the yellow area. This will start downloading the modules. One of the modules, UCSC hg38 Gene Mapper, requires approximately 2 Gb of reference data, and may not download quickly. Download progress will appear in the bottom of each module's panel. Leaving the page will not affect the downloads.
 
