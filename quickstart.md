@@ -42,11 +42,9 @@ Depending on your python configuration, the base command for pip may be be `pip3
 
 If you use Windows and your Python 3 is installed inside of a system-level folder such as "C:\Program Files", you may have a problem with running open-cravat without admin privilege. In this case, we recommend installing Python 3 outside of system-level folders and then installing OpenCRAVAT.
 
-## Install base modules
+## Install required base modules
 
 Now that the OpenCRAVAT python package is installed, you must install the base modules. This can be done either through OpenCRAVAT's web interface, or though the command line interface. This quickstart will continue with instructions using the web interface. Command line instructions are available in the [command line quickstart page](quickstart-command-line).
-
-## Starting the web interface
 
 The web interface is started by running a local web server, then connecting it using a browser. Both these actions can be taken by running the following command in any command shell.
 
@@ -56,13 +54,11 @@ wcravat
 
 This will start a python server in the shell it was run in. It will also open your default web browser to the main page of the web interface. Closing the command line shell will shutdown the server.
 
-## Installing base modules
-
 The initial page of the web interface looks like this.
 
-![](figures/submit-page-blank.png)
+![](figures/initial_submit.png)
 
-Click the **Install base components** button in the yellow area. This will start downloading the modules. One of the modules, UCSC hg38 Gene Mapper, requires approximately 2 Gb of reference data, and may not download quickly. Download progress will appear in the bottom of each module's panel. Leaving the page will not affect the downloads.
+Click the **Install system modules** button to download the required system files. One of the modules, UCSC hg38 Gene Mapper, requires approximately 2 Gb of reference data, and may not download quickly. Download progress will appear in the bottom of the screen. Leaving the page will not affect the downloads.
 
 ## Install an annotator
 
