@@ -64,23 +64,21 @@ Click the **Install system modules** button to download the required system file
 
 Once the base install is finished, refresh the page and navigate back to the store tab. It should now show available annotators.
 
-![](figures/store-page.jpg)
+![](figures/store_screenshot.png)
 
 We will install the ClinVar module, as it is relatively small. Clicking on the ClinVar panel will open up a detail panel for that module.
 
-![](figures/store-page-detail.jpg)
+![](figures/ClinVar_screenshot.png)
 
 The "Install" button on the top right will install ClinVar. Wait until the install is finished, then navigate back to the Jobs tab to submit a test job.
 
 ## Submitting a job
 
-![](figures/submit-page-blank.png)
+![](figures/Submission_screen.png)
 
 To submit a test job, click on either the **CRAVAT format** or **VCF format** buttons in the variants panel at the left, underneath the text box. This will load in a few example variants. Next, click the annotate button at the bottom to submit the job.
 
 After submission, a new row should appear at the top of the jobs table on the right. The status column should say "Submitted". As the job runs, you can click the **Refresh Table** button to view the current status of the job. 
-
-![](figures/submit-page.jpg)
 
 When a job is finished, launch the web viewer in a new tab by clicking the **Launch** button. This will open up the results viewer in a new tab. Instructions for using the results viewer are available [here](./3.-Results#interactive-viewer)
 
