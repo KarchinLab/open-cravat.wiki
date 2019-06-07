@@ -10,7 +10,7 @@ Submitting multiple input files is supported by OpenCRAVAT. The system will auto
 
 Variant Call Format (VCF) is a standard variant file format that is produced by sequencing centers and by variant calling software packages.  A specification of the format is available [here](https://samtools.github.io/hts-specs/VCFv4.2.pdf). 
 
-VCF files sometimes contain multiple variants on a single line (e.g. Reference base C Alternate base T,G).  These variants can have different scores and annotations so the CRAVAT converter will split these into individual variants (e.g Reference base C Alternate base T and Reference base C Alternate base G).  
+VCF files sometimes contain multiple variants on a single line (separated by commas in the ALT column).  These variants can have different scores and annotations so the CRAVAT converter will split these into individual variants (e.g Reference base C Alternate base T and Reference base C Alternate base G).  
 
 ##### Example
 
