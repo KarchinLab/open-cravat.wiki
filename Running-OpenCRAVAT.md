@@ -1,5 +1,5 @@
 ### Getting Started
-OpenCRAVAT can be run via the interactive interface or command line. 
+OpenCRAVAT can be run via the [Web Interface](./5.-Web-Interface) or [Command line](./2.-Running-cravat).
 
 ### Input of multiple files 
 
