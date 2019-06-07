@@ -7,7 +7,7 @@
 * [Running OpenCRAVAT](./Running-OpenCRAVAT)
   * [Web Interface](./5.-Web-Interface)
   * [Command line usage](./2.-Command-line-usage)
-  * [Viewing Results](./3.-Results)
+  * [Viewing Results](./3.-Viewing-Results)
 * [Developer Tutorial](./4.-Developer-Tutorial-(Annotators))
   * [Annotator Reference](./Annotator-Reference)
   * [File Formats](./File-Formats)
