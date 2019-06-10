@@ -35,3 +35,5 @@ For a simple introduction to running OpenCRAVAT, please consult the [Quickstart 
 ## How to cite
 
 Masica, D. L., Douville, C., Tokheim, C., Bhattacharya, R., Kim, R., Moad, K., ... & Karchin, R. (2017). CRAVAT 4: cancer-related analysis of variants toolkit. Cancer research, 77(21), e35-e38.
+
+ OpenCRAVAT users are encouraged to cite individual annotations used in their study analysis. 
