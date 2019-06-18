@@ -2,7 +2,7 @@
 June 17, 2019
 
 Installers
-* To remove installation warning for Mac OS users, the Mac installer is now a signed package installer.
+* The Mac installer is now a signed package installer.
 
 cravat core
 * In Windows, Mac OS, and Linux, different default folders for modules, jobs, and configuration files are used to better suit their native folder architecture.
