@@ -21,7 +21,7 @@ cravat GUI
 
 Web Store
 * Module installation can be cancelled from the GUI.
-* Shows Module Group, a collection of the varieties of a module.
+* Shows module group, a collection of the varieties of a module.
 * Warns with total size of installation for collective installation or update.
 * Module tile shows their module types if they are not annotation modules.
 
