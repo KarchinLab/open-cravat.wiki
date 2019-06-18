@@ -1,3 +1,39 @@
+##1.4.4
+June 17, 2019
+
+Installers
+* Mac installer is now a signed package installer.
+
+cravat core
+* In Windows, Mac OS, and Linux, different default folders for modules, jobs, and configuration files are used to better suit their native folder architecture.
+* Python requirement has been increased to Python 3.6 or higher.
+* Log file has non-redundant exception messages for better readability.
+* Record of annotation modules are correctly kept with multiple cravat runs on the same input.
+* For a job with multiple input files, output file names start with the first input file name plus _and_x_files, where x is the number of input files minus 1.
+
+cravat GUI
+* Job list is automatically updated when there are running jobs.
+* Running jobs can be cancelled from the GUI.
+* Warns if a job has more input lines than specified in Settings.
+* GUI remembers genome assembly selection.
+* Variout user interface improvements
+* Fixed various bugs.
+
+Web Store
+* Module installation can be cancelled from the GUI.
+* Shows Module Group, a collection of the varieties of a module.
+* Warns with total size of installation for collective installation or update.
+* Module tile shows their module types if they are not annotation modules.
+
+Result Viewer
+* hg19 and tagsampler results show next to Variant Annotation columns.
+* Less-informative widgets are hidden by default.
+
+Modules
+* Protein Diagram widget on gene tab shows all variants for a gene on a table, whose rows when hovered will highlight corresponding variants on the protein diagram.
+* 1000 Genomes module group and CHASMplus module group have been published.
+* Comma-delimited format reporter and tab-delimited format reporter have been published.
+
 ## 1.4.3
 April 30, 2019
 
