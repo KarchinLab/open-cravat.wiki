@@ -6,11 +6,11 @@ OpenCRAVAT consists of three components: python, the `open-cravat` python packag
 
 Windows and Mac OS installation programs are now available for OpenCRAVAT. 
 
-**Windows users**: [Windows installer](http://karchinlab.org/opencravat/installers/open-cravat-1.4.3.exe)
+**Windows users**: [Windows installer](http://karchinlab.org/opencravat/installers/open-cravat-1.4.4.exe)
 
 Windows Defender may indicate that it prevented an unknown application from running.  If so, click the 'More' link on the message and then select 'Run Anyway'.  An "OpenCRAVAT" icon will be created on the Desktop and the Start Menu. Double-click the OpenCRAVAT icon to launch the web interface. Continue this Quickstart from "install base modules".
 
-**Mac OS users**: [Mac OS installer](http://karchinlab.org/opencravat/installers/OpenCRAVAT.dmg) 
+**Mac OS users**: [Mac OS installer](karchinlab.org/opencravat/installers/OpenCRAVAT.1.4.4.pkg) 
 1. Double-click the downloaded OpenCRAVAT.dmg file to mount it on your computer. After doing so, the "OpenCRAVAT" icon will appear on the Desktop. 
 2. Double-click the icon and a Finder window will appear. 
 3. Drag the "OpenCRAVAT" icon in the Finder window and drop it on "Applications" folder icon. This will install OpenCRAVAT in your Application folder. 
