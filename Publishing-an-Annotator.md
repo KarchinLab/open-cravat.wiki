@@ -1,13 +1,13 @@
-This section explains how to publish an annotator to the Cravat store.
+This section explains how to publish an annotator to the OpenCRAVAT store.
 
 ## Creating an Account
-Publishing an annotator to the Cravat store requires an account. To create an account, use the command-line utility `cravat-admin create-account`. `create-account` requires two arguments, an email username, and a password.
+Publishing an annotator to the OpenCRAVAT store requires an account. To create an account, use the command `cravat-admin create-account`. `create-account` requires two arguments, an email username and a password.
 
 ```bash
 $ cravat-admin create-account user@host.com pw1234
 ```
 
-Upon creating an account, a confirmation email is sent to the user. The email contains a one-time use password verification link that must be clicked to verify the account's creation.
+Upon creating an account, a confirmation email will be sent to the user. The email contains a one-time use password verification link that must be clicked to verify the account's creation.
 
 ## Publishing
 Once an account has been created and verified, publish a cravat module with:
