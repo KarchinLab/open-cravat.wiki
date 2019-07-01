@@ -1,14 +1,14 @@
 
 ## Input File
 
-CRAVAT uses a tab seperated text file as its input data. Each row in a CRAVAT input file describes a genomic variant by the following sequential columns:
-Id, Chromosome, Position, Strand, Reference-Base, Alternate-Base, Sample. The table below describes each field:
+CRAVAT uses a tab separated text file as its input data. Each row in a CRAVAT input file describes a genomic variant by the following sequential columns:
+Chromosome, Position, Strand, Reference-Base, Alternate-Base, and, optionally, Sample. The table below describes each field:
 
 ### Columns
 
 | Column | Description | Example |
 | :----- | :---------- | :------ | 
-| Chromosome | The chomosome, prefixed with `'chr'`. | `'chr22'`, `'chrX'`|
+| Chromosome | The chromosome, prefixed with `'chr'`. | `'chr22'`, `'chrX'`|
 | Position | The numerical position of the nucleotide along the chromosome transcript. | 112501307, 1804372 |
 | Strand | The strand the variant is on. Either `'+'` or `'-'`. | `'+'`, `'-'` |
 | Reference-Base | The reference nucleotide, or a `'-'` for an insertion. | `'G'`, `'AG'`, `'TTCC'`,`'-'` |
@@ -31,9 +31,9 @@ chr12   57094662    +   G   T   s4    var005
 
 ## Internal Files
 
-CRAVAT uses a variety of text based file formats to pass data between modules. These will be invisible to typical users, but are relevant to module developers.
+CRAVAT uses a variety of text based file formats to pass data internally between modules. 
 
-In general, cravat files are tab seperated tabular text files with self defined columns, similar to vcf. They start with a series of comment lines describing the columns in the tabular section, then a header row for the table, then the table itself. A basic example can be seen here:
+In general, cravat files are tab separated tabular text files with self defined columns, similar to vcf. They start with a series of comment lines describing the columns in the tabular section, then a header row for the table, then the table itself. A basic example can be seen here:
 
 ```text
 #column=0,Column0,col0,string
@@ -43,12 +43,11 @@ In general, cravat files are tab seperated tabular text files with self defined 
 row1    1   1.0
 row2    2   2.0
 row3    3   3.0
-...
 ```
 
 ### column definition
 
-The column definition lines define four commas seperated values:
+The column definition lines define four commas separated values:
 
 1. Index: which column in the table this column definition refers to.
 2. Title: a display only title for the column. Used as a header when presenting data to the user. Can be changed at any point without affecting cravat.
@@ -61,11 +60,11 @@ This is a header row for the table, typically using the column titles. It is not
 
 ### table
 
-Tab seperated values. Blank columns should be represented by and empty string.
+Tab separated values. Blank columns should be represented by an empty string.
 
 ## crv
 
-crv files (.crv) are the most basic cravat file. They describe variants based on their genomic position and affect.
+crv files (.crv) are basic cravat files that describe variants based on their genomic position and effect.
 
 ### crv example
 
@@ -188,7 +187,7 @@ Will produce the following files in the directory of `input.txt`:
 |───input.txt.vest.var
 ```
 
-The output file is the `.var` file. It will contain a header that defines the annotator's internal name display name, and column definitions. Following the header will be rows of tab seperated data values.
+The output file is the `.var` file. It will contain a header that defines the annotator's internal name display name, and column definitions. Following the header will be rows of tab separated data values.
 
 An example snippet from `input.txt.vest.var` is as follows:
 
@@ -214,5 +213,4 @@ An example snippet from `input.txt.vest.var` is as follows:
 3	ENST00000374080.7	0.143	0.65145	0.143 ...
 4	ENST00000267622.8	0.541	0.16344	0.541 ...
 5	ENST00000342556.6	0.321	0.31889	0.321 ...
-...
 ```
