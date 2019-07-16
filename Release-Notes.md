@@ -1,3 +1,8 @@
+## 1.4.5
+July 16, 2019
+
+* Fix for bug preventing submission of multiple input files.
+
 ## 1.4.4
 June 17, 2019
 
