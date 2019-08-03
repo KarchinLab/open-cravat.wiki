@@ -1,4 +1,4 @@
-## Update OpenCRAVAT using pip
+### Update OpenCRAVAT using pip
 
 ```
 pip install open-cravat --upgrade --no-cache-dir
@@ -8,7 +8,7 @@ All of your modules should remain installed. If your modules directory is in a n
 
 Make sure to launch wcravat and see if there is any system updates available and module updates available, since a new open-cravat version's web interface can work only with up-to-date widget modules.
 
-## Update using Windows installer
+### Update using Windows installer
 
 Uninstall open-cravat using Programs and Features under Control Panel or using Apps and Features.
 
@@ -16,7 +16,7 @@ Download the latest Windows installer at [Installation Instructions](./1.-Instal
 
 Only open-cravat core programs will be updated while keeping modules, jobs, and configurations intact.
 
-## Update using Mac installer
+### Update using Mac installer
 
 Open Finder. Click "Applications" folder. Move OpenCRAVAT app to Trash.
 
