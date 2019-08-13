@@ -1,3 +1,46 @@
+## 1.5.1
+August 14, 2019
+
+cravat core
+* `cravat-admin info` shows data source version for each module version, if available, as well as the current version.
+* `cravat` options changed: `--startat` for setting the starting stage, `--endat` for setting the ending stage, `--repeat` for setting the stage(s) to repeat, and `--skip` for setting the stage(s) to skip.
+* `cravat` can receive a job configuration file which can direct any argument which can be given with command-line.
+* Revampled how column definitions are handled internally.
+* Gene level annotation is added to variant level annotation.
+* Gene level aggregation is done dynamically with filters.
+* `cravat --version` and `cravat-admin --version` show the version of open-cravat.
+* `cravat-admin ls` shows module titles.
+* `cravat-admin info` shows the explanation on module output columns as well as release note.
+
+cravat GUI
+* Revampled the interface.
+* Annotation modules can be viewed and selected in groups and categories.
+* Connection to the server will not be lost even if the GUI browser tab is left open for a long time.
+* Fixed minor bugs.
+
+Web Store
+* Revampled the interface.
+* Module detail panel shows required modules.
+* Fixed minor bugs.
+
+Result Viewer
+* Revampled the interface.
+* Added Sample Filter which can filter with inclusion and exclusion of samples.
+* Added Gene Filter which can accept a list of HUGO symbols and filter the result with it.
+* Added Smart Filter which can filter multiple columns with one selection.
+* Added Query Builder with which complex custom filters can be built.
+* Widget content can be exported to a png file.
+* Widgets can hide themselves if there is no data for them.
+* Module group names have tooltips which explains the modules.
+* Added module group context menu.
+* Module groups are alphabetically sorted.
+* Table export button will export what is shown and with load and table filter information.
+* A module can have a default set of columns to show, and the Result Viewer has small buttons in the header for each module for expanding, collaping, and bringing back to the default of the columns of the module.
+* Fixed minor bugs.
+
+Modules
+* Added VCF format reporter which can preserve the annotations in the input VCF format file.
+
 ## 1.4.5
 July 16, 2019
 
