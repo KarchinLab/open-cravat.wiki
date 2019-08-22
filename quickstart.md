@@ -18,7 +18,7 @@ Continue this Quickstart from "install base modules".
 
 ## Installing Python Package manually
 
-Alternatively, the OpenCRAVAT Python package can be installed using pip following the instructions below.
+Alternatively, if Python version 3.6 or newer is installed, the OpenCRAVAT Python package can be installed using pip following the instructions below.
 
 ### Install python
 
@@ -30,7 +30,7 @@ Follow the instructions on [python.org](http://www.python.org) to install python
 
 ### Install open-cravat package
 
-Run the following command to install the OpenCRAVAT pip package.
+With Python 3.6 or newer installed, run the following command to install the OpenCRAVAT pip package.
 
 ```
 pip install open-cravat
