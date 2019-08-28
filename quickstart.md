@@ -1,6 +1,6 @@
 # Quickstart
 
-OpenCRAVAT consists of three components: python, the `open-cravat` python package, and a base set of reference data. For advanced users, command line instructions are available in the [command line quickstart page](quickstart-command-line).
+OpenCRAVAT consists of three components: python, the `open-cravat` python package, and a base set of reference data. For advanced users, command line instructions are available in the [Command line quickstart](quickstart-command-line).
 
 ## Installing with Windows or Mac OS Installer
 
@@ -18,9 +18,9 @@ Alternatively, if Python version 3.6 or newer is installed, the OpenCRAVAT Pytho
 
 ### Install python
 
-Follow the instructions on [python.org](http://www.python.org) to install python version 3.6 or newer. You must include pip, python's package manager, in your install.
+Follow the instructions on [python.org](http://www.python.org) to install Python version 3.6 or newer. Pip, python's package manager, must be included in the installation.
 
-**For Mac OS:** We recommend installing Python 3 using the installation file provided at [python.org](http://www.python.org). After installing Python 3, a new terminal should be opened and used to execute the following commands. 
+**For Mac OS:** We recommend installing Python 3 using the installation file provided at [python.org](http://www.python.org). After installing Python 3, a new terminal must be opened to execute the following commands. 
 
 **For Ubuntu:** pip3 provided by apt does not install executables properly. We recommend the following steps before proceeding. `sudo apt remove python-pip` if pip3 has already been installed with apt. Then `wget https://bootstrap.pypa.io/get-pip.py` and `sudo python3 get-pip.py`.
 
