@@ -13,7 +13,7 @@ The analysis performed by OpenCRAVAT depends upon user-selected annotation and v
 
 ## OpenCRAVAT Processing
 
-![CRAVAT_Components](figures/OpenCRAVAT_Components.png)
+![CRAVAT_Components](figures/OC_schematic.png)
 
 When the cravat program is run, it will execute a series of modules required for variant analysis.  First, the appropriate converter will be run to parse the input variant file.  Next, a mapper module will determine the transcripts and associated genes affected by each variant including protein impact.  Then cravat runs all of the requested/installed annotation modules and after all annotation is complete, an aggregator program collects and collates the results into a SQLite database.  Finally, reporter modules are run to produce the requested format of results.
 
