@@ -4,17 +4,13 @@ OpenCRAVAT consists of three components: python, the `open-cravat` python packag
 
 ## Installing with Windows or Mac OS Installer
 
-Windows and Mac OS installation programs are now available for OpenCRAVAT. 
-
 **Windows users**: [Windows installer](http://karchinlab.org/opencravat/installers/open-cravat-1.5.2.exe)
 
-Windows Defender may indicate that it prevented an unknown application from running.  If so, click the 'More' link on the message and then select 'Run Anyway'.  An "OpenCRAVAT" icon will be created on the Desktop and the Start Menu. Double-click the OpenCRAVAT icon to launch the web interface. Continue this Quickstart from "install base modules".
+Windows Defender may indicate that it prevented an unknown application from running.  If so, click the 'More' link on the message and then select 'Run Anyway'.  An "OpenCRAVAT" icon will be created on the Desktop and the Start Menu. Continue this Quickstart from "Install base modules".
 
 **Mac OS users**: [Mac OS installer](http://karchinlab.org/opencravat/installers/OpenCRAVAT.1.5.2.pkg) 
 
-Right-click the downloaded file and select "Open". Your Mac may ask you to confirm stating that the file was not downloaded from the App Store. Click "Open" button. Just double-clicking the installer may not enable this "Open" option.
-
-Continue this Quickstart from "install base modules".
+Right-click the downloaded file and select "Open". Your Mac may ask you to confirm stating that the file was not downloaded from the App Store. Click "Open" button. Just double-clicking the installer may not enable this "Open" option. Continue this Quickstart from "Install base modules".
 
 ## Installing Python Package manually
 
@@ -40,7 +36,7 @@ Depending on your python configuration, the base command for pip may be be `pip3
 
 If you use Windows and your Python 3 is installed inside of a system-level folder such as "C:\Program Files", you may have a problem with running open-cravat without admin privilege. In this case, we recommend installing Python 3 outside of system-level folders and then installing OpenCRAVAT.
 
-## Install required base modules
+## Install base modules
 
 Now that the OpenCRAVAT python package is installed, you must install the base modules. This can be done either through OpenCRAVAT's web interface, or though the command line interface. This quickstart will continue with instructions using the web interface. Command line instructions are available in the [command line quickstart page](quickstart-command-line).
 
