@@ -4,7 +4,8 @@
 
 ## Overview
 
-![CRAVAT_Overview](figures/OpenCRAVAT_Overview3.png)
+<img src="figures/OpenCRAVAT_Overview3.png" width="400">
+
 
 OpenCRAVAT is a modular python package that is available in the pip [PyPI repository](https://pypi.org/project/open-cravat/).  It takes a file of genomic variants as input. The most common input format is a VCF file but other formats are supported including dbSNP identifiers, 23&Me and Ancestry.com file formats. 
 
