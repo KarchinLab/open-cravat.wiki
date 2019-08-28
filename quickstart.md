@@ -1,8 +1,8 @@
 # Quickstart
 
-OpenCRAVAT consists of three components: python, the `open-cravat` python package, and a base set of reference data. 
+OpenCRAVAT consists of three components: python, the `open-cravat` python package, and a base set of reference data. For advanced users, command line instructions are available in the [command line quickstart page](quickstart-command-line).
 
-## NEW! Installing with Windows or Mac OS Installer
+## Installing with Windows or Mac OS Installer
 
 Windows and Mac OS installation programs are now available for OpenCRAVAT. 
 
