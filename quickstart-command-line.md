@@ -1,6 +1,16 @@
 # Command line quickstart
 
-Do not start this section until you have finished installing the OpenCRAVAT pip package. Instructions to do so are [here](./quickstart).
+## Installing Python Package manually
+
+If Python version 3.6 or newer is installed, run the following command to install the OpenCRAVAT pip package.
+
+```
+pip install open-cravat
+```
+
+Depending on your python configuration, the base command for pip may be be `pip3` instead of `pip`. `sudo` should be avoided in installing open-cravat.
+
+If you use Windows and your Python 3 is installed inside of a system-level folder such as "C:\Program Files", you may have a problem with running open-cravat without admin privilege. In this case, we recommend installing Python 3 outside of system-level folders and then installing OpenCRAVAT.
 
 ## Install Base Components
 
