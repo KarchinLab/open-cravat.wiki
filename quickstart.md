@@ -50,7 +50,7 @@ This will start a python server in the shell it was run in. It will also open yo
 
 The initial page of the web interface looks like this.
 
-![](figures/initial_submit.png)
+![](figures/initial_submit2.png)
 
 Click the **Install system modules** button to download the required system files. One of the modules, UCSC hg38 Gene Mapper, requires approximately 2 Gb of reference data, and may not download quickly. Download progress will appear in the bottom of the screen. Leaving the page will not affect the downloads.
 
