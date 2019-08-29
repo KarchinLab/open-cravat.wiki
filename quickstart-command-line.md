@@ -8,7 +8,7 @@ If Python version 3.6 or newer is installed, run the following command to instal
 pip install open-cravat
 ```
 
-Depending on your python configuration, the base command for pip may be be `pip3` instead of `pip`. `sudo` should be avoided in installing open-cravat.
+Depending on your python configuration, the base command for pip may be be `pip3` instead of `pip`. `sudo` should be avoided in installing OpenCRAVAT.
 
 If you use Windows and your Python 3 is installed inside of a system-level folder such as "C:\Program Files", you may have a problem with running open-cravat without admin privilege. In this case, we recommend installing Python 3 outside of system-level folders and then installing OpenCRAVAT.
 
