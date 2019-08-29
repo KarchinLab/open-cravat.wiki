@@ -58,11 +58,11 @@ Click the **Install system modules** button to download the required system file
 
 Once the base install is finished, navigate to the store tab. It should now show available annotators.
 
-![](figures/store_screenshot.png)
+![](figures/store_screenshot2.png)
 
 We will install the ClinVar module, as it is relatively small. Clicking on the ClinVar panel will open up a detail panel for that module.
 
-![](figures/ClinVar_screenshot.png)
+![](figures/ClinVar_screenshot2.png)
 
 The "Install" button on the top right will install ClinVar. After the installation is finished, navigate back to the Jobs tab to submit a test job.
 
