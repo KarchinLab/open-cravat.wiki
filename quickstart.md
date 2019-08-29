@@ -68,7 +68,7 @@ The "Install" button on the top right will install ClinVar. After the installati
 
 ## Submitting a job
 
-![](figures/Submission_screen.png)
+![](figures/Submission_screen2.png)
 
 To submit a test job, click on either the **VCF** or **tsv** buttons underneath the text box in the **Variants** panel. This will load in a few example variants. Next, click the **Annotate** button at the bottom to submit the job.
 
@@ -78,4 +78,4 @@ When a job is finished, launch the web viewer in a new tab by clicking the **Lau
 
 ## Stopping the web interface
 
-In the terminal that is running `wcravat`, press Ctrl-c. On some operating systems, Ctrl-c may be not execute correctly. In that case, press Ctrl-break. If your computer does not have a break key, usually there is a key combination with the same effect such as: Ctrl+Fn+Esc, Ctrl+Fn+B, Ctrl+Fn+F11, Ctrl+Fn+Shift.
+In the terminal that opened with OpenCRAVAT, press Cancel and then Quit. 
