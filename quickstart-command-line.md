@@ -18,7 +18,7 @@ Now that the OpenCRAVAT python package is installed, you must install the base c
 
 `cravat-admin install-base`
 
-One of the base components, hg38 gene mapper, requires downloading 2 Gb of data, and can take ~15 minutes to install.
+One of the base components, hg38 gene mapper, requires downloading 2 Gb of data.
 
 ## Install an Annotator
 
