@@ -1,20 +1,16 @@
 # Quickstart
 
-OpenCRAVAT consists of three components: python, the `open-cravat` python package, and a base set of reference data. 
+OpenCRAVAT consists of three components: python, the `open-cravat` python package, and a base set of reference data. For advanced users, command line instructions are available in the [Command line quickstart](quickstart-command-line).
 
-## NEW! Installing with Windows or Mac OS Installer
-
-Windows and Mac OS installation programs are now available for OpenCRAVAT. 
+## Installing with Windows or Mac OS Installer
 
 **Windows users**: [Windows installer](http://karchinlab.org/opencravat/installers/open-cravat-1.5.2.exe)
 
-Windows Defender may indicate that it prevented an unknown application from running.  If so, click the 'More' link on the message and then select 'Run Anyway'.  An "OpenCRAVAT" icon will be created on the Desktop and the Start Menu. Double-click the OpenCRAVAT icon to launch the web interface. Continue this Quickstart from "install base modules".
+Windows Defender may indicate that it prevented an unknown application from running.  If so, click the 'More' link on the message and then select 'Run Anyway'.  An "OpenCRAVAT" icon will be created on the Desktop and the Start Menu. Continue this Quickstart from "Install base modules".
 
 **Mac OS users**: [Mac OS installer](http://karchinlab.org/opencravat/installers/OpenCRAVAT.1.5.2.pkg) 
 
-Right-click the downloaded file and select "Open". Your Mac may ask you to confirm stating that the file was not downloaded from the App Store. Click "Open" button. Just double-clicking the installer may not enable this "Open" option.
-
-Continue this Quickstart from "install base modules".
+Right-click the downloaded file and select "Open". Your Mac may ask you to confirm stating that the file was not downloaded from the App Store. Click "Open" button. Just double-clicking the installer may not enable this "Open" option. Continue this Quickstart from "Install base modules".
 
 ## Installing Python Package manually
 
@@ -22,9 +18,9 @@ Alternatively, if Python version 3.6 or newer is installed, the OpenCRAVAT Pytho
 
 ### Install python
 
-Follow the instructions on [python.org](http://www.python.org) to install python version 3.6 or newer. You must include pip, python's package manager, in your install.
+Follow the instructions on [python.org](http://www.python.org) to install Python version 3.6 or newer. Pip, python's package manager, must be included in the installation.
 
-**For Mac OS:** We recommend installing Python 3 using the installation file provided at [python.org](http://www.python.org). After installing Python 3, a new terminal should be opened and used to execute the following commands. 
+**For Mac OS:** We recommend installing Python 3 using the installation file provided at [python.org](http://www.python.org). After installing Python 3, a new terminal must be opened to execute the following commands. 
 
 **For Ubuntu:** pip3 provided by apt does not install executables properly. We recommend the following steps before proceeding. `sudo apt remove python-pip` if pip3 has already been installed with apt. Then `wget https://bootstrap.pypa.io/get-pip.py` and `sudo python3 get-pip.py`.
 
@@ -40,7 +36,7 @@ Depending on your python configuration, the base command for pip may be be `pip3
 
 If you use Windows and your Python 3 is installed inside of a system-level folder such as "C:\Program Files", you may have a problem with running open-cravat without admin privilege. In this case, we recommend installing Python 3 outside of system-level folders and then installing OpenCRAVAT.
 
-## Install required base modules
+## Install base modules
 
 Now that the OpenCRAVAT python package is installed, you must install the base modules. This can be done either through OpenCRAVAT's web interface, or though the command line interface. This quickstart will continue with instructions using the web interface. Command line instructions are available in the [command line quickstart page](quickstart-command-line).
 
@@ -62,11 +58,11 @@ Click the **Install system modules** button to download the required system file
 
 Once the base install is finished, navigate to the store tab. It should now show available annotators.
 
-![](figures/store_screenshot.png)
+![](figures/store_screenshot2.png)
 
 We will install the ClinVar module, as it is relatively small. Clicking on the ClinVar panel will open up a detail panel for that module.
 
-![](figures/ClinVar_screenshot.png)
+![](figures/ClinVar_screenshot2.png)
 
 The "Install" button on the top right will install ClinVar. After the installation is finished, navigate back to the Jobs tab to submit a test job.
 

@@ -13,13 +13,13 @@ The analysis performed by OpenCRAVAT depends upon user-selected annotation and v
 
 ## OpenCRAVAT Processing
 
-![CRAVAT_Components](figures/OC_schematic.png)
+<img src="figures/OC_schematic.png" width="400">
 
 When the cravat program is run, it will execute a series of modules required for variant analysis.  First, the appropriate converter will be run to parse the input variant file.  Next, a mapper module will determine the transcripts and associated genes affected by each variant including protein impact.  Then cravat runs all of the requested/installed annotation modules and after all annotation is complete, an aggregator program collects and collates the results into a SQLite database.  Finally, reporter modules are run to produce the requested format of results.
 
 ## Available Annotators
 
-As of 6/6/2019, openCRAVAT has the following annotators available, with more on the way.
+As of 8/28/2019, openCRAVAT has the following annotators available, with more on the way.
 
 - _Gene-level annotators:_ BioGRID, Cancer Gene Census, Cancer Gene Landscape, CIViC Gene, COSMIC Gene, Essential Genes, ExAC Gene and CNV, gnomAD, GTEx, HGVS Format, InterPro, LINSIGHT, MuPIT, gnomAD Gene, Gene Ontology, HGDP, IntAct, LoFtool, MuPIT, NCBI Gene, NDEx, P(rec), p(HI), PubMed, RVIS, TARGET, UniProt, VEST
 - _Variant-level annotators:_ ABraOM, BRCA1 Multiplex Assay, CHASMplus, CIViC, ClinVar, COSMIC, dbSNP, denovo-DB, ESP6500, FATHMM, Flanking Sequence, GERP++, GHIS, GRASP, GWAS Catalog, Mutation Assessor, MutPred, ncRNA, Phast Cons, PhD-SNPg, PhyloP, Promoter IR, Pseudogene, Repeat Sequences, REVEL, SiPhy, 1000 Genomes, 1000 Genomes-Ad Mixed American, 1000 Genomes-African, 1000 Genomes-East Asian, 1000 Genomes-European, 1000 Genomes-South Asian, UK10k Cohorts, VEST, VISTA Enhancer Browser
