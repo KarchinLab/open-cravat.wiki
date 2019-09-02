@@ -1,3 +1,36 @@
+##1.5.2
+August 29, 2019
+
+cravat core
+
+* Added result database migration utility which upgrades the open-cravat result sqlite files to be readable by OpenCRAVAT 1.5.2.
+* Presence or absence of a module is more correctly detected.
+* When update of a module fails in the middle, the module is correctly detected as uninstalled.
+* If modules directory is gone, `cravat` and `cravat-admin` notifies and interactively resolve the issue with user input.
+
+cravat GUI
+
+* If modules directory is gone, `wcravat` notifies and handles gracefully so that a new modules directory can be entered or the missing one can be attached again.
+* Clearing browser cache is not needed anymore to reflect new versions.
+* More detailed job status in the job list is provided when converters, aggregators, and post-aggregators run.
+* Minor UI improvements and bug fixes
+
+Web Store
+* Clearing browser cache is not needed anymore to reflect new versions.
+
+Result Viewer
+
+* Clearing browser cache is not needed anymore to reflect new versions.
+* Minor UI improvements and bug fixes
+
+Modules
+
+* VCF format reporter which preserves input files' annotation information
+* GWAS Catalog annotator
+* Improved 23andme and ancestrydna converters so that they fill in reference bases.
+* UI improvements of widgets
+* Minor bug fixes
+
 ## 1.5.1
 August 14, 2019
 
