@@ -5,6 +5,7 @@ OpenCRAVAT can be run via the [Web Interface](./5.-Web-Interface) or [Command li
 
 Submitting multiple input files is supported by OpenCRAVAT. The system will automatically merge and deduplicate your input files, and will only process each unique variant once. As a result, expected runtime for multiple input files depends on the uniqueness of the variants in each file. Runtimes will be the same as if each unique variant was submitted in a single file. OpenCRAVAT can process arbitrarily large numbers of input files. However, it may be hard to navigate the web viewer when more than 10 input files are used.
 
+There are two input file formats currently supported by default: 
 
 ### VCF Input Format
 
