@@ -1,3 +1,13 @@
+## 1.5.3
+September 3, 2019
+
+cravat core
+* In report generation for a job, the gene level annotators used for the job do not need to exist on the system.
+
+Result Viewer
+* Fixed a bug where the result loading spinner does not disappear if the number of input variants is more than 100,000.
+* Fixed the table header filter for "Coding" column.
+
 ## 1.5.2
 August 29, 2019
 
