@@ -55,7 +55,7 @@ The basic CRAVAT variant input file is a tab separated text file. Each row in a 
 
 | Column | Description | Example |
 | :----- | :---------- | :------ | 
-| Chromosome | The chomosome, prefixed with `'chr'`. | `'chr22'`, `'chrX'`|
+| Chromosome | The chromosome, prefixed with `'chr'`. | `'chr22'`, `'chrX'`|
 | Position | The numerical position of the nucleotide along the chromosome transcript. | 112501307, 1804372 |
 | Strand | The strand the variant is on. Either `'+'` or `'-'`. | `'+'`, `'-'` |
 | Reference-Base | The reference nucleotide, or a `'-'` for an insertion. Can be left empty for substitution if reference is unknown | `'G'`, `'AG'`, `'TTCC'`,`'-'` |
