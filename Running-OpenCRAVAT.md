@@ -1,5 +1,5 @@
 ### Getting Started
-OpenCRAVAT can be run via the [Web Interface](./5.-Web-Interface) or [Command line](./2.-Running-cravat).
+OpenCRAVAT can be run via the [Web Interface](./5.-Web-Interface) or [Command line](./2.-Running-cravat). Upon completion of an annotation run, results be viewed in the [Interactive Viewer](./3.-Viewing-Results) or by viewing the outputted files. 
 
 ### Input of multiple files 
 
