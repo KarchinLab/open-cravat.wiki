@@ -9,12 +9,13 @@ OpenCRAVAT web server supports web API for submitting a job, checking the status
   * Produces: a JSON object, notable fields of which are as follows.
     * status['status']: 'Submitted' for successful job submission
     * id: job ID of the submitted job
-    * Form data parameters:
-      * annotators: list. Annotation modules
-      * reports: list. Report types
-      * assembly: string. Genome assembly of input
-      * forcedinputformat: string. Input format
-      * note: string
+  * Form data parameters:
+    * annotators: list. Annotation modules
+    * reports: list. Report types
+    * assembly: string. Genome assembly of input
+    * forcedinputformat: string. Input format
+    * note: string
+  * File data: "file_x" where x is a number from 0 should be used to enumerate input files. Multiple files can be submitted as one job.
 
 ## Checking job status
    * Method: GET
