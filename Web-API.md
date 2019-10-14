@@ -1,6 +1,6 @@
 (OpenCRAVAT 1.6.0 feature)
 
-OpenCRAVAT web server supports web API for submitting a job, checking the status of a job, creating a job report, and downloading a job report.
+OpenCRAVAT web server supports web API for submitting a job, checking the status of a job, creating a job report, and downloading a job report. Examples below are in Python, using `requests` module.
 
 ## Submitting a job
   * Method: POST
