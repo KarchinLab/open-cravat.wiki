@@ -16,7 +16,7 @@ OpenCRAVAT web server supports web API for submitting a job, checking the status
       * forcedinputformat: string. Input format
       * note: string
 
- * Checking job status
+### Checking job status
    * Method: GET
    * Location: /submit/jobs/JOBID/status (replace JOBID with the "id" value obtained from the response of the submission POST request.)
    * Produces: a JSON object, notable fields of which are as follows.
