@@ -17,6 +17,10 @@ OpenCRAVAT web server supports web API for submitting a job, checking the status
     * note: string
   * File data: "file_x" where x is a number from 0 should be used to enumerate input files. Multiple files can be submitted as one job.
 
+Example: ```
+r=requests.post('http://localhost:8060/submit/submit', files={'file_0':open('input')}, json={"options": {'annotators': ['clinvar'], 'reports': ['text'], 'assembly': 'hg38', 'note': 'test run'}})
+```
+
 ## Checking job status
    * Method: GET
    * Location: /submit/jobs/JOBID/status (replace JOBID with the "id" value obtained from the response of the submission POST request.)
