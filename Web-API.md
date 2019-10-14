@@ -49,7 +49,7 @@ Example:
 'done'
 ```
 
-## Getting report types available for download
+## Checking report files available for download
    * Method: GET
    * Location: /submit/jobs/JOBID/reports
    * Produces: a JSON list with the report types the files for which are available for download
