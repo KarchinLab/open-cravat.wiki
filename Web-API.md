@@ -3,7 +3,7 @@
 OpenCRAVAT web server supports web API for submitting a job, checking the status of a job, creating a job report, and downloading a job report.
 
 * Submitting a job
- * Method: POST
+  * Method: POST
  * Location: /submit/submit
  * Consumes: Multipart/form-data
  * Produces: a JSON object, notable fields of which are as follows.
