@@ -38,12 +38,27 @@ r=requests.get('http://localhost:8060/submit/jobs/191014-194928/status')
    * Location: /submit/jobs/JOBID/reports
    * Produces: list. Report types the files for which are available for download
 
+Example:
+```
+r=requests.get('http://localhost:8060/submit/jobs/191014-194928/reports')
+```
+
 ## Creating report files
    * Method: POST
    * Location: /submit/jobs/JOBID/reports/REPORTTYPE (replace JOBID with the "id" value obtained from the response of the submission POST request and REPORTTYPE with a report type string.)
    * Produces: string. "done" means normal return.
 
+Example:
+```
+r=requests.post('http://localhost:8060/submit/jobs/191014-194928/reports/vcf')
+```
+
 ## Downloading report files
    * Method: GET
    * Location: /submit/jobs/JOBID/reports/REPORTTYPE (replace JOBID with the "id" value obtained from the response of the submission POST request and REPORTTYPE with a report type string.)
    * Produces: HTTP(S) response with a report file. See "Content-Type" in its headers for the type of the file and "Content-Disposition" for the filename of the file.
+
+Example:
+```
+r=requests.get('http://localhost:8060/submit/jobs/191014-194928/reports/vcf')
+```
