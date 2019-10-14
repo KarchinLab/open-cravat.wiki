@@ -1,0 +1,73 @@
+(OpenCRAVAT 1.6.0 feature)
+
+OpenCRAVAT web server supports web API for submitting a job, checking the status of a job, creating a job report, and downloading a job report.
+
+	* 
+Submitting a job
+
+		* 
+Method: POST
+		* 
+Location: /submit/submit
+		* 
+Consumes: Multipart/form-data
+		* 
+Produces: a JSON object, notable fields of which are as follows.
+
+			* 
+status['status']: 'Submitted' for successful job submission
+			* 
+id: job ID of the submitted job
+		* 
+Form data parameters (* = essential parameters):
+
+			* 
+annotators: list. Annotation modules
+			* 
+reports: list. Report types
+			* 
+assembly: string. Genome assembly of input
+			* 
+forcedinputformat: string. Input format
+			* 
+note: string
+	* 
+Checking job status
+
+		* 
+Method: GET
+		* 
+Location: /submit/jobs/JOBID/status (replace JOBID with the "id" value obtained from the response of the submission POST request.)
+		* 
+Produces: a JSON object, notable fields of which are as follows.
+
+			* 
+status: string. Latest status update of the job. When the job finishes, it will be "Finished".
+	* 
+Getting report types available for download
+
+		* 
+Method: GET
+		* 
+Location: /submit/jobs/JOBID/reports
+		* 
+Produces: list. Report types the files for which are available for download
+	* 
+Creating report files
+
+		* 
+Method: POST
+		* 
+Location: /submit/jobs/JOBID/reports/REPORTTYPE (replace JOBID with the "id" value obtained from the response of the submission POST request and REPORTTYPE with a report type string.)
+		* 
+Produces: string. "done" means normal return.
+	* 
+Downloading report files
+
+		* 
+Method: GET
+		* 
+Location: /submit/jobs/JOBID/reports/REPORTTYPE (replace JOBID with the "id" value obtained from the response of the submission POST request and REPORTTYPE with a report type string.)
+		* 
+Produces: HTTP(S) response with a report file. See "Content-Type" in its headers for the type of the file and "Content-Disposition" for the filename of the file.
+
