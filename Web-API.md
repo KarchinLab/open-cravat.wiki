@@ -28,6 +28,11 @@ r=requests.post('http://localhost:8060/submit/submit', files={'file_0':open('inp
    * Produces: a JSON object, notable fields of which are as follows.
      * status: string. Latest status update of the job. When the job finishes, it will be "Finished".
 
+Example:
+```
+r=requests.get('http://localhost:8060/submit/jobs/191014-194928/status')
+```
+
 ## Getting report types available for download
    * Method: GET
    * Location: /submit/jobs/JOBID/reports
