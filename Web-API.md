@@ -2,10 +2,12 @@
 
 OpenCRAVAT GUI supports web API for submitting a job, checking the status of a job, creating a job report, and downloading a job report. Examples below are in Python, using `requests` module.
 
-**Instruction below is based on OpenCRAVAT GUI run in the personal mode. If OpenCRAVAT GUI is run with --server option (server mode), a session should be obtained and logged in first.**
+**Instruction below is based on OpenCRAVAT GUI run in the personal mode. If OpenCRAVAT GUI is run with --server option (server mode), a session should be obtained and logged in first, as shown below.**
 
 > import requests
+
 > s = requests.Session()
+
 > s.get('http://localhost:8060/server/login', params={'username': 'USERNAME', 'password': 'PASSWORD'})
 
 ## Submitting a job
