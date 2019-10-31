@@ -4,11 +4,11 @@ OpenCRAVAT GUI supports web API for submitting a job, checking the status of a j
 
 **Instruction below is based on OpenCRAVAT GUI run in the personal mode. If OpenCRAVAT GUI is run with --server option (server mode), a session should be obtained and logged in first, as shown below. Then, replace `requests.get` and `requests.post` in the examples on this page with `session.get` and `session.post`.**
 ```
->>> import requests
->>> session = requests.Session()
->>> session.get('http://localhost:8060/server/login', params={'username': 'USERNAME', 'password': 'PASSWORD'})
+>>>import requests
+>>>session = requests.Session()
+>>>session.get('http://localhost:8060/server/login', params={'username': 'USERNAME', 'password': 'PASSWORD'})
 (Then, to log out from the session)
->>> session.get('http://localhost:8060/server/logout')
+>>>session.get('http://localhost:8060/server/logout')
 ```
 
 ## Submitting a job
@@ -29,7 +29,7 @@ OpenCRAVAT GUI supports web API for submitting a job, checking the status of a j
 Example: 
 ```
 >>>r=requests.post('http://localhost:8060/submit/submit', files={'file_0':open('input')}, json={"options": {'annotators': ['clinvar'], 'reports': ['text'], 'assembly': 'hg38', 'note': 'test run'}})
->>>>>> r.json()
+>>>r.json()
 {"job_dir": "/home/user1/open-cravat/jobs/default/191014-194928", "id": "191014-194928", "run_name": "input", "assembly": "hg38", "db_path": "/home/user1/open-cravat/jobs/default/191014-194928/input.sqlite", "orig_input_fname": ["input"], "orig_input_path": ["/home/user1/open-cravat/jobs/default/191014-194928/input"], "submission_time": "2019-10-14T19:49:31.995753", "viewable": false, "note": "", "status": "Finished", "reports": [], "open_cravat_version": "1.6.0", "annotators": [], "num_input_var": 58, "num_unique_var": 55, "num_error_input": 0, "annotator_version": {}}
 ```
 
