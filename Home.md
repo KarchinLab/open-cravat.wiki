@@ -38,6 +38,7 @@ For a simple introduction to running OpenCRAVAT, please consult the [Quickstart 
 
 ## How to cite
 
-Pagel, KA et al "OpenCRAVAT, an open source collaborative platform for the annotation of human genetic variation." bioRxiv (2019): 794297.
+OpenCRAVAT, an open source collaborative platform for the annotation of human genetic variation
+Kymberleigh A Pagel, Rick Kim, Kyle Moad, Ben Busby, Lily Zheng, Matthew Hynes-Grace, Collin Tokheim, Michael Ryan,  Rachel Karchin. doi: https://doi.org/10.1101/794297 
 
  OpenCRAVAT users are encouraged to cite individual annotations used in their study analysis. 
