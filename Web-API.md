@@ -42,7 +42,7 @@ Example:
 Example:
 ```
 >>>r=requests.get('http://localhost:8060/submit/jobs/191014-194928/status')
->>>r.json()
+>>>r.json()['status']
 "Finished"
 ```
 
