@@ -1,3 +1,37 @@
+## 1.6.0
+November 8, 2019
+
+open-cravat-server
+* An add-on pip package [open-cravat-server](https://github.com/KarchinLab/open-cravat-server) has been released for supporting multiple users in OpenCRAVAT web server.
+
+cravat core
+* `cravat-admin install/uninstall/update` has `-y` option to bypass confirmation.
+* Modules can have a warning message regarding commercial usage.
+* `cravat` terminates if absent module(s) are requested for a run.
+* Improved memory usage of the input format converter step.
+* Supports simpler secondary module definition without match and use columns.
+* `aggregator` uses an injection-safe way to execute sqlite3 commands.
+* Genome assembly is now a mandatory option for running `cravat`, but a default value can be set in cravat.yml.
+* Minor bug fixes
+
+GUI
+* Added support for HTTPS connection.
+* Number of concurrently running jobs can be set on OpenCRAVAT web interface.
+* Number of concurrently running annotators per job can be set on OpenCRAVAT web interface.
+* Aborted jobs show as "Aborted" on the job list.
+* Shows a progress bar for the upload of input files while a job is submitted.
+* OpenCRAVAT web interface functions without internet connection (Web store will be disabled. Job submission and the result viewer will be functional).
+* GUI can be open with the root URL and port.
+* Minor bug fixes
+
+Web API
+* Added web API for job submission, checking the status of submitted jobs, generating report files for jobs, checking the presence of report files for jobs, and downloading generated report files.
+
+Result Viewer
+* Result viewer URL does not show the internal path to result databases.
+* Gene list of Smart Filter can have empty lines.
+* Minor bug fixes
+
 ## 1.5.3
 September 3, 2019
 
