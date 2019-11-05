@@ -79,3 +79,9 @@ When a job is finished, launch the web viewer in a new tab by clicking the **Lau
 ## Stopping the web interface
 
 In the terminal that opened with OpenCRAVAT, press Cancel and then Quit. 
+
+## Multiuser support
+
+open-cravat-multiuser is an add-on package to OpenCRAVAT which adds the support for multiple user accounts to OpenCRAVAT.
+
+For details of multiuser support in OpenCRAVAT, see [this page]().
