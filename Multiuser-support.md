@@ -67,3 +67,23 @@ Click the change password icon to change your password. Enter your current passw
 Click the logout button to logout. You will be redirected to the login page.
 
 ![](figures/multiuser_main_1.png)
+
+## Admin operations
+
+### Login
+
+Initially, the username and the password for the admin account are `admin` and `admin`, respectively. We strongly recommend changing the admin password after the initial login.
+
+### Jobs tab
+
+`admin` account cannot submit jobs and the job list on the Jobs tab of the main page will show an additional column which will have the username of each job in the list.
+
+![](figures/multiuser_admin_1.png)
+
+Jobs under `default` username are the jobs submitted through `wcravat` without `--multiuser` option.
+
+### Admin tab
+
+Admin tab shows job statistics. Choose the date range of interest in `Date range` and click `Update`. Click `Export` to get the statistics as a tab-separated file.
+
+![](figures/multiuser_admin_2.png)
