@@ -6,7 +6,8 @@
 From version 1.6.0, Windows and Mac installer of OpenCRAVAT will include open-cravat-multiuser package, and thus the above install command is not necessary if OpenCRAVAT 1.6.0 or higher is installed with Windows or Mac installer.
 +
 
-+If your OpenCRAVAT was installed with pip, install open-cravat-multiuser package with the below command.
++
+If your OpenCRAVAT was installed with pip, install open-cravat-multiuser package with the below command.
 
 `pip install open-cravat-multiuser`
 
