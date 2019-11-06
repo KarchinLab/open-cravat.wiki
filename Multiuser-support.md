@@ -90,4 +90,8 @@ Admin tab shows job statistics. Choose the date range of interest in `Date range
 
 ### System setting
 
-Settings icon (triple bar icon at the top right corner of the main page of OpenCRAVAT web interface) will show only when logged in as `admin`. Details of the system setting is [here](https://github.com/KarchinLab/open-cravat/wiki/5.-Web-Interface).
+Settings icon (triple bar icon at the top right corner of the main page of OpenCRAVAT web interface) will show only when logged in as `admin`. Details of the system setting is [here](https://github.com/KarchinLab/open-cravat/wiki/5.-Web-Interface#system-setting).
+
+### HTTPS support
+
+OpenCRAVAT can support HTTPS on its own. For details, see [here](https://github.com/KarchinLab/open-cravat/wiki/5.-Web-Interface#https-support).
