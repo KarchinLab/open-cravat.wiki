@@ -20,7 +20,7 @@ While launching OpenCRAVAT server with `wcravat`, add `--multiuser` option to tu
 
 ### Creating a user account
 
-`wcravat --multiuser` will launch your default browser and open `http://localhost:8060/server/nocache/login.html`. The domain name and port (`localhost:8060`) can be different if your OpenCRAVAT is hosted somewhere else than your local machine. Web protocol can be HTTP or HTTPS, depending on setup. How to enable HTTPS connection in OpenCRAVAT is explained at the bottom of this page. On this page, `http://localhost:8060` will be used as the web protocol, domain, and port for simplicity. The login page can be accessed also with just `http://localhost:8060`.
+`wcravat --multiuser` will launch your default browser and open `http://localhost:8060/server/nocache/login.html`. The domain name and port (`localhost:8060`) can be different if your OpenCRAVAT is hosted somewhere else than your local machine. Web protocol can be HTTP or HTTPS, depending on setup. How to enable HTTPS connection in OpenCRAVAT is explained [here](https://github.com/KarchinLab/open-cravat/wiki/5.-Web-Interface). On this page, `http://localhost:8060` will be used as the web protocol, domain, and port for simplicity. The login page can be accessed also with just `http://localhost:8060`.
 
 ![](figures/multiuser_login.png)
 
