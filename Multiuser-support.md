@@ -6,9 +6,9 @@
 
 * If your OpenCRAVAT was installed with pip, install open-cravat-multiuser package with the below command.
 
-  + `pip install open-cravat-multiuser`
+  `pip install open-cravat-multiuser`
 
-  + open-cravat-multiuser requires [OpenCRAVAT](https://github.com/KarchinLab/open-cravat) >= 1.6.0, aiohttp_session, and cryptography pip packages, which will be installed automatically by the above installation command, if missing.
+  open-cravat-multiuser requires [OpenCRAVAT](https://github.com/KarchinLab/open-cravat) >= 1.6.0, aiohttp_session, and cryptography pip packages, which will be installed automatically by the above installation command, if missing.
 
 ## Turning on multiuser support
 
