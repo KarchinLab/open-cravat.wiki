@@ -2,13 +2,13 @@
 
 ## Installation and requirements
 
-1. From version 1.6.0, Windows and Mac installer of OpenCRAVAT will include open-cravat-multiuser package, and thus the above install command is not necessary if OpenCRAVAT 1.6.0 or higher is installed with Windows or Mac installer.
+*From version 1.6.0, Windows and Mac installer of OpenCRAVAT will include open-cravat-multiuser package, and thus the above install command is not necessary if OpenCRAVAT 1.6.0 or higher is installed with Windows or Mac installer.
 
-2. If your OpenCRAVAT was installed with pip, install open-cravat-multiuser package with the below command.
+*If your OpenCRAVAT was installed with pip, install open-cravat-multiuser package with the below command.
 
-`pip install open-cravat-multiuser`
+   `pip install open-cravat-multiuser`
 
-open-cravat-multiuser requires [OpenCRAVAT](https://github.com/KarchinLab/open-cravat) >= 1.6.0, aiohttp_session, and cryptography pip packages, which will be installed automatically by the above installation command, if missing.
+   open-cravat-multiuser requires [OpenCRAVAT](https://github.com/KarchinLab/open-cravat) >= 1.6.0, aiohttp_session, and cryptography pip packages, which will be installed automatically by the above installation command, if missing.
 
 ## Turning on multiuser support
 
