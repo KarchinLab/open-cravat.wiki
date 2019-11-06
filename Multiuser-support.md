@@ -20,7 +20,7 @@ While launching OpenCRAVAT server with `wcravat`, add `--multiuser` option to tu
 
 ### Creating a user account
 
-`wcravat --multiuser` will launch your default browser and open `http://localhost:8060/server/nocache/login.html`. The domain name and port (`localhost:8060`) can be different if your OpenCRAVAT is hosted somewhere else than your local machine. Web protocol can be HTTP or HTTPS, depending on setup. How to enable HTTPS connection in OpenCRAVAT is explained at the bottom of this page. On this page, `http://localhost:8060` will be used as the web protocol, domain, and port for simplicity. The login page can be accessed also with just `http://localhost:8060`.
+`wcravat --multiuser` will launch your default browser and open `http://localhost:8060/server/nocache/login.html`. The domain name and port (`localhost:8060`) can be different if your OpenCRAVAT is hosted somewhere else than your local machine. Web protocol can be HTTP or HTTPS, depending on setup. How to enable HTTPS connection in OpenCRAVAT is explained [here](https://github.com/KarchinLab/open-cravat/wiki/5.-Web-Interface). On this page, `http://localhost:8060` will be used as the web protocol, domain, and port for simplicity. The login page can be accessed also with just `http://localhost:8060`.
 
 ![](figures/multiuser_login.png)
 
@@ -87,3 +87,7 @@ Jobs under `default` username are the jobs submitted through `wcravat` without `
 Admin tab shows job statistics. Choose the date range of interest in `Date range` and click `Update`. Click `Export` to get the statistics as a tab-separated file.
 
 ![](figures/multiuser_admin_2.png)
+
+### System setting
+
+Settings icon (triple bar icon at the top right corner of the main page of OpenCRAVAT web interface) will show only when logged in as `admin`. Details of the system setting is [here](https://github.com/KarchinLab/open-cravat/wiki/5.-Web-Interface).
