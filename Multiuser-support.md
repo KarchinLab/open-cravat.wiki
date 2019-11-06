@@ -18,9 +18,52 @@ While launching OpenCRAVAT server with `wcravat`, add `--multiuser` option to tu
 
 ## User account operations
 
-### Login
+### Creating a user account
 
-`wcravat --multiuser` will launch your default browser and open `http://localhost:8060/server/nocache/login.html`. `localhost:8060` part can be different if your OpenCRAVAT is hosted somewhere else than your local machine. The login page can be accessed with just `http://localhost:8060`.
+`wcravat --multiuser` will launch your default browser and open `http://localhost:8060/server/nocache/login.html`. The domain name and port (`localhost:8060`) can be different if your OpenCRAVAT is hosted somewhere else than your local machine. Web protocol can be HTTP or HTTPS, depending on setup. How to enable HTTPS connection in OpenCRAVAT is explained at the bottom of this page. On this page, `http://localhost:8060` will be used as the web protocol, domain, and port for simplicity. The login page can be accessed also with just `http://localhost:8060`.
 
 ![](figures/multiuser_login.png)
 
+Click `Sign up` to create your user account.
+
+![](figures/multiuser_signup.png)
+
+Enter your email, password, and password again. `Question` and `Answer` are for retrieving your password. Enter your own password retrieval question and answer. Click `Create account`. If there is any error, the browser will notify. If your account has been successfully created, a success notification will show and you will be redirected to the main page of OpenCRAVAT web interface.
+
+### Login
+
+On the login page, enter your email and password and type `Enter` or click `Login`. If login is successful, you will be redirected to the main page of OpenCRAVAT web interface.
+
+![](figures/multiuser_login.png)
+
+### Retrieving password
+
+If you forgot your password, on the login page, click `Forgot password?`. Below page will show.
+
+![](figures/multiuser_forgotpassword_1.png)
+
+Enter your email and click `Get password question`. You will be directed to the next page of password retrieval, which will show the password retrieval question you entered while creating your account.
+
+![](figures/multiuser_forgotpassword_2.png)
+
+Type the password retrieval answer you entered while creating your account and click `Submit`. If the answer is right, a popup will show which states that your password has been reset to a temporary password shown on the popup.
+
+![](figures/multiuser_forgotpassword_3.png)
+
+Click `Ok` on the popup and the browser will show the login page again. Enter your email and the temporary password to login. You will be redirected to the main page of OpenCRAVAT web interface.
+
+### Change password
+
+At the top right corner of the main page of OpenCRAVAT web interface, your email, change password icon, and logout icon are shown.
+
+![](figures/multiuser_main_1.png)
+
+Click the change password icon to change your password. Enter your current password in `Old password`, and a new password in both `New password` and `Retype new password`. Click `Submit` to finish the password change.
+
+![](figures/multiuser_main_2.png)
+
+### Logout
+
+Click the logout button to logout. You will be redirected to the login page.
+
+![](figures/multiuser_main_1.png)
