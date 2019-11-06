@@ -82,6 +82,4 @@ In the terminal that opened with OpenCRAVAT, press Cancel and then Quit.
 
 ## Multiuser support
 
-[open-cravat-multiuser](https://github.com/KarchinLab/open-cravat-multiuser) is an add-on package to OpenCRAVAT which adds the support for multiple user accounts to OpenCRAVAT.
-
-For details of multiuser support in OpenCRAVAT, see [this page](https://github.com/KarchinLab/open-cravat/wiki/Multiuser-support).
+OpenCRAVAT's web interface can have multiple user accounts by installing [open-cravat-multiuser](https://github.com/KarchinLab/open-cravat-multiuse) package. See [this page](https://github.com/KarchinLab/open-cravat/wiki/Multiuser-support) for the details of using multiple user accounts with OpenCRAVAT.
