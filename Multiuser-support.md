@@ -16,6 +16,10 @@ While launching OpenCRAVAT server with `wcravat`, add `--multiuser` option to tu
 
 `wcravat --multiuser`
 
+Optionally, if you want to start the server but not to open a browser, run
+
+`wcravat --multiuser --donotopenbrowser`
+
 ## User account operations
 
 ### Creating a user account
