@@ -12,7 +12,11 @@
 
 ## Turning on multiuser support
 
-As an add-on package to OpenCRAVAT, there is no separate usage of open-cravat-multiuser. Instead, while launching OpenCRAVAT server with `wcravat`, add `--multiuser` option to turn on multiuser support.
+* While launching OpenCRAVAT server with `wcravat`, add `--multiuser` option to turn on multiuser support in OpenCRAVAT server.
+
+* If your OpenCRAVAT was installed with Windows installer, double-click OpenCRAVAT multiuser icon to run OpenCRAVAT server in multiuser mode.
+
+* OpenCRAVAT installed with Mac installer does not support multiuser yet.
 
 ## Login
 
