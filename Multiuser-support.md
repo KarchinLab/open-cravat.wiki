@@ -87,3 +87,7 @@ Jobs under `default` username are the jobs submitted through `wcravat` without `
 Admin tab shows job statistics. Choose the date range of interest in `Date range` and click `Update`. Click `Export` to get the statistics as a tab-separated file.
 
 ![](figures/multiuser_admin_2.png)
+
+### System setting
+
+Settings icon (triple bar icon at the top right corner of the main page of OpenCRAVAT web interface) will show only when logged in as `admin`. Details of the system setting is [here](https://github.com/KarchinLab/open-cravat/wiki/5.-Web-Interface).
