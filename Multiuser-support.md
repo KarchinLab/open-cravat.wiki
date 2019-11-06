@@ -2,21 +2,25 @@
 
 ## Installation and requirements
 
-* From version 1.6.0, Windows installer of OpenCRAVAT will include open-cravat-multiuser package, and thus the above install command is not necessary. Mac installer of OpenCRAVAT does not support multiuser yet.
+Currently, multiuser support is only available through manual installation of `open-cravat` and `open-cravat-multiuser` packages through `pip`.
 
-* If your OpenCRAVAT was installed with pip, install open-cravat-multiuser package with the below command.
+open-cravat-multiuser requires [OpenCRAVAT](https://github.com/KarchinLab/open-cravat) >= 1.6.0, aiohttp_session, and cryptography pip packages, which will be installed while open-cravat-multiuser is installed, if missing.
 
-  `pip install open-cravat-multiuser`
+Install open-cravat-multiuser package with the following command.
 
-  open-cravat-multiuser requires [OpenCRAVAT](https://github.com/KarchinLab/open-cravat) >= 1.6.0, aiohttp_session, and cryptography pip packages, which will be installed automatically by the above installation command, if missing.
+`pip install open-cravat-multiuser`
 
-## Turning on multiuser support
+## Turning on multiuser support in OpenCRAVAT
 
-* While launching OpenCRAVAT server with `wcravat`, add `--multiuser` option to turn on multiuser support in OpenCRAVAT server.
+While launching OpenCRAVAT server with `wcravat`, add `--multiuser` option to turn on multiuser support in OpenCRAVAT server:
 
-* If your OpenCRAVAT was installed with Windows installer, double-click OpenCRAVAT multiuser icon to run OpenCRAVAT server in multiuser mode.
+`wcravat --multiuser`
 
-* OpenCRAVAT installed with Mac installer does not support multiuser yet.
+## User account operations
 
-## Login
+### Login
+
+`wcravat --multiuser` will launch your default browser and open `http://localhost:8060/server/nocache/login.html`. `localhost:8060` part can be different if your OpenCRAVAT is hosted somewhere else than your local machine. The login page can be accessed with just `http://localhost:8060`.
+
+![](figures/multiuser_login.png)
 
