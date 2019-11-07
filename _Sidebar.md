@@ -4,6 +4,7 @@
 * [Quickstart](./quickstart)
   * [Command line quickstart](./quickstart-command-line)
 * [Installation Instructions](./1.-Installation-Instructions)
+  * [Multiuser Support](./MultiuserSupport)
 * [Running OpenCRAVAT](./Running-OpenCRAVAT)
   * [Web Interface](./5.-Web-Interface)
   * [Command line usage](./2.-Command-line-usage)
