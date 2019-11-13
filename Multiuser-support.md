@@ -1,4 +1,4 @@
-[open-cravat-multiuser](https://github.com/KarchinLab/open-cravat-multiuser) is an add-on package to [OpenCRAVAT](https://github.com/KarchinLab/open-cravat) and adds the support for multiple user accounts to OpenCRAVAT (from OpenCRAVAT 1.6.0).
+OpenCRAVAT can be installed on a server to support multiple users each with their own login and workspace for analysis results.  [open-cravat-multiuser](https://github.com/KarchinLab/open-cravat-multiuser) is an add-on package to [OpenCRAVAT](https://github.com/KarchinLab/open-cravat) and adds the support for multiple user accounts to OpenCRAVAT (from OpenCRAVAT 1.6.0).
 
 ## Installation and requirements
 
@@ -16,7 +16,7 @@ While launching OpenCRAVAT server with `wcravat`, add `--multiuser` option to tu
 
 `wcravat --multiuser`
 
-Optionally, if you want to start the server but not to open a browser, run
+Generally users will connect to the server with their browsers on remote computers so it would make sense to start the multiuser version of cravat without opening a browser when it starts on the server:
 
 `wcravat --multiuser --donotopenbrowser`
 
