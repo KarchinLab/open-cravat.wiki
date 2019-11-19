@@ -76,7 +76,7 @@ Example:
    * Produces: HTTP(S) response with a report file. See "Content-Type" in its headers for the type of the file and "Content-Disposition" for the filename of the file.
 
 Example:
-```
+```python
 >>>r = requests.get('http://localhost:8060/submit/jobs/' + job_id + '/reports/vcf')
 >>>r.text
 '##fileformat=VCFv4.2\n##OpenCRAVATFileDate=20191119\n##INFO=<ID=CRV,Number=A,Type=String,Description="OpenCRAVAT annotation. Format: base__note|base__coding|base__hugo|base__transcript|base__so|base__achange|base__all_mappings|base__numsample|base__samples|base__tags|clinvar__sig|clinvar__disease_refs|clinvar__disease_names|clinvar__rev_stat|clinvar__id Explanation: base__numsample=Number of samples which contain the variant.|base__samples=Samples which contain the variant.|base__tags=Variant tags from the input file.|clinvar__disease_refs=Disease reference numbers|clinvar__rev_stat=The level of review supporting the assertion of clinical significance">\n#CHROM\tPOS\tID\tREF\tALT\tQUAL\tFILTER\tINFO\tFORMAT\ts3\n10\t8055656\t1\tA\tT\t.\t.\tCRV="chr10"|8055656|"A"|"T"||"Yes"|"GATA3"|"ENST00000379328.7"|"missense"|"M1L"|ENST00000346208.3:GATA3:P23771:missense:M1L:A1T&ENST00000379328.7:GATA3:(na):missense:M1L:A1T|1|"s3"|"var001"|||||\tGT\t1|1\n'
