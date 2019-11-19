@@ -29,7 +29,7 @@ Example:
 ```
 >>>r = requests.post('http://localhost:8060/submit/submit', files={'file_0':open('test_input.txt')}, data={'options': '{"annotators": ["clinvar"], "reports": ["text"], "assembly": "hg38", "note": "test run"}'})
 >>>r.json()
-{'orig_input_fname': ['test_input.txt'], 'assembly': 'hg38', 'note': 'test run', 'db_path': '', 'viewable': False, 'reports': ['text'], 'annotators': ['clinvar'], 'annotator_version': '', 'open_cravat_version': '', 'num_input_var': '', 'submission_time': '2019-11-19T14:57:21.502575', 'id': '191119-145721', 'run_name': 'test_input.txt', 'status': {'status': 'Submitted'}}
+{'orig_input_fname': ['test_input.txt'], 'assembly': 'hg38', 'note': 'test run', 'db_path': '',\ 'viewable': False, 'reports': ['text'], 'annotators': ['clinvar'], 'annotator_version': '', 'open_cravat_version': '', 'num_input_var': '', 'submission_time': '2019-11-19T14:57:21.502575', 'id': '191119-145721', 'run_name': 'test_input.txt', 'status': {'status': 'Submitted'}}
 >>>job_id = r.json()['id']
 ```
 
