@@ -24,7 +24,7 @@ OpenCRAVAT can support HTTPS. To setup HTTPS, see [here](https://github.com/Karc
 
 ## Starting Multiuser OpenCRAVAT Server
 
-The multiuser version of OpenCRAVAT is started with the normal `wcravat` command with the `--multiuser` option. Generally users will connect from remote computers with their browser so it does not make sense to have wcravavt launch a browser as it would in the single user version of open-cravat. Start the server with the command:
+The multiuser version of OpenCRAVAT is started with the normal `wcravat` command with the `--multiuser` option. Generally users will connect from remote computers with their browser so it does not make sense to have wcravat launch a browser as it would in the single user version of open-cravat. Start the server with the command:
 
 `wcravat --multiuser --donotopenbrowser`
 
