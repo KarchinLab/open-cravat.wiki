@@ -1,6 +1,14 @@
 (OpenCRAVAT 1.6.0 feature)
 
-OpenCRAVAT GUI supports web API for submitting a job, checking the status of a job, creating a job report, and downloading a job report. Examples below are in Python, using `requests` module.
+OpenCRAVAT GUI supports web API for submitting a job, checking the status of a job, creating a job report, and downloading a job report. Examples below are in Python, using `requests` module. If you want to try the examples, first open Python console and run the below and then follow examples.
+
+```
+python
+>>>f = open('test_input.txt', 'w')
+>>>f.write('chr10 8055656 + A T s3 var001\n')
+>>>f.close()
+>>>import requests
+```
 
 ## Submitting a job
   * Method: POST
@@ -19,10 +27,10 @@ OpenCRAVAT GUI supports web API for submitting a job, checking the status of a j
 
 Example: 
 ```
->>>import requests
->>>r=requests.post('http://localhost:8060/submit/submit', files={'file_0':open('input')}, json={"options": {'annotators': ['clinvar'], 'reports': ['text'], 'assembly': 'hg38', 'note': 'test run'}})
+>>>r = requests.post('http://localhost:8060/submit/submit', files={'file_0':open('test_input.txt')}, data={'options': '{"annotators": ["clinvar"], "reports": ["text"], "assembly": "hg38", "note": "test run"}'})
 >>>r.json()
-{"job_dir": "/home/user1/open-cravat/jobs/default/191014-194928", "id": "191014-194928", "run_name": "input", "assembly": "hg38", "db_path": "/home/user1/open-cravat/jobs/default/191014-194928/input.sqlite", "orig_input_fname": ["input"], "orig_input_path": ["/home/user1/open-cravat/jobs/default/191014-194928/input"], "submission_time": "2019-10-14T19:49:31.995753", "viewable": false, "note": "", "status": "Finished", "reports": [], "open_cravat_version": "1.6.0", "annotators": [], "num_input_var": 58, "num_unique_var": 55, "num_error_input": 0, "annotator_version": {}}
+{'orig_input_fname': ['test_input.txt'], 'assembly': 'hg38', 'note': 'test run', 'db_path': '', 'viewable': False, 'reports': ['text'], 'annotators': ['clinvar'], 'annotator_version': '', 'open_cravat_version': '', 'num_input_var': '', 'submission_time': '2019-11-19T14:57:21.502575', 'id': '191119-145721', 'run_name': 'test_input.txt', 'status': {'status': 'Submitted'}}
+>>>job_id = r.json()['id']
 ```
 
 ## Checking job status
@@ -33,7 +41,7 @@ Example:
 
 Example:
 ```
->>>r=requests.get('http://localhost:8060/submit/jobs/191014-194928/status')
+>>>r = requests.get('http://localhost:8060/submit/jobs/' + job_id + '/status')
 >>>r.json()['status']
 "Finished"
 ```
@@ -45,7 +53,7 @@ Example:
 
 Example:
 ```
->>>r=requests.post('http://localhost:8060/submit/jobs/191014-194928/reports/vcf')
+>>>r = requests.post('http://localhost:8060/submit/jobs/' + job_id + '/reports/vcf')
 >>>r.json
 'done'
 ```
@@ -57,9 +65,9 @@ Example:
 
 Example:
 ```
->>>r=requests.get('http://localhost:8060/submit/jobs/191014-194928/reports')
+>>>r = requests.get('http://localhost:8060/submit/jobs/' + job_id + '/reports')
 >>>r.json()
-['vcf']
+['text', 'vcf']
 ```
 
 ## Downloading report files
@@ -69,11 +77,9 @@ Example:
 
 Example:
 ```
->>>r=requests.get('http://localhost:8060/submit/jobs/191014-194928/reports/vcf')
->>>r.headers
-{'Content-Disposition': 'attachment; filename=input.vcf', 'Content-Type': 'text/vcard', 'Last-Modified': 'Mon, 14 Oct 2019 10:54:48 GMT', 'Content-Length': '19624', 'Accept-Ranges': 'bytes', 'Date': 'Mon, 14 Oct 2019 10:55:22 GMT', 'Server': 'Python/3.7 aiohttp/3.6.1'}
+>>>r = requests.get('http://localhost:8060/submit/jobs/' + job_id + '/reports/vcf')
 >>>r.text
-'##fileformat=VCFv4.2\n##OpenCRAVATFileDate=20191014\n##INFO=<ID=CRV,Number=A,Type=String,Description="OpenCRAVAT annotation. Format: base__note|base__coding|base__hugo|base__transcript|base__so|base__achange|base__all_mappings|base__numsample|base__samples|base__tags Explanation: base__numsample=Number of samples which contain the variant.|base__samples=Samples which contain the variant.|base__tags=Variant tags from the input file.">\n#CHROM\tPOS\tID\tREF\tALT\tQUAL\tFILTER\tINFO\tFORMAT\tS1\tS2\tno-sample\n1\t155208824\t1\tC\tT\t.\t.\tCRV="chr1"|155208824|"C"|"T"||"Yes"|"MTX1"|"ENST00000368376.7"|"missense"|"P7L"|ENST00000316721.8:MTX1:A0A0C4DFQ1:missense:P7L:C20T&ENST00000368376.7:MTX1:A0A0A0MRK6:missense:P7L:C20T&ENST00000368378.7:THBS3:P49746:2kb-upstream:(na):(na)&ENST00000457183.6:THBS3:(na):2kb-upstream:(na):(na)&ENST00000541576.5:THBS3:F5H4Z8:2kb-upstream:(na):(na)&ENST00000541990.5:THBS3:Q2HIZ1:2kb-upstream:(na):(na)&ENST00000609421.1:MTX1:(na):2kb-upstream:(na):(na)|1|"S1"|"plus_SBS_MIS"\tGT\t1|1\t.|.\t.|.\n1\t155208824\t2\tC\tG\t.\t.\tCRV="chr1"|155208824|...(truncated)
+'##fileformat=VCFv4.2\n##OpenCRAVATFileDate=20191119\n##INFO=<ID=CRV,Number=A,Type=String,Description="OpenCRAVAT annotation. Format: base__note|base__coding|base__hugo|base__transcript|base__so|base__achange|base__all_mappings|base__numsample|base__samples|base__tags|clinvar__sig|clinvar__disease_refs|clinvar__disease_names|clinvar__rev_stat|clinvar__id Explanation: base__numsample=Number of samples which contain the variant.|base__samples=Samples which contain the variant.|base__tags=Variant tags from the input file.|clinvar__disease_refs=Disease reference numbers|clinvar__rev_stat=The level of review supporting the assertion of clinical significance">\n#CHROM\tPOS\tID\tREF\tALT\tQUAL\tFILTER\tINFO\tFORMAT\ts3\n10\t8055656\t1\tA\tT\t.\t.\tCRV="chr10"|8055656|"A"|"T"||"Yes"|"GATA3"|"ENST00000379328.7"|"missense"|"M1L"|ENST00000346208.3:GATA3:P23771:missense:M1L:A1T&ENST00000379328.7:GATA3:(na):missense:M1L:A1T|1|"s3"|"var001"|||||\tGT\t1|1\n'
 ```
 
 ## Getting annotation on one variant without submitting a job using OpenCRAVAT server's live annotation
