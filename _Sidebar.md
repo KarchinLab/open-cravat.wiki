@@ -6,7 +6,7 @@
 * [Installation Instructions](./1.-Installation-Instructions)
   * [Multiuser Support](./Multiuser-support)
 * [Running OpenCRAVAT](./Running-OpenCRAVAT)
-  * [Web Interface](./5.-Web-Interface)
+  * [Web Interface](./5.-GUI-usage)
   * [Command line usage](./2.-Command-line-usage)
   * [Viewing Results](./3.-Viewing-Results)
 * [Developer Tutorial](./4.-Developer-Tutorial-(Annotators))
