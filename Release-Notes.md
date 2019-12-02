@@ -1,3 +1,19 @@
+## 1.6.1
+November 27, 2019
+
+open-cravat-server
+
+cravat core
+* cravat runs with multiple cores even when secondary input is used.
+* Default maximum number of concurrently running annotators is set to be the number of cores minus 1.
+* Fixed various minor bugs.
+
+GUI
+* Default maximum number of concurrently running jobs is set to be 3.
+* Genome version should be selected at first.
+* Generating job result reports and opening job result can happen simultaneously.
+* Fixed various minor bugs.
+
 ## 1.6.0
 November 8, 2019
 
