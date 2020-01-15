@@ -20,7 +20,7 @@ The first line of output will display the directory of CRAVAT configuration file
 
 Note: you may need to make sure that the firewall on your server allows inbound http / https traffic on the specified port.
  
-OpenCRAVAT can support HTTPS. To setup HTTPS, see [here](https://github.com/KarchinLab/open-cravat/wiki/5.-Web-Interface#https-support).  You can also setup https external to the CRAVAT server in many ways.  For example, some reverse proxies perform https to http functions.
+OpenCRAVAT can support HTTPS. To setup HTTPS, see [here](https://github.com/KarchinLab/open-cravat/wiki/5.-GUI-usage#https-support).  You can also setup https external to the CRAVAT server in many ways.  For example, some reverse proxies perform https to http functions.
 
 ## Starting Multiuser OpenCRAVAT Server
 
@@ -47,7 +47,7 @@ Admin tab is only displayed for the admin user and shows job statistics for all 
 
 ### Admin System setting
 
-Settings icon (triple bar icon at the top right corner of the main page of OpenCRAVAT web interface) will show only when logged in as `admin`. Details of the system setting is [here](https://github.com/KarchinLab/open-cravat/wiki/5.-Web-Interface#system-setting).  The important settings for an administrator to consider are the 'Maximum number of concurrent jobs' and 'Maximum number of concurrent annotators per job'.  These should be tuned to the machine where multiuser OpenCRAVAT is running.  Concurrent annotators allow a single job to be processed more quickly and concurrent jobs allow multiple user jobs to be processed in parallel.  If too many concurrent jobs and concurrent annotators are allowed to run, the CPUs may be overwhelmed and performance may degrade.  It is also possible on this settings tab to change the location of annotators and user jobs to directories that are appropriate for the server.
+Settings icon (triple bar icon at the top right corner of the main page of OpenCRAVAT web interface) will show only when logged in as `admin`. Details of the system setting is [here](https://github.com/KarchinLab/open-cravat/wiki/5.-GUI-usage#system-setting).  The important settings for an administrator to consider are the 'Maximum number of concurrent jobs' and 'Maximum number of concurrent annotators per job'.  These should be tuned to the machine where multiuser OpenCRAVAT is running.  Concurrent annotators allow a single job to be processed more quickly and concurrent jobs allow multiple user jobs to be processed in parallel.  If too many concurrent jobs and concurrent annotators are allowed to run, the CPUs may be overwhelmed and performance may degrade.  It is also possible on this settings tab to change the location of annotators and user jobs to directories that are appropriate for the server.
 
 ### Admin Store
 
