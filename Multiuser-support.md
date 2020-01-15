@@ -12,11 +12,11 @@ Install open-cravat-multiuser package with the following command.
 
 ## Server Configuration
  
-The multiuser OpenCRAVAT should be configured to run on an appropriate port for the server on which it is installed.  If port 80 is available, this will generally be the easiest to use.  To set the port, first identify where the cravat.yml configuration file is located.  Type:
+The multiuser OpenCRAVAT should be configured to run on an appropriate port for the server on which it is installed.  If port 80 is available, this will generally be the easiest to use.  To set the port, first identify where the cravat-system.yml configuration file is located.  Type:
 
-'cravat-admin show-cravat-conf'
+'cravat-admin show-system-conf'
 
-The first line of output will display the directory of CRAVAT configuration files.  In this directory, edit the cravat.yml file and set the gui_port to the desired port.  Example: gui_port: 80.
+The first line of output will display the directory of CRAVAT configuration files.  In this directory, edit the cravat-system.yml file and set the gui_port to the desired port.  Example: `gui_port: 80`.
 
 Note: you may need to make sure that the firewall on your server allows inbound http / https traffic on the specified port.
  
