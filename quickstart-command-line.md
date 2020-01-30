@@ -52,7 +52,7 @@ which will create example_input in the current working directory. If you want to
 
 Then, run OpenCRAVAT on the test input file with
 
-`cravat ./example_input`
+`cravat ./example_input -l hg38`
 
 If example_input is not in the current working directory, use the full path to example_input instead of just "example_input". The run will create many files, all with the prefix "example_input.".
 
