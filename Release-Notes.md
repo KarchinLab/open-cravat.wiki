@@ -1,3 +1,29 @@
+## 1.7.0
+February 5, 2020
+
+Featured
+* Added the variant report page which can be linked with a URL for a single variant and which shows the OpenCRAVAT annotation on the given variant with graphics.
+* New command line schema which combines all of the cravat command universe into the top command `oc` and sub-commands.
+
+cravat core
+* cravat can process gzipped input files.
+* cravat cleans up temporary files after a successful run by default.
+* cravat can receive a cravat run result database file and add more annotation to the result database.
+* Redundant bases in the reference and alternate bases are trimmed.
+
+GUI
+* gzipped input files can be used for job submission.
+* Input files from multiple folders can be chosen on the job submission page.
+
+Result viewer
+* Fixed the export of the result table so that the chromosome column correctly shows.
+
+util
+* Added a utility which can migrate a job result database into a user's job list.
+
+multiuser
+* Added the support for basic authentication.
+
 ## 1.6.1
 November 27, 2019
 
