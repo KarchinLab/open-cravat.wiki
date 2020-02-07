@@ -1,7 +1,9 @@
 
-## Input File
+# File Formats
 
-OpenCRAVAT uses a tab separated text file as its input data. Each row in a CRAVAT input file describes a genomic variant by the following sequential columns:
+## CRAVAT Input Format
+
+OpenCRAVAT has a custom tab separated input file format, that can be used in place of vcf. Each row in a CRAVAT input file describes a genomic variant by the following sequential columns:
 Chromosome, Position, Strand, Reference-Base, Alternate-Base, and, optionally, Sample. The table below describes each field:
 
 ### Columns
@@ -9,10 +11,10 @@ Chromosome, Position, Strand, Reference-Base, Alternate-Base, and, optionally, S
 | Column | Description | Example |
 | :----- | :---------- | :------ | 
 | Chromosome | The chromosome, prefixed with `'chr'`. | `'chr22'`, `'chrX'`|
-| Position | The numerical position of the nucleotide along the chromosome transcript. | 112501307, 1804372 |
-| Strand | The strand the variant is on. Either `'+'` or `'-'`. | `'+'`, `'-'` |
-| Reference-Base | The reference nucleotide, or a `'-'` for an insertion. | `'G'`, `'AG'`, `'TTCC'`,`'-'` |
-| Alternate-Base | The alternate nucleotide, or `'-'` for a deletion.| `'A'`, `'TTC'`, `'-'` |
+| Position | The 1-based position of the first affected nucleotide. | 112501307, 1804372 |
+| Strand | The strand the variant is on. Either `'+'` or `'-'`. | `'+'`/`'-'` |
+| Reference-Base | The affected nucleotide(s), or a `'-'` for an insertion. | `'G'`, `'AG'`, `'TTCC'`,`'-'` |
+| Alternate-Base | The alternate nucleotide(s), or `'-'` for a deletion.| `'A'`, `'TTC'`, `'-'` |
 | Sample | The sample identifier. | `'s1'`, `'s25'` |
 | Tag    | Optional: Arbitrary identifiers or category tags associated with the variant - delimited by semi-colon. | `'var001'`, `'TR93;cancer'` |
 
@@ -31,9 +33,9 @@ chr12   57094662    +   G   T   s4    var005
 
 ## Internal Files
 
-OpenCRAVAT uses a variety of text based file formats to pass data internally between modules. 
+OpenCRAVAT uses a variety of text based file formats to pass data internally between modules. Most of these internal files are temporary, and are deleted at the end of a successful run. They can be preserved by passing the `--temp-files` flag to `oc run` .
 
-In general, OpenCRAVAT files are tab separated tabular text files with self defined columns, similar to vcf. They start with a series of comment lines describing the columns in the tabular section, then a header row for the table, then the table itself. A basic example can be seen here:
+In general, OpenCRAVAT files are tab separated tabular text files with self defined columns, similar to a vcf. They start with a series of comment lines describing the columns in the tabular section, then a header row for the table, then the table itself. A basic example can be seen here:
 
 ```text
 #column=0,Column0,col0,string
@@ -52,7 +54,7 @@ The column definition lines define four commas separated values:
 1. Index: which column in the table this column definition refers to.
 2. Title: a display only title for the column. Used as a header when presenting data to the user. Can be changed at any point without affecting cravat.
 3. Name: the internal name of the column, used to refer to it in code. Should only be changed carefully.
-4. Datatype: The type of data in this column. Data will be cast to this type when read from the file.
+4. Type: The type of data in this column. Data will be cast to this type when read from the file.
 
 ### header row
 
@@ -62,9 +64,9 @@ This is a header row for the table, typically using the column titles. It is not
 
 Tab separated values. Blank columns should be represented by an empty string.
 
-## crv
+## .crv Files
 
-crv files (.crv) are basic OpenCRAVAT files that describe variants based on their genomic position and effect.
+crv files (.crv) are basic OpenCRAVAT files that describe variants based on their genomic position and effect. They are produced by OpenCRAVAT converters.
 
 ### crv example
 
@@ -101,9 +103,9 @@ Insertions are written with an ref of '-' and an alt of the bases to be inserted
 1  chr1    1234    -   A
 ```
 
-## crx
+## .crx Files
 
-crx files (.crx) are an e**x**tended version of .crv files. They describe variants based on their affect on the genome, but also on genes, transcripts, and proteins.
+crx files (.crx) are an e**x**tended version of .crv files. They describe variants based on their affect on the genome, but also on genes, transcripts, and proteins. They are produced by OpenCRAVAT mappers.
 
 ### crx example
 
@@ -123,9 +125,9 @@ crx files (.crx) are an e**x**tended version of .crv files. They describe varian
 ```
 
 #### All Mappings
-The all mappings column contains a json object describing the genes, transcripts, and proteins that a variant affected. It has the following format,
+The all mappings column contains a json object describing the genes, transcripts, and proteins that a variant affected. It has the following schema,
 
-```JSON
+```json
 {
   "gene": [
     [
@@ -146,7 +148,7 @@ The all mappings column contains a json object describing the genes, transcripts
 }
 ```
 
-Sequence ontologies are written with three letter abbreviations.
+Sequence ontologies are encoded with three letter abbreviations.
 
 | **Abbv** | **Sequence Ontology** |
 | :-: | :-: |
@@ -169,27 +171,21 @@ Sequence ontologies are written with three letter abbreviations.
 | FI2 | 2 base frameshift insertion |
 | FI1 | 1 base frameshift insertion |
 
-## Output Files
+## .var/.gen Files 
 
-Every run of an OpenCRAVAT annotator will produce three files: an output file, a log file, and an error file. These files will be constructed from the name of the input file and the name of the annotator, and will be suffixed with the extensions `.var`, `.log`, and `.err` respectively.
+Every OpenCRAVAT annotator will produce an output file with the suffix `[annotatorName].var` for a variant level annotator, and `[annotatorName].gen` for gene level.
 
-As an example, running the `vest` annotator on `input.txt`:
+As an example, running the `vest` and `go` annotators on `input.vcf`:
 
 ```bash
-oc run input.txt -a vest
+oc run input.vcf -a vest go --temp-files
 ```
 
-Will produce the following files in the directory of `input.txt`:
+Will produce `input.vcf.vest.var` and `input.vcf.go.gen`.
 
-```
-|───input.txt.vest.err
-|───input.txt.vest.log
-|───input.txt.vest.var
-```
+The annotator ouput files will contain a header that defines the annotator's internal name display name, and column definitions. Following the header will be rows of tab separated data values.
 
-The output file is the `.var` file. It will contain a header that defines the annotator's internal name display name, and column definitions. Following the header will be rows of tab separated data values.
-
-An example snippet from `input.txt.vest.var` is as follows:
+An example snippet from `input.vcf.vest.var` is as follows:
 
 ```
 #name=vest
