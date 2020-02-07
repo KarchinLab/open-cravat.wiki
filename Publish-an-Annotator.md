@@ -1,7 +1,7 @@
 This section explains how to publish an annotator to the OpenCRAVAT store.
 
 ## Creating an Account
-Publishing an annotator to the OpenCRAVAT store requires an account. To create an account, use the command `oc store new-account [email] [password]`.
+Publishing an annotator to the OpenCRAVAT store requires an account. To create an account, use the command `oc store new-account`.
 
 ```bash
 oc store new-account user@example.com pw1234
