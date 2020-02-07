@@ -74,7 +74,7 @@ To submit a test job, click on either the **VCF** or **tsv** buttons underneath 
 
 After submission, a new row should appear in the jobs table on the right. The status column should say "Submitted". As the job runs, the status column will update to reflect the job status. 
 
-When a job is finished, launch the web viewer in a new tab by clicking the **Launch** button. This will open up the results viewer in a new tab. Instructions for using the results viewer are available [here](./3.-Results#interactive-viewer)
+When a job is finished, launch the web viewer in a new tab by clicking the **Open Result Viewer** button. This will open up the results viewer in a new tab. Instructions for using the results viewer are available [here](./3.-Results#interactive-viewer)
 
 ## Stopping the web interface
 
