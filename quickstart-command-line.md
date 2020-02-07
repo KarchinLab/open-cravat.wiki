@@ -60,4 +60,4 @@ Once the job is finished, it will create a sqlite database with the results. Thi
 
 `oc gui example_input.sqlite`
 
-Instructions for using `oc gui` and the web viewer are [here](./3.-Results#interactive-viewer).
+Instructions for using `oc gui` and the web viewer are [here](https://github.com/KarchinLab/open-cravat/wiki/5.-GUI-usage).
