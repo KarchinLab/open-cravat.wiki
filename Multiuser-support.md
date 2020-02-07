@@ -12,25 +12,25 @@ Install open-cravat-multiuser package with the following command.
 
 ## Server Configuration
  
-The multiuser OpenCRAVAT should be configured to run on an appropriate port for the server on which it is installed.  If port 80 is available, this will generally be the easiest to use.  To set the port, first identify where the cravat-system.yml configuration file is located.  Type:
+The multiuser OpenCRAVAT should be configured to run on an appropriate port for the server on which it is installed.  If port 80 is available, this will generally be the easiest to use.  To set the port, first identify where the `cravat-system.yml` configuration file is located.  Type:
 
-```cravat-admin show-system-conf```
+```oc config system```
 
-The first line of output will display the directory of CRAVAT configuration files.  In this directory, edit the cravat-system.yml file and set the gui_port to the desired port.  Example: `gui_port: 80`.
+The first line of output will display the directory of OpenCRAVAT configuration files.  In this directory, edit the cravat-system.yml file and set the gui_port to the desired port.  Example: `gui_port: 80`.
 
 Note: you may need to make sure that the firewall on your server allows inbound http / https traffic on the specified port.
  
-OpenCRAVAT can support HTTPS. To setup HTTPS, see [here](https://github.com/KarchinLab/open-cravat/wiki/5.-GUI-usage#https-support).  You can also setup https external to the CRAVAT server in many ways.  For example, some reverse proxies perform https to http functions.
+OpenCRAVAT can support HTTPS. To setup HTTPS, see [here](https://github.com/KarchinLab/open-cravat/wiki/5.-GUI-usage#https-support).  You can also setup https external to the OpenCRAVAT server in many ways.  For example, some reverse proxies perform https to http functions.
 
 ## Starting Multiuser OpenCRAVAT Server
 
-The multiuser version of OpenCRAVAT is started with the normal `wcravat` command with the `--multiuser` option. Generally users will connect from remote computers with their browser so it does not make sense to have wcravat launch a browser as it would in the single user version of open-cravat. Start the server with the command:
+The multiuser version of OpenCRAVAT is started with the normal `oc gui` command with the `--multiuser` option. Since users will generally run this on a remote server, this flag will not open a local browser as `oc gui` normally does. Start the server with the command:
 
-`wcravat --multiuser --donotopenbrowser`
+`oc gui --multiuser`
 
 ## Admin Login
 
-The Multiuser OpenCRAVAT Server has a pre-configured administrator login.  This login is capable of installing annotators on the server from the CRAVAT store, changing server options, and reviewing general jobs statistics.  Initially, the username and the password for the admin account are `admin` and `admin`, respectively. We strongly recommend changing the admin password after the initial login.
+The Multiuser OpenCRAVAT Server has a pre-configured administrator login.  This login is capable of installing annotators on the server from the OpenCRAVAT store, changing server options, and reviewing general jobs statistics.  Initially, the username and the password for the admin account are `admin` and `admin`, respectively. We strongly recommend changing the admin password after the initial login.
 
 ### Admin tab
 
@@ -51,7 +51,7 @@ Settings icon (triple bar icon at the top right corner of the main page of OpenC
 
 ### Admin Store
 
-In a multiuser server, only the admin will have permissions to install modules from the CRAVAT store.  Select the Store tab when logged in as admin to see the available modules and to install those that are appropriate for your group.
+In a multiuser server, only the admin will have permissions to install modules from the OpenCRAVAT store.  Select the Store tab when logged in as admin to see the available modules and to install those that are appropriate for your group.
 
 
 ## User account operations

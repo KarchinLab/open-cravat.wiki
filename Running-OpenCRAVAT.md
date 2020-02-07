@@ -11,7 +11,7 @@ There are two input file formats currently supported by default: VCF and CRAVAT.
 
 Variant Call Format (VCF) is a standard variant file format that is produced by sequencing centers and by variant calling software packages.  A specification of the format is available [here](https://samtools.github.io/hts-specs/VCFv4.2.pdf). 
 
-VCF files sometimes contain multiple variants on a single line (separated by commas in the ALT column).  These variants can have different scores and annotations so the CRAVAT converter will split these into individual variants (e.g Reference base C Alternate base T and Reference base C Alternate base G).  
+VCF files sometimes contain multiple variants on a single line (separated by commas in the ALT column).  These variants can have different scores and annotations so the converter will split these into individual variants (e.g Reference base C Alternate base T and Reference base C Alternate base G).  
 
 ##### Example
 
@@ -47,7 +47,7 @@ VCF files sometimes contain multiple variants on a single line (separated by com
 ```
 ### CRAVAT Input Format
 
-CRAVAT currently supports two input formats: CRAVAT format and VCF. The current version of CRAVAT provides mappings and annotations based on the human genome reference sequence GRCh38.  There is a feature in the CRAVAT program to automatically convert hg18 or hg19 input files into GRCh38 coordinates.
+OpenCRAVAT currently supports two input formats: CRAVAT format and VCF. The current version of OpenCRAVAT provides mappings and annotations based on the human genome reference sequence GRCh38.  There is a feature in the OpenCRAVAT program to automatically convert hg18 or hg19 input files into GRCh38 coordinates.
 
 The basic CRAVAT variant input file is a tab separated text file. Each row in a describes a genomic variant by the following sequential columns: Chromosome, Position, Strand, Reference-Base, Alternate-Base, [Sample], [Tags]. The table below describes each field:
 
@@ -65,7 +65,7 @@ The basic CRAVAT variant input file is a tab separated text file. Each row in a 
 
 Note if you wish to include tags but not sample ids, an extra tab character is needed between the alternate base and tag.
 
-CRAVAT processes a list of unique variants extracted from the input file.  If the same variant is present in multiple samples, the variant will be presented as a single line in the cravat results but the sample and mapping information can be used to identify all of the samples and original input lines associated with a line in the output.
+OpenCRAVAT processes a list of unique variants extracted from the input file.  If the same variant is present in multiple samples, the variant will be presented as a single line in the results but the sample and mapping information can be used to identify all of the samples and original input lines associated with a line in the output.
 
 ##### Example
 

@@ -10,13 +10,13 @@ pip install open-cravat
 
 Depending on your python configuration, the base command for pip may be be `pip3` instead of `pip`. `sudo` should be avoided in installing OpenCRAVAT.
 
-If you use Windows and your Python 3 is installed inside of a system-level folder such as "C:\Program Files", you may have a problem with running open-cravat without admin privilege. In this case, we recommend installing Python 3 outside of system-level folders and then installing OpenCRAVAT.
+If you use Windows and your Python 3 is installed inside of a system-level folder such as "C:\Program Files", you may have a problem with running OpenCRAVAT without admin privilege. In this case, we recommend installing Python 3 outside of system-level folders and then installing OpenCRAVAT.
 
 ## Install Base Components
 
-Now that the OpenCRAVAT python package is installed, you must install the base cravat modules. Run the following command.
+Now that the OpenCRAVAT python package is installed, you must install the base OpenCRAVAT modules. Run the following command.
 
-`cravat-admin install-base`
+`oc module install-base`
 
 One of the base components, hg38 gene mapper, requires downloading 2 Gb of data.
 
@@ -24,21 +24,21 @@ One of the base components, hg38 gene mapper, requires downloading 2 Gb of data.
 
 You can search for annotators to install with the command
 
-`cravat-admin ls -a -t annotator`
+`oc module  ls -a -t annotator`
 
 This also tells you which annotators you have installed.
 
 You can also use regular expressions to filter annotators by their names.
 
-`cravat-admin ls -a cosmic.* -t annotator`
+`oc module  ls -a cosmic.* -t annotator`
 
 To install an annotator use:
 
-`cravat-admin install <annotator name>`
+`oc module  install <annotator name>`
 
 For this Quickstart, we install the ClinVar annotator as an example. Run the following command
 
-`cravat-admin install clinvar`
+`oc module  install clinvar`
 
 ## Test Run
 
@@ -46,18 +46,18 @@ OpenCRAVAT is now ready to use. With the base components installed, OpenCRAVAT c
 
 If you want, you can test if OpenCRAVAT is working properly using a built-in test input. Create a new directory, and make it the working directory. Make the test input file with
 
-`cravat-admin make-example-input .`
+`oc new example-input .`
 
 which will create example_input in the current working directory. If you want to create the file in another directory, replace "." with the path to the directory.
 
 Then, run OpenCRAVAT on the test input file with
 
-`cravat ./example_input -l hg38`
+`oc run ./example_input -l hg38`
 
 If example_input is not in the current working directory, use the full path to example_input instead of just "example_input". The run will create many files, all with the prefix "example_input.".
 
 Once the job is finished, it will create a sqlite database with the results. This sqlite database can be opened in the OpenCRAVAT web viewer with the command
 
-`cravat-view example_input.sqlite`
+`oc gui example_input.sqlite`
 
-Instructions for using `cravat-view` and the web viewer are [here](./3.-Results#interactive-viewer).
+Instructions for using `oc gui` and the web viewer are [here](./3.-Results#interactive-viewer).

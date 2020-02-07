@@ -42,8 +42,8 @@ Now that the OpenCRAVAT python package is installed, you must install the base m
 
 The web interface is started by running a local web server, then connecting it using a browser. Both these actions can be taken by running the following command in any command shell.
 
-```
-wcravat
+```shell
+oc gui
 ```
 
 This will start a python server in the shell it was run in. It will also open your default web browser to the main page of the web interface. Closing the command line shell will shutdown the server.

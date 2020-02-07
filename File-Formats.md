@@ -1,7 +1,7 @@
 
 ## Input File
 
-CRAVAT uses a tab separated text file as its input data. Each row in a CRAVAT input file describes a genomic variant by the following sequential columns:
+OpenCRAVAT uses a tab separated text file as its input data. Each row in a CRAVAT input file describes a genomic variant by the following sequential columns:
 Chromosome, Position, Strand, Reference-Base, Alternate-Base, and, optionally, Sample. The table below describes each field:
 
 ### Columns
@@ -31,9 +31,9 @@ chr12   57094662    +   G   T   s4    var005
 
 ## Internal Files
 
-CRAVAT uses a variety of text based file formats to pass data internally between modules. 
+OpenCRAVAT uses a variety of text based file formats to pass data internally between modules. 
 
-In general, cravat files are tab separated tabular text files with self defined columns, similar to vcf. They start with a series of comment lines describing the columns in the tabular section, then a header row for the table, then the table itself. A basic example can be seen here:
+In general, OpenCRAVAT files are tab separated tabular text files with self defined columns, similar to vcf. They start with a series of comment lines describing the columns in the tabular section, then a header row for the table, then the table itself. A basic example can be seen here:
 
 ```text
 #column=0,Column0,col0,string
@@ -56,7 +56,7 @@ The column definition lines define four commas separated values:
 
 ### header row
 
-This is a header row for the table, typically using the column titles. It is not needed for cravat to function, and is included for readability.
+This is a header row for the table, typically using the column titles. It is not needed for OpenCRAVAT to function, and is included for readability.
 
 ### table
 
@@ -64,7 +64,7 @@ Tab separated values. Blank columns should be represented by an empty string.
 
 ## crv
 
-crv files (.crv) are basic cravat files that describe variants based on their genomic position and effect.
+crv files (.crv) are basic OpenCRAVAT files that describe variants based on their genomic position and effect.
 
 ### crv example
 
@@ -171,12 +171,12 @@ Sequence ontologies are written with three letter abbreviations.
 
 ## Output Files
 
-Every run of a CRAVAT annotator will produce three files: an output file, a log file, and an error file. These files will be constructed from the name of the input file and the name of the annotator, and will be suffixed with the extensions `.var`, `.log`, and `.err` respectively.
+Every run of an OpenCRAVAT annotator will produce three files: an output file, a log file, and an error file. These files will be constructed from the name of the input file and the name of the annotator, and will be suffixed with the extensions `.var`, `.log`, and `.err` respectively.
 
 As an example, running the `vest` annotator on `input.txt`:
 
 ```bash
-$ cravat input.txt -a vest
+oc run input.txt -a vest
 ```
 
 Will produce the following files in the directory of `input.txt`:

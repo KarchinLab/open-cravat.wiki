@@ -1,7 +1,7 @@
 
 This section provides detailed reference documentation for each component of an annotator. For a tutorial on how to write an annotator, try [Writing an Annotator](./Tutorial-(Writing-an-Annotator)).
 
-A cravat annotator consists of a python file, a YAML file, a data directory, and a markdown file (optional). The file structure is as follows:
+An annotator consists of a python file, a YAML file, a data directory, and a markdown file (optional). The file structure is as follows:
 
 ```text
 annotator/
@@ -15,11 +15,11 @@ In an actual annotator, the name 'annotator' would be substituted for the annota
 
 ## `annotator.md`
 
-The markdown file describes the module to prospective users. It is not required to run an annotator; however, it is required when publishing an annotator to the Cravat store.
+The markdown file describes the module to prospective users. It is not required to run an annotator; however, it is required when publishing an annotator to the OpenCRAVAT store.
 
 ## `annotator.yml`
 
-The YAML file defines the input and output interfaces between an annotator and the rest of Cravat. The YAML file specifies what data will be fed to `annotator.py` from Cravat, and what data Cravat should expect `annotator.py` to return. Below are the valid keys a developer may use in their YAML file.
+The YAML file defines the input and output interfaces between an annotator and the rest of OpenCRAVAT. The YAML file specifies what data will be fed to `annotator.py` from OpenCRAVAT, and what data OpenCRAVAT should expect `annotator.py` to return. Below are the valid keys a developer may use in their YAML file.
 
 ### Properties
 
@@ -41,7 +41,7 @@ The `output_columns` property is a YAML list that enumerates the expected keys o
 | **Property**   | Required |  Required to Publish | **Description** |
 | :------------: | :------: | :------------------: | :-------------- |
 | `name`         | X        | X                    | The column's internal name. Used to identify the column in the output dictionary from `annotator.py`. |
-| `title`        | X        | X                    | The column's display name. Used in the final Cravat summary. |
+| `title`        | X        | X                    | The column's display name. Used in the final report. |
 | `type`         | X        | X                    | The data-type of that column. Either `string`, `int`, or `float`. |
 
 An guide on writing an `annotator.yml` can be found at [Writing an Annotator: The Config File](./Tutorial-(Writing-an-Annotator)#the-config-file).
@@ -75,7 +75,7 @@ The `annotate` method executes once per iteration of the main loop. The `annotat
 | `num_variants` |            |            | X          | Number of variants on this gene            | 5        |
 | `all_so`       |            |            | X          | Sequence ontologies and counts for this gene            | STL(1),MIS(3)        |
 
-Cravat expects `annotator.py` to return a python dictionary. The keys present in this dictionary, and the data-types of their values are both determined by the `output_columns` property in `annotator.yml`.
+OpenCRAVAT expects `annotator.py` to return a python dictionary. The keys present in this dictionary, and the data-types of their values are both determined by the `output_columns` property in `annotator.yml`.
 
 ### `cleanup`
 
