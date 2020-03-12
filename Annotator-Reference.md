@@ -1,7 +1,5 @@
 
-This section provides detailed reference documentation for each component of an annotator. For a tutorial on how to write an annotator, try [Writing an Annotator](./Tutorial-(Writing-an-Annotator)).
-
-An annotator consists of a python file, a YAML file, a data directory, and a markdown file (optional). The file structure is as follows:
+This section provides detailed reference documentation for each component of an annotator. An annotator consists of a python file, a YAML file, a data directory, and a markdown file (optional). The file structure is as follows:
 
 ```text
 annotator/
