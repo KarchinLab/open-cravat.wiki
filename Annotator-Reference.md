@@ -44,13 +44,9 @@ The `output_columns` property is a YAML list that enumerates the expected keys o
 | `title`        | X        | X                    | The column's display name. Used in the final report. |
 | `type`         | X        | X                    | The data-type of that column. Either `string`, `int`, or `float`. |
 
-An guide on writing an `annotator.yml` can be found at [Writing an Annotator: The Config File](./Tutorial-(Writing-an-Annotator)#the-config-file).
-
 ## `annotator.py`
 
 The python module receives input data describing a single variant/gene, and uses it to lookup additional information specific to that annotator. An `annotator.py` works by extending a provided base class, `BaseAnnotator`, and implementing three instance methods: `setup`, `annotate`, and `cleanup`.
-
-An guide on writing an `annotator.py` can be found at [Writing an Annotator: Adding the Code](./Tutorial-(Writing-an-Annotator)#adding-the-code).
 
 ### `setup`
 
