@@ -15,6 +15,7 @@
   * [Annotator Reference](./Annotator-Reference)
   * [File Formats](./File-Formats)
   * [Publish an Annotator](./Publish-An-Annotator)
+* [Cloud](./Cloud)
 * [Release Notes](./Release-Notes)
 * [Update Instructions](./Update-Instructions)
 * [Uninstallation](./Uninstallation)

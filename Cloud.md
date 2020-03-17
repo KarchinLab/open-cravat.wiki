@@ -6,15 +6,15 @@ OpenCRAVAT is usable on Amazon Web Services in two ways. The first is an AMI tha
 
 ### Finding the AMI
 
-The AMI is a public community image in the us-east-1 region called OpenCRAVAT-version (for example OpenCRAVAT-1.7.0). [Here is a link](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Images:visibility=public-images;search=OpenCRAVAT;sort=name).
+The AMI is a public community image in the us-east-1 region called OpenCRAVAT-version (for example OpenCRAVAT-1.7.1). [Here is a link](https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Images:visibility=public-images;search=OpenCRAVAT;sort=name).
 
 ### Using the AMI
 
-The AMI runs CentOS 7 and consists of two 300 GB volumes, a root/job volume, and a data volume mounted at `/mnt/ssd`. Log in as the default user, `centos`. Modules are located at `/mnt/ssd/mdir`, and config files are at `/usr/local/lib/python3.6/site-packages/cravat/conf`. You will likely have to edit the `max_num_concurrent_annotators_per_job` setting in `/usr/local/lib/python3.6/site-packages/cravat/conf/cravat-system.yml`.
+The AMI runs CentOS 7 and consists of two 300 GB volumes, a root/job volume, and a data volume mounted at `/mnt/ssd`. Log in as the default user, `centos`. Modules are located at `/mnt/ssd/oc`, and config files are at `/usr/local/lib/python3.6/site-packages/cravat/conf`.
 
 ### Instance Sizing
 
-We reccomend at least a 4 core, 4 GB machine. Expect to use approximately 300 MB of ram per 1 million variants. OpenCRAVAT will run faster with more cores, as certain parts of the annotation process are parallel. Best performance is achieved by either using an Provisioned IOPS SSD for the modules volume, or choosing an instance with an ephemeral ssd and moving the modules to it.
+We recommend at least a 4 core, 4 GB machine. Expect to use approximately 300 MB of ram per 1 million variants. OpenCRAVAT will run faster with more cores, as certain parts of the annotation process are parallel. Best performance is achieved by either using an Provisioned IOPS SSD for the modules volume, or choosing an instance with an ephemeral ssd and moving the modules to it.
 
 ## CloudFormation
 
