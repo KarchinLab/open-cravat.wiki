@@ -1,3 +1,13 @@
+## 1.7.1
+
+March 11, 2020
+
+cravat core
+* Bugfix: when pip installed by root and run by a non-root user, don't attempt to write to logs owned by root
+
+GUI
+* Bugfix: variant reports work when running in https
+
 ## 1.7.0
 February 5, 2020
 
