@@ -61,7 +61,7 @@ If you open this URL the first time after starting `oc gui`, it will take some t
 
 Single Variant Report page has the following sections.
 
-### Variant Annotations
+#### Variant Annotations
 
 ![single variant report variant annotations](/figures/single-variant-report-variant-annotations.png)
 
@@ -73,43 +73,43 @@ Basic information on the input variant, mapping to genes with variant consequenc
 
 CHASMplus, CiVIC, COSMIC, Cancer Gene Census, Cancer Genome Landscape, and TARGET annotations are shown in this section.
 
-## Population Allele Frequencies
+#### Population Allele Frequencies
 
 ![single variant report population allele frequencies](/figures/single-variant-report-population-allele-frequencies.png)
 
 gnomAD, 1000 Genomes, HGDP, ESP6500, ABRaOM, and UK10K Cohorts annotations are shown in this section.
 
-## Clinical Relevance
+#### Clinical Relevance
 
 ![single variant report clinical relevance](/figures/single-variant-report-clinical-relevance.png)
 
 PharmGKB, ClinVar, ClinGen, denovo-db, and GWAS Catalog annotations are shown in this section.
 
-## Gene
+#### Gene
 
 ![single variant report gene](/figures/single-variant-report-gene.png)
 
 gnomAD Gene, P(rec), P(HI), GHIS, LoFtool, RVIS, and NCBI Gene annotations are shown in this section.
 
-## Pathogenicity Prediction
+#### Pathogenicity Prediction
 
 ![single variant report pathogenicity prediction](/figures/single-variant-report-pathogenicity-prediction.png)
 
 VEST, PhDSNPg, MutPred, Mutation Assessor, and FATHMM annotations are shown in this section.
 
-## Evolutionary Constraint
+#### Evolutionary Constraint
 
 ![single variant report evolutionary constraint](/figures/single-variant-report-evolutionary-constraint.png)
 
 PhastCons and PhyloP annotations are shown in this section.
 
-## Noncoding and Genomic Elements
+#### Noncoding and Genomic Elements
 
 ![single variant report noncoding and genomic elements](/figures/single-variant-report-noncoding-and-genomic-elements.png)
 
 LINSIGHT, ncRNA, Pseudogene, BioGRID, and IntAct annotations are shown in this section.
 
-## Visualization
+#### Visualization
 
 ![single variant report visualization](/figures/single-variant-report-visualization.png)
 
