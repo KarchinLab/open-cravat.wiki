@@ -1,4 +1,4 @@
-![variant annotation](/figures/single-variant-report-variant-annotations.png)
+![variant annotations](figures/single-variant-report-variant-annotations.png)
 
 OpenCRAVAT provides a whole-page variant report for an individual variant. The Single Variant Report page is pre-configured for its layout and thus needs the following modules to be installed for it to work properly.
 
