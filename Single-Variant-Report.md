@@ -61,13 +61,13 @@ If you open this URL the first time after starting `oc gui`, it will take some t
 
 Single Variant Report page has the following sections.
 
-## Variant Annotations
+### Variant Annotations
 
 ![single variant report variant annotations](/figures/single-variant-report-variant-annotations.png)
 
 Basic information on the input variant, mapping to genes with variant consequences, mapping to UniProt, HGVS notation of variant consequences, and a protein diagram showing the location of the variant as well as Pfam and UniProt domain annotations are shown.
 
-## Cancer
+#### Cancer
 
 ![single variant report cancer](/figures/single-variant-report-cancer.png)
 
