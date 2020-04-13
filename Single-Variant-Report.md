@@ -1,5 +1,3 @@
-![variant annotations](/figures/single-variant-report-variant-annotations.png)
-
 OpenCRAVAT provides a whole-page variant report for an individual variant. The Single Variant Report page is pre-configured for its layout and thus needs the following modules to be installed for it to work properly.
 
 ```
@@ -60,4 +58,12 @@ https://localhost:8060/result/nocache/variant.html?chrom=chr1&pos=12777320&ref_b
 ```
 
 If you open this URL the first time after starting `oc gui`, it will take some time to open since all the gene mapper and the needed annotators need to be loaded.
+
+Single Variant Report page has the following sections.
+
+* Variant Annotations
+
+![variant annotations](/figures/single-variant-report-variant-annotations.png)
+
+Basic information on the input variant, mapping to genes with variant consequences, mapping to UniProt, HGVS notation of variant consequences, and a protein diagram showing the location of the variant as well as Pfam and UniProt domain annotations are shown.
 
