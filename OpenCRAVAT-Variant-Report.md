@@ -1,12 +1,12 @@
 OpenCRAVAT provides a whole-page variant report for an individual variant. Try below examples which will open OpenCRAVAT Variant Report pages from the OpenCRAVAT public server.
 
-https://run.opencravat.org/result/nocache/variant.html?chrom=chr17&pos=39724004&ref_base=C&alt_base=G
+[OpenCRAVAT Variant Page example 1](https://run.opencravat.org/result/nocache/variant.html?chrom=chr17&pos=39724004&ref_base=C&alt_base=G)
 
-https://run.opencravat.org/result/nocache/variant.html?chrom=chr10&pos=87864470&ref_base=A&alt_base=T
+[OpenCRAVAT Variant Page example 2](https://run.opencravat.org/result/nocache/variant.html?chrom=chr10&pos=87864470&ref_base=A&alt_base=T)
 
-https://run.opencravat.org/result/nocache/variant.html?chrom=chr22&pos=19965038&ref_base=G&alt_base=A
+[OpenCRAVAT Variant Page example 3](https://run.opencravat.org/result/nocache/variant.html?chrom=chr22&pos=19965038&ref_base=G&alt_base=A)
 
-https://run.opencravat.org/result/nocache/variant.html?chrom=chr1&pos=1719358&ref_base=A&alt_base=G
+[OpenCRAVAT Variant Page example 4](https://run.opencravat.org/result/nocache/variant.html?chrom=chr1&pos=1719358&ref_base=A&alt_base=G)
 
 To enable OpenCRAVAT Variant Report pages in your own installation of OpenCRAVAT, the following modules to be installed.
 
