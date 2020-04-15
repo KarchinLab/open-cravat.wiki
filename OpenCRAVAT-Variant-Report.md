@@ -16,9 +16,8 @@ oc module install lollipop hgvs chasmplus civic cosmic cgc cgl target gnomad tho
 
 The Single Variant Report page is launched with the following URL scheme:
 
-```
-http(s)://<OpenCRAVAT GUI domain>/result/nocache/variant.html?chrom=<chromosome>&pos=<genomic position>&ref_base=<reference base(s)>&alt_base=<alternate base(s)>
-```
+>http(s)://<OpenCRAVAT GUI domain>/result/nocache/variant.html?chrom=<chromosome>&pos=<genomic position>&ref_base=<reference base(s)>&alt_base=<alternate base(s)>
+
 
 For example, 
 ```
