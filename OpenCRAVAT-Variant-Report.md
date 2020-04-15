@@ -64,7 +64,7 @@ http(s)://<OpenCRAVAT GUI domain>/result/nocache/variant.html?chrom=<chromosome>
 
 For example, 
 ```
-https://localhost:8060/result/nocache/variant.html?chrom=chr1&pos=12777320&ref_base=C&alt_base=T
+http://localhost:8060/result/nocache/variant.html?chrom=chr1&pos=12777320&ref_base=C&alt_base=T
 ```
 
 If you open this URL the first time after starting `oc gui`, it will take some time to open since all the gene mapper and the needed annotators need to be loaded.
