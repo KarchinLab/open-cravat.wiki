@@ -10,6 +10,7 @@
   * [GUI usage](./5.-GUI-usage)
   * [Command line usage](./2.-Command-line-usage)
   * [Viewing Results](./3.-Viewing-Results)
+  * [Variant Report](./OpenCRAVAT-Variant-Report)
 * [API](./API)
 * [Developer Tutorial](./4.-Developer-Tutorial-(Annotators))
   * [Annotator Reference](./Annotator-Reference)
