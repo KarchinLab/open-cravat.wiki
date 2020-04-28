@@ -1,3 +1,22 @@
+## 1.8.0
+
+April 27, 2020
+
+Gene mapper
+* New hg38 mapper speeds up gene model mapping by an order and can utilize multiple cores.
+
+cravat core
+* Fixed pyyaml warning message.
+* Entire `oc run` can be run within Python as `import cravat; cravat.run()`.
+
+GUI
+* Failure message from job submission is reported back to the browser.
+* Input file size can be limited by settings.
+
+VCF support
+* Annotations in VCF format input files are transferred into OpenCRAVAT result database.
+* VCF format output has been improved for better readability.
+
 ## 1.7.1
 
 March 11, 2020
