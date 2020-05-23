@@ -19,11 +19,11 @@ When the pipeline program is run, it will execute a series of modules required f
 
 ## Available Modules
 
-As of 1/14/2020, openCRAVAT has the following annotators available, with more on the way.
+As of 5/23/2020, openCRAVAT has the following annotators available, with more on the way.
 
 - _Gene-level annotators:_ BioGRID, Cancer Gene Census, Cancer Gene Landscape, CIViC Gene, ClinGen Gene, COSMIC Gene, Essential Genes, ExAC Gene and CNV, gnomAD, GTEx, HaploReg, HGVS Format, InterPro, LINSIGHT, MuPIT, gnomAD Gene, Gene Ontology, HGDP, IntAct, LoFtool, MuPIT, NCBI Gene, NDEx, P(rec), p(HI), PubMed, RVIS, TARGET, UniProt, VEST
-- _Variant-level annotators:_ ABraOM, BRCA1 Multiplex Assay, CHASMplus, CIViC, ClinVar, COSMIC, dbSNP, denovo-DB, ESP6500, FATHMM, Flanking Sequence, GERP++, GHIS, GRASP, GWAS Catalog, Mutation Assessor, MutPred, ncRNA, PharmGKB, Phast Cons, PhD-SNPg, PhyloP, PolyPhen2, Promoter IR, Pseudogene, Repeat Sequences, REVEL, Segway, Sift, SiPhy, 1000 Genomes, 1000 Genomes-Ad Mixed American, 1000 Genomes-African, 1000 Genomes-East Asian, 1000 Genomes-European, 1000 Genomes-South Asian, UK10k Cohorts, VEST, VISTA Enhancer Browser
-- _Converters (input formats):_ TSV, VCF, Ancestry.com, 23andMe 
+- _Variant-level annotators:_ ABraOM, BRCA1 Multiplex Assay, CADD Exome, CHASMplus, CHASMplus MSK-IMPACT, CIViC, ClinVar, COSMIC, dbSNP, denovo-DB, ENCODE TFBS, ESP6500, FATHMM, Flanking Sequence, GERP++, Geuvadis eQTLs, GHIS, gnomAD, gnomAD v3, GRASP, GWAS Catalog, Mutation Assessor, MutPred, ncRNA, PharmGKB, Phast Cons, PhD-SNPg, PhyloP, PolyPhen2, Promoter IR, Pseudogene, Repeat Sequences, REVEL, Segway, Sift, SiPhy, 1000 Genomes, 1000 Genomes-Ad Mixed American, 1000 Genomes-African, 1000 Genomes-East Asian, 1000 Genomes-European, 1000 Genomes-South Asian, UK10k Cohorts, VEST, VISTA Enhancer Browser
+- _Converters (input formats):_ TSV, VCF, Ancestry.com, 23andMe, FamilyTreeDNA 
 - _Reporters (output formats):_ Text format, Excel, TSV, CSV, Annotated VCF
 
 
