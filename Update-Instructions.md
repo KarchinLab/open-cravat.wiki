@@ -1,5 +1,13 @@
 Updating OpenCRAVAT should be done with one of the following methods, depending on how your OpenCRAVAT was installed on your system.
 
+### Determining version number
+The currently installed version of OpenCRAVAT is shown in the upper right-hand side of the graphical interface. On the on the command line terminal, type the following: 
+
+```
+oc version
+```
+New software updates are announced on our Twitter and shown on the graphical interface in bold red text. 
+
 ### Updating OpenCRAVAT installed with pip
 
 ```
