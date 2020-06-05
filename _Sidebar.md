@@ -5,7 +5,7 @@
   * [Command line quickstart](./quickstart-command-line)
 * [Installation Instructions](./1.-Installation-Instructions)
   * [Multiuser Support](./Multiuser-support)
-* [1.7.0 Command Deprecation](./1.7.0-Command-Deprecation)
+* [Command Line Manual](./1.7.0-Command-Deprecation)
 * [Running OpenCRAVAT](./Running-OpenCRAVAT)
   * [GUI usage](./5.-GUI-usage)
   * [Command line usage](./2.-Command-line-usage)
