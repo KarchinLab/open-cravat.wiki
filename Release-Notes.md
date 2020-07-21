@@ -12,7 +12,7 @@ Core
 July 15, 2020
 
 Modules
-* A new version of `hg38` mapper produces cDNA and protein sequence changes in HGVS format, annotates with non-coding transcripts, and reports multiple sequence ontologies for each transcript.
+* A new version of `hg38` mapper produces cDNA and protein sequence changes in HGVS format, annotates with non-coding transcripts, reports multiple sequence ontologies for each transcript, and uses MANE transcripts as primary transcript.
 * `hgvs` module is now deprecated since `hg38` includes HGVS-format cDNA and protein changes.
 * `vest` and `wglollipop` modules have been updated to work with the new version of `hg38`.
 * `vcfreporter` can handle VCF format input files without samples.
