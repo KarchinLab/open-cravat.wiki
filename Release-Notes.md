@@ -1,3 +1,46 @@
+## 2.0.1
+
+July 16, 2020
+
+Core
+* System options can be given to `oc run` with `--system-option` option.
+* `oc module install` now has `-f` option to force install even if the same version exists.
+* `oc module install-base` will re-install any existing base modules.
+
+## 2.0.0
+
+July 15, 2020
+
+Modules
+* A new version of `hg38` mapper produces cDNA and protein sequence changes in HGVS format, annotates with non-coding transcripts, and reports multiple sequence ontologies for each transcript.
+* `hgvs` module is now deprecated since `hg38` includes HGVS-format cDNA and protein changes.
+* `vest` and `wglollipop` modules have been updated to work with the new version of `hg38`.
+* `vcfreporter` can handle VCF format input files without samples.
+
+Core
+* Improved the speed of report generation.
+* OpenCRAVAT jobs can be run within a Python shell in such a way as `from cravat import Cravat; cv = Cravat(inputs=['example_input'], genome='hg19', annotators=['clinvar']); runner.run()`.
+* Improved exception logging by converter modules.
+* Re-running a job will starts with converter and regenerates intermediate files.
+* `oc module install` shows timestamp with each message.
+* master converter fills in missing reference bases in input files.
+* `oc run` now rejects input files with space character in their paths.
+* URLs starting with `http:` or `https:` can be used as input for `oc run`.
+* Module-specific options can be given to `oc run` with `--module-option` option.
+* `oc run` can accept input from PIPE.
+
+GUI
+* Improved the start-up speed of the GUI by locally caching the web store data.
+* Settings menu has a button to update the web store cache.
+* Job list shows job IDs and the number of unique input variants.
+* Job list provides a button for upgrading the job result database so that job results from older version of OpenCRAVAT can be opened.
+
+Result Viewer
+* Long sample names are correctly shown on the filter tab.
+* Improved the UI for selecting and excluding samples in the filter tab.
+* Improved the speed of filtering with samples.
+* Fixed "Export" feature of variant and gene tab tables.
+
 ## 1.8.0
 
 April 27, 2020
