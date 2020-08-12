@@ -16,9 +16,9 @@
 * [Update Instructions](./Update-Instructions)
 * [Uninstallation](./Uninstallation)
 * Developer   
-  * [Annotator Tutorial](./Developer/Annotator-Tutorial)
-  * [Annotator Reference](./Developer/Annotator-Reference)
-  * [File Formats](./Developer/File-Formats)
-  * [Publish an Annotator](./Developer/Publish-An-Annotator)
+  * [Annotator Tutorial](./Annotator-Tutorial)
+  * [Annotator Reference](./Annotator-Reference)
+  * [File Formats](./File-Formats)
+  * [Publish an Annotator](./Publish-An-Annotator)
   * [Reporters](./Reporter)
 * [Release Notes](./Release-Notes)
