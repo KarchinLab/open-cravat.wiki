@@ -20,5 +20,5 @@
   * [Annotator Reference](./Developer/Annotator-Reference)
   * [File Formats](./Developer/File-Formats)
   * [Publish an Annotator](./Developer/Publish-An-Annotator)
-  * [Reporters](Reporters)
+  * [Reporters](./Reporter)
 * [Release Notes](./Release-Notes)
