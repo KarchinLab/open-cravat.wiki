@@ -1,3 +1,23 @@
+## 2.1.0
+
+August 18, 2020
+
+Core
+* cravat.run_reporter in Python scripts can be run with keyword arguments.
+* cravat.run and cravat.run_reporter can be run inside Jupyter Notebook.
+* cravat.run and cravat.run_reporter will return the output by reporter modules as a dictionary.
+* Filters can be applied through a command-line argument.
+* Indices for all smart filter columns will be added in each run.
+* Modules can be independently run and debugged.
+* Improved the speed of the runs with large input files in UTF-8 encoding.
+
+GUI
+* Fixed race condition between loading and filtering variants on large jobs
+
+Interactive Result Viewer
+* Improved the speed of opening the result viewer.
+* Improved the result table with scientific number notation and alignment of cell values.
+
 ## 2.0.1
 
 July 16, 2020
