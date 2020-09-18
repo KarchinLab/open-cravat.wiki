@@ -1,8 +1,10 @@
 # Writing an Annotator
 
-Method developers and data providers can make their results available by packaging them as an OpenCRAVAT annotator and then publishing them to the OpenCRAVAT Store. Annotators generally operate on either individual variants or genes impacted by variants. OpenCRAVAT annotators generally include a database of pre-computed genome wide annotations to enable fast high-throughput analysis of large variant files. The preferred storage mechanism for annotator reference data is sqlite databases, but other formats can be used.  
+Method developers and researchers can make their results available by packaging them as an OpenCRAVAT annotator and then publishing them to the OpenCRAVAT Store. Annotators typically include a database of annotations for fast high-throughput analysis of large variant files. The preferred storage mechanism for annotator reference data is sqlite databases, but other formats can be used.  
 
-This page provides a tutorial-style description of writing an annotator from start to finish. For detailed documentation on each component of an annotator, try [Annotator Reference](./Annotator-Reference)
+This page provides a tutorial for writing an annotator from start to finish. For detailed documentation on each component of an annotator, try [Annotator Reference](./Annotator-Reference)
+
+The completed annotator from this tutorial can be seen at the [OpenCRAVAT Modules repository](https://github.com/KarchinLab/open-cravat-modules-karchinlab/tree/master/annotators/example), which also contains the code for most other annotators.
 
 ## Locating The Modules Directory
 
@@ -12,9 +14,10 @@ To begin writing a new annotator, first locate the path to the modules directory
 $ oc config md
 /PythonRoot/lib/site-packages/cravat/modules
 ```
+
 The modules directory contains all OpenCRAVAT modules, split into sub-directories by type. Annotator modules will be found in the sub-directory `annotators`. This is where a developer will create their own annotator.
 
-Developers can change the modules directory by passing the new directory as an argument to `oc config md`. The command changes the directory that OpenCRAVAT searches in for modules. The command does not move currently installed modules to the new directory, which must be performed manually if desired.
+Developers can change the modules directory by passing the new directory as an argument to `oc config md`. The command changes the directory that OpenCRAVAT searches for modules. The command does not move currently installed modules to the new directory, which must be done manually if desired.
 
 ```bash
 $ oc config md /my/custom/modules/location
@@ -25,76 +28,44 @@ $ oc config md
 
 ## Starting from the Template
 
-OpenCRAVAT offers a the command-line utility to easily create an annotator from a template. For example, a developer writing a new annotator named `example_annotator` would begin with:
+In this tutorial, an annotator will be created to display [SIFT](https://sift.bii.a-star.edu.sg) scores for BRCA1. For each variant, the annotator will return the SIFT score, a prediction of Pathogenic or Tolerated, and the number of sequences SIFT analyzed at the position.
+
+To start, use `oc` to create a new annotator.
 
 ```bash
-$ oc new annotator example_annotator
-annotator example_annotator created at /Python36/Lib/site-packages/cravat/modules/annotators/example_annotator
+$ oc new annotator example
+annotator example created at /md/example
 ```
 
-This will create the following template file structure for an annotator:
+This will create a few files at `/md/annotators/example`
 
 ```text
-example_annotator/
-    |───example_annotator.md
-    |───example_annotator.yml
-    |───example_annotator.py
+example/
+    |───example.md
+    |───example.yml
+    |───example.py
     └───data/
-        └───annotator_template.sqlite
+        └───example.sqlite
 ```
 
-In this tutorial, a variant level annotator will be created from the `new-annotator` template. For each variant, this annotator will have two (trivial) outputs.
+## Getting data
 
-1. The variant's genomic position along the chromosome as in the range [0,1], where 0 is the first position of the chromosome, and 1 is the last.
-2. The number of bases in the reference.
+ Most of the work of creating an annotator is usually spent creating a database from the original data source. To save time, we've premade [example.sqlite](https://github.com/KarchinLab/open-cravat-modules-karchinlab/blob/master/annotators/example/data/example.sqlite?raw=true) from the data at [SIFT's website](https://sift.bii.a-star.edu.sg/sift4g/public/Homo_sapiens/GRCh38.83.chr/). Replace the existing example.sqlite with this one.
 
- The final files can be found at [example_annotator](https://github.com/KarchinLab/open-cravat-modules-karchinlab/tree/master/annotators/example_annotator).
+ The database consists of a single table, with one row per single nucleotide variant in BRCA1.
 
-## Running and Debugging
+| chrom | pos      | ref | alt | score | nseq |
+|-------|----------|-----|-----|-------|------|
+| chr17 | 43045706 | A   | T   | 0.001 | 24   |
+| chr17 | 43045707 | T   | A   | 0.012 | 24   |
+| chr17 | 43045707 | T   | C   | 0.965 | 24   |
+| chr17 | 43045707 | T   | G   | 0.012 | 24   |
 
-To run only this annotator, use the -a flag of cravat. Assuming an input file called `input.txt`:
+Next, we will edit `example.py` to query the database and return the data we need.
 
-```bash
-oc run input.txt -a example_annotator
-```
+## Querying annotations
 
-The annotator will generate one output file called input.txt.example_annotator.var with the analysis results. Logging events will be written to input.txt.log if it is run as part of the full pipeline.
-
-## Adding the Data
-
-To begin writing an annotator, a developer will need to provide the annotator's data files. These files will be placed in the data subdirectory. `example_annotator` will use a single sqlite file as its data source, available [here](https://github.com/KarchinLab/open-cravat-modules-karchinlab/blob/master/annotators/example_annotator/data/example_annotator.sqlite).
-
-The database includes one table `chrom_length` which holds the number of nucleotides in each chromosome. The schema for `chrom_length` is:
-
-```sql
-CREATE TABLE 'chrom_length' (
-    'chrom' TEXT NOT NULL UNIQUE,
-    'len' INTEGER NOT NULL,
-    PRIMARY KEY('chrom')
-)
-```
-
-The data in the `chrom_length` is as follows, in tsv form.
-
-```tsv
-#chrom  len
-1   248956422
-2   242193529
-3   198295559
-...
-X   156040895
-Y   57227415
-```
-
-The database needs to be placed within the directory `example_annotator/data/` to be available for querying/referencing in `example_annotator.py`.
-
-## Adding the Code
-
-Now that `example_annotator` has a data source, a developer can begin adding code to the annotator's python module `example_annotator.py`.
-
-Every annotator's python module performs the same process: First, the annotator accepts input data from OpenCRAVAT describing a gene/variant. Next, the annotator uses this information to search its data source's files for new, annotator-specific information on that variant/gene. Finally, if new information is found, the annotator returns the information and it is included the final report.
-
-`oc new annotator` will have automatically created `example_annotator.py`, which will contain a skeleton structure for an annotator:
+In `example.py` there is a python class, `CravatAnnotator` with three methods: `setup`, `annotate`, and `cleanup`.
 
 ```python
 from cravat import BaseAnnotator
@@ -102,232 +73,230 @@ from cravat import BaseAnnotator
 class CravatAnnotator(BaseAnnotator):
 
     def setup():
-        # ... setup code will eventually go here ...
+        # ... setup code will go here ...
         pass
 
     def annotate(input_data, secondary_data=None):
-        out = {}
-        # ... annotate code will eventually go here ...
+        # ... annotate code will go here ...
         return out
 
     def cleanup():
-        # ... cleanup code will eventually go here ...
+        # ... cleanup code will go here ...
         pass
 ```
 
-Every annotator's python module will be a sub-class of the base-class `BaseAnnotator` which implements the methods [`setup`](#setup), [`annotate`](#annotate), and [`cleanup`](#cleanup).
+ In this tutorial, we will only edit `annotate`. Setup and cleanup are called once each to open and close connections to data sources. But OpenCRAVAT will automatically connect to `example/data/example.sqlite`, and create a database connection `self.dbconn`, and a cursor `self.cursor`. Annotate is called once for each variant.
 
-- `setup` is used to create initialize data sources, including loading information from files, and opening database connections.
-- `annotate` is called by the BaseAnnotator as it loops over the input file, and is where the annotator looks up additional information from the data sources.
-- `cleanup` is used for any post-processing following all executions of `annotate`, and closes any file-handlers and/or database connections opened in `setup`.
+More detailed descriptions of the uses of each of these methods can be found in the [annotator.py](./Annotator-Reference#annotatorpy) detailed reference.
 
-More detailed descriptions of the uses of each of these methods can be found in the [`annotator.py`](./Annotator-Reference#annotatorpy).
+`annotate` will take three general steps for each variant
+1) Accept input data from OpenCRAVAT describing the variant
+2) Query the database for annotations
+3) Format and return any annotations
 
-## The config file
+Variants are passed to `annotate` in the `input_data` dictionary.
 
-`oc new annotator` will also have created a yaml file called `example_annotator.yml`. This is the config file for the annotator. It tells the OpenCRAVAT system what data to send to the annotator, and what data to expect back. The template yaml file is well commented, and those instructions wont be fully repeated here. The only necessary edits are to the `output_columns` key. It should be changed to describe the three outputs this annotator is creating. The end result should be as follows:
+```python
+{
+    'uid' : 1, #The internal id of this input line. Seldom used.
+    'chrom' : 'chr10', # The chromosome name
+    'pos' : 87864486, # The genomic position of the first affected nucleotide
+    'ref_base' : 'A', # The reference base(s)
+    'alt_base' : 'C', # The alternate base(s)
+}
+```
+
+**`pos` is in the 1-based GRCh38 coordinate system.** If the original input is in hg19, the position converted to hg38 before reaching this point.
+
+Add code to `annotate` to extract the variables needed
+
+```python
+chrom = input_data['chrom']
+pos = input_data['pos']
+ref_base = input_data['ref_base']
+alt_base = input_data['alt_base']
+```
+
+Next, create a query and select data from the database.
+
+```python
+query = f'select score, nseq from sift where chrom="{chrom}" and pos={pos} and ref="{ref_base}" and alt="{alt_base}";'
+self.cursor.execute(query)
+result = self.cursor.fetchone()
+```
+
+Finally, format and return the data. You must return data as a dictionary with a key for each output column. If there is no data for a variant, return `None`. In this case, one of our columns was not stored in the database to save space, we we must compute it.
+
+```python
+if result is not None:
+    score = result[0]
+    num_seq = result[1]
+    if score <= 0.05:
+        prediction = 'Damaging'
+    else:
+        prediction = 'Tolerated'
+    return {
+        'score': score,
+        'seq_count': num_seq,
+        'prediction': prediction,
+    }
+else:
+    return None
+```
+
+At this point, `annotate` should look like this.
+
+```python
+def annotate(self, input_data, secondary_data=None):
+    chrom = input_data['chrom']
+    pos = input_data['pos']
+    ref_base = input_data['ref_base']
+    alt_base = input_data['alt_base']
+    query = f'select score, nseq from sift where chrom="{chrom}" and pos={pos} and ref="{ref_base}" and alt="{alt_base}";'
+    self.cursor.execute(query)
+    result = self.cursor.fetchone()
+    if result is not None:
+        score = result[0]
+        num_seq = result[1]
+        if score <= 0.05:
+            prediction = 'Damaging'
+        else:
+            prediction = 'Tolerated'
+        return {
+            'score': score,
+            'seq_count': num_seq,
+            'prediction': prediction,
+        }
+    else:
+        return None
+```
+
+Before we run the annotator, we need to tell OpenCRAVAT how to interpret and display the results. We do this in the config file `example.yml`.
+
+## Displaying results
+
+The annotator config file tells OpenCRAVAT what columns to expect from the `annotate` method, and how to display them in the results. It also contains display hints and metadata for the annotator itself, and attribution to the original data source.
+
+The annotator uses [yaml](https://learnxinyminutes.com/docs/yaml/) format, which is more readable representation of JSON, and python dictionaries.
+
+To start, make a few edits to the parts that describe the annotator itself. Be sure to edit the relevant lines in the yml, don't add new lines.
+
+```yaml
+title: Example (SIFT BRCA1)
+version: 1.0.0
+description: Example annotator. BRCA1 scores from SIFT, a variant effect predictor.
+```
+
+Next, replace the `output_columns` section with this.
 
 ```yaml
 output_columns:
-  - name: start_fraction
-    title: Chrom start fraction
-    type: float
-  - name: ref_len
-    title: Reference length
-    type: int
+- name: prediction
+  title: Prediction
+  type: string
+- name: score
+  title: Score
+  type: float
+- name: seq_count
+  title: Seqs at Position
+  type: int
 ```
 
-The `title`, `description`, and `developer` keys may also be edited, but aren't essential to the annotator's function.
+Three keys are needed to describe each column
+- `name` is the internal identifier of the column, it must *exactly* match one of the keys in the dictionary returned from `annotate`. Column names should only include lowercase letters, numbers, and underscores. Names cannot have two underscores in a row, and cannot start with a number.
+- `title` is the display name of the column, it will be shown in place of the name in reports whenever possible.
+- `type` is the type of the column data. Choose from `string`, `float`, or `int`.
 
-A full list of accepted and required YAML properties can be found at the [`annotator.yml`](./Annotator-Reference#annotatoryml) reference documentation.
+Many more keys can be added to output columns to change their behavior in reports. Three are worth including in this annotator. Edit the yml again so that it shows:
 
-### setup
-
-OpenCRAVAT will make a sqlite connection to a sqlite file in the data directory that shares the annotators name. So, because our database is located at `/data/example_annotator.sqlite`, a `sqlite3.Connection` instance called `self.dbconn` and a `sqlite3.Cursor` instance called `self.cursor` will be automatically opened. This can be verified with the following two assert statements in `setup`.
-
-```python
-def setup():
-        # Verify the connection and cursor exist.
-        assert isinstance(self.dbconn, sqlite3.Connection)
-        assert isinstance(self.cursor, sqlite3.Cursor)
+```yaml
+output_columns:
+- name: prediction
+  title: Prediction
+  type: string
+  desc: Tolerated if Score > 0.05. Damaging if Score <= 0.05
+  width: 70
+- name: score
+  title: Score
+  type: float
+  desc: Ranges from 0 to 1
+- name: seq_count
+  title: Seqs at Position
+  type: int
+  desc: Number of sequences scored by SIFT at this position
+  width: 60
+  hidden: true
 ```
 
-### annotate
+The `desc` key is a longer description of a column. It shows up when the mouse hovers over a column in the GUI. The `width` key controls the width of the column in the GUI. It is measured in CSS pixels. Finally, `hidden: true` will hide a column by default in the GUI. To conserve space, most annotators should only show 3 or fewer default columns.
 
-The `annotate` method is called once for each line of the input file. Input files for variant annotators like this one contain 5 data values per line. These values are passed into the `annotate` method as a positional argument called `input_data` which is a dictionary. If `input_format` field is omitted or set to `crv` in the module config file, this dictionary will have five key-value pairs, as shown in the below example of a 1-base deletion:
+A full list of accepted and required config properties can be found at the [`annotator.yml`](./Annotator-Reference#annotatoryml) reference documentation.
 
-```python
-{
-    'uid' : 1, #The internal id of this input line. Seldom used.
-    'chrom' : 'chr10', # The chromosome name
-    'pos' : 87864486, # The genomic position of the first affected nucleotide
-    'ref_base' : 'A', # The reference bases
-    'alt_base' : '-', # The alternate bases
-}
+## Running the annotator
+
+At this point, the annotator should have everything it needs to run. [This vcf file](https://raw.githubusercontent.com/KarchinLab/open-cravat-modules-karchinlab/master/annotators/example/test/input.vcf) contains a few pathogenic and tolerated BRCA1 variants, and one variant not on BRCA1. Run it with `oc run input.vcf -a example` and check out the output with `oc gui input.vcf.sqlite`. It should look something like 
+
+![](figures/example-annotator-gui.png)
+
+## The sqlite database
+
+After all annotatos are finished, OpenCRAVAT aggregates all annotations into a sqlite database. It can be helpful to know how to find your annotators output in the database.
+
+Variant level annotations are written to a table called `variant`. The column names are made by combining the *annotator name* and the *column name* with a double undersore. So, for our annotator, the database columns are called `example__score`, `example__prediction`, and `example__seq_count`.
+
+The config for each output column is written to the `variant_header` table, and the config data for the annotator is writted to the `variant_annotator` table.
+
+[DB Browser for SQLite](https://sqlitebrowser.org/) is an excellent cross-platform GUI for reading sqlite files.
+
+## Debugging
+
+### Finding Errors
+
+When oc runs, two logs files are created: `input.vcf.log` and `input.vcf.err`. Exceptions raised by `example.py` will show up in these two places. The traceback is put in .log, and the variant causing the exception is put in .err. If the same exception occurs again, .log is not written, but .err contains all variants that caused an exception.
+
+## Raw annotator output
+
+Remove any output files from a previous run, and run oc again with the `--temp-files` flag. This will keep temporary files around after the job finishes.
+
+```bash
+rm input.vcf.*
+oc run input.vcf -a example --temp-files
 ```
 
-**`pos` is in the GRCh38 coordinate system.** If the original input is in hg19, its `pos` will be internally converted to hg38 ones with `liftOver` and fed to each annotator's `annotate` method. 
+There should be a file called `input.vcf.crv.example.var`. This is the raw output of the example annotator. It includes some header lines with information from the module config, and tab separated data lines. 
 
-If `input_format` in the module config file is set to `crx`, `input_data` dictionary will have five more key-value pairs additionally. An example is shown below.
-
-```python
-{
-    'uid' : 1, #The internal id of this input line. Seldom used.
-    'chrom' : 'chr10', # The chromosome name
-    'pos' : 87864486, # The genomic position of the first affected nucleotide
-    'ref_base' : 'A', # The reference bases
-    'alt_base' : '-', # The alternate bases
-    'coding': 'Y', # 'Y' for a coding variant
-    'hugo': 'PTEN', # HUGO symbol of the gene where the variant is
-    'transcript': 'ENST00000371953.7', # Transcript with the most severe impact based on variant sequence ontology
-    'so': 'FD1', # Most severe sequence ontology of the impact by the variant
-    'all_mappings': '{"KLLN":[["B2CW77",null,"2KU","ENST00000445946.3",null]],"PTEN":[["P60484","_6_","FD1","ENST00000371953.7","A17-"],["A0A087WT17",null,"UT5","ENST00000610634.1",null]]}' # Variant impact on all transcripts which encompass the variant's position
-}
+```text
+#name=example
+#displayname=Example (SIFT BRCA1)
+#version=1.0.0
+#column={"index": 0, "name": "uid", "title": "UID", "type": "int",...
+#column={"index": 1, "name": "prediction", "title": "Prediction", ...
+#column={"index": 2, "name": "score", "title": "Score", "type": ...
+#column={"index": 3, "name": "seq_count", "title": "Seqs at ...
+#no_aggregate=
+#UID	Prediction	Score	Seqs at Position
+2	Damaging	0.004	26
+3	Tolerated	1.0	18
+4	Damaging	0.0	18
+5	Damaging	0.0	18
+6	Tolerated	0.128	17
 ```
 
-In a gene level annotator ('level' field is set to `gene` in the module config file), `input_data` will have four key-value pairs, as shown in the below example (for all config options, see [annotator reference](Annotator-Reference)).
+### Running directly
 
-```python
-{
-    'hugo': 'PTEN', # HUGO symbol of the gene where the variant is
-    'num_variants': 2, # Number of input variants for the gene in `hugo` key
-    'so': 'FD1', # Most severe sequence ontology of the impact by the variants in the gene
-    'all_mappings': 'FD1(1),FD2(1)' # Variant impact sequence ontology with the number of input variants which produce the same variant impact sequence ontology on all transcripts which encompass the variant's position
-}
+It's possible to run an annotator without running all of OpenCRAVAT. Clean the working directory, then run oc but end at the mapper stage.
+
+```bash
+rm input.vcf.*
+oc run input.vcf --endat mapper
 ```
 
-Initially, the annotate method simply creates an empty dictionary called `out` and returns it. We want to compute the two return values and add them to `out` using the right keys. The keys of the returned dictionary must **exactly** match the output column names defined in the yml file. Omitted names will be filled with blank values, and extra names will be ignored. For this input, the annotate method should return a dictionary like this:
+At this point, there is a file, `input.vcf.crv` that contains all of the variants in your input file. You can pass this file to the annotator to create `input.vcf.crv.example.var` directly.
 
-```python
-{
-    'start_fraction' : 0.4508156250735319,
-    'ref_len' : 3
-}
+```bash
+python3 md/annotators/example/example.py input.vcf.crv
 ```
 
-To compute and add the return values, add the following code to the `annotate` method.
+When run this way, the `.log` and `.err` files will be `input.vcf.crv.log` and `input.vcf.crv.err`.
 
-#### start_fraction
-
-We need to fetch the chromosome length from the database, then use that and `input_data['pos']` to calculate `start_fraction`.
-
-```python
-###### Get start_fraction
-# input_data['chrom'] is formatted as chr1, chr2, chrX etc. The chrom
-# column of the database omits the 'chr'. Need to convert formats.
-chrom = input_data['chrom'].replace('chr','')
-# Construct the query as a string
-length_query = 'select len from chrom_length where chrom="%s"' %chrom
-# Execute the query and store the result, if it exists.
-self.cursor.execute(length_query)
-length_result = self.cursor.fetchone()
-if length_result is not None:
-    chrom_length = length_result[0]
-    start_fraction = input_data['pos']/chrom_length
-else:
-    start_fraction = None
-out['start_fraction'] = start_fraction
-```
-
-#### ref_len
-
-Calculating ref_len is easy. Simply get the length of `input_data['ref_base']`. However, in an insertion, the ref_base will be `'-'`, so replace those with an empty string before calculating length.
-
-```python
-##### Get ref_len
-cleaned_ref_base = input_data['ref_base'].replace('-','')
-out['ref_len'] = len(cleaned_ref_base)
-```
-
-Now `out` will contain all three values and can be returned.
-
-### cleanup
-
-The last method in `my_annotator.py` is the `cleanup` method. This method performs post-processing steps, such as shutting down database connections or file-handlers. In this example there is no need to close the connection to `my_annotator.sqlite`. In the same way OpenCRAVAT automatically opens a connection to a module-named database, it will also automatically close it. The `cleanup` method for `my_annotator.py` is simply:
-
-```python
-def cleanup():
-    pass
-```
-
-With this last step, `my_annotator` is now a fully functioning annotator, ready to integrate into Cravat.
-
-## Debugging and logging
-
-OpenCRAVAT runs annotators by importing the `CravatAnnotator` class from the file, and calling the `run` method which was inherited from `BaseAnnotator`. You can use visual debuggers to debug annotators by calling `runcravat.py` in the open-cravat pip package, with the arguments you would normally use with command line `oc run`.
-
-Messages can be written to the log file by using `self.logger` within the annotator.
-
-Generate an test input file in your current directory with `oc new example-input .`
-
-```python
-def annotate(input_data, secondary_data=None):
-    #### code
-    self.logger.info(str(input_data))
-    #### code
-```
-
-More information about the logging utility is available [here](https://docs.python.org/3.6/library/logging.html#logging.Logger).
-
-## Writing Tests
-
-Tests must be included in every annotator to ensure that it is running correctly. Creating a test requires two files, an `input` and a `key`. OpenCRAVAT will test your annotator by running the OpenCRAVAT pipeline using `input` as the input, then generating a text report and comparing it to `key`.
-
-To create a test, choose and input file that good coverage of your annotator. Run it through OpenCRAVAT with `-a example_annotator -t text` to run just your annotator, and get a text report. Examine the resulting .tsv format text report and ensure that your annotator ran properly. Then create a subdirectory called `test` in your annotators directory and copy the input file in as `input` and the text report in as `key`. Then run the OpenCRAVAT testing program  to ensure that your test passes.
-
-```oc util test -a example_annotator```
-
-# Writing a Web Result Viewer Widget
-
-To make a web result viewer widget, two kinds of files are required: .js and .yml. 
-
-The naming convention for web result viewer widgets is to have `wg` prefix in front of the annotator the data of which the widget uses. Thus, the name of a widget for `clinvar` annotator is recommended to be `wgclinvar`. If such a name has already been claimed, you can use another name but keep the `wg` prefix.
-
-The .yml file is a module config file. See the below example (`wgclinvar.yml`).
-
-```yml
-title: ClinVar
-version: 1.0.0
-type: webviewerwidget
-required_annotator: clinvar
-description: Clinvar webviewer widget
-developer:
-  name: 'Rick Kim'
-  organization: 'In Silico Solutions'
-  email: 'rkim@insilico.us.com'
-  website: 'http://www.insilico.us.com'
-  citation: ''
-```
-
-All keys except `required_annotator` is the same as in the module config file for an annotator. `required_annotator` specifies which annotator's result is needed to feed the data to this widget.
-
-When the web result viewer draws each widget, it passes three parameters to a widget:
-`div`: `div` element which wraps the widget content
-`row`: array of annotation values for the clicked/selected row in the variant- or gene-level result table
-`tabName`: `variant` or `gene`, showing which level result is being passed as `row`
-
-See the below example code from `wgclinvar.js`.
-
-```javascript
-widgetGenerators['clinvar'] = {
-	'variant': {
-		'width': 280, 
-		'height': 80, 
-		'function': function (div, row, tabName) {
-			addInfoLine(div, row, 'Significance', 'clinvar__sig', tabName);
-			addInfoLine(div, row, 'Diseases', 'clinvar__diseases', tabName);
-			addInfoLine(div, row, 'Ref. Nums', 'clinvar__refs', tabName);
-		}
-	}
-}
-```
-
-`widgetGenerators['widget_name']` should be used to wrap widget construction codes. If the name of a widget is `sample_widget`, the code should have `widgetGenerators['sample_widget']`. The javascript code of all widgets will be stored in `widgetGenerators` object, with each widget's name as a key. `widgetGenerators['sample_widget']` has annotation levels as the first level keys. In the above example, it has only `variant` key. This means that only the variant tab's detail panel will call `function` part of `variant` part of `widgetGenerators['clinvar']`.
-
-For each level, three key-value pairs are required: `width`, `height`, and `function`. For `width`, use 280 as the smallest and an increment of 300. For `height`, use 80 as the smallest and an increment of 100. These two will define the size of the widget.
-
-`function` builds the content of the widget. `addInfoLine` is a convenience function you can use. It puts a div with the value of a column from the given row with a title of your choice. The syntax of this function is addInfoLine(div, row, `title`, `db_column_name`, tabName) and change `title` and `db_column_name`. `db_column_name` is the name of a column in the result sqlite3 file's `variant` or `gene` table, which is specified by `tabName` variable. The convention for `db_column_name` is `an annotator name + '__' + column name defined in the annotator's yml file`.
-
-If an external script/library is needed, use `$.getScript` jQuery function, as shown in the below example. Put this function at the top of the code.
-
-`$.getScript('/result/widgetfile/wgndex/cytoscape.js', function () {});`
+This method be used to run annotators with debuggers in most IDEs like VSCode, Spyder, or Jupyter.
