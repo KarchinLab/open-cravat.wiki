@@ -299,4 +299,4 @@ python3 md/annotators/example/example.py input.vcf.crv
 
 When run this way, the `.log` and `.err` files will be `input.vcf.crv.log` and `input.vcf.crv.err`.
 
-This method be used to run annotators with debuggers in most IDEs like VSCode, Spyder, or Jupyter.
+This method can be used to run annotators with debuggers in most IDEs like VSCode, Spyder, or Jupyter.
