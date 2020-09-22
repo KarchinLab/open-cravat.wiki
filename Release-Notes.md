@@ -1,3 +1,26 @@
+## 2.1.1
+
+September 17, 2020
+
+Core
+* OpenCRAVAT runs on Python 3.8 in Windows machine.
+* Module-specific options can be given to converter modules through `oc run`.
+* Improved the stability of downloading input files over the internet through `oc run http://...`.
+* Better error message when a result database file does not exist
+* Fixed a bug on converting the genomic positions the orientation of which is different between assemblies.
+* Fixed the number of unique input variants when multiple input files are given to `oc run`.
+
+GUI
+* Result SQLite files can be imported into the job table on GUI.
+* Jobs can be deleted even when an interactive result viewer is open for the same job.
+* Improved the UI of the report download section in the job table.
+
+Result Viewer
+* Fixed in-table, range and dropdown filters on result tables.
+
+Modules
+* Fixed the handling of variants without any sample in VCF-format input files.
+
 ## 2.1.0
 
 August 18, 2020
