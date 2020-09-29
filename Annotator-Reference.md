@@ -82,3 +82,37 @@ The sub-directory `data` contains the data source for the annotator. This can be
 Note that there is special support for a sqlite database which shares the name of the annotator module. In this case, a database connection and cursor are automatically opened in the `BaseConverter` of `annotate.py`. The connection and cursor are stored as `self.dbconn` and `self.cursosr` respectively. This functionality is intened to aid a primary use case where the data source is a single sqlite database. A developer can safely overwrite `self.dbconn` and `self.cursor` if they wish, albeit at the loss of the automatic functionality. 
 
 The developer should close any active database connections or file-handlers during the `cleanup` method of `annotate.py`. Automatically opened database connections will also be automatically closed.
+
+# Secondary Inputs
+
+Annotators can be piped together so that the output of one annotator can be used in the input of another annotator. This can be useful to create annotators that summarize groups of other annotators, or to use the data from another annotator in a query.
+
+For example, lets say we have data that is indexed on dbSNP rsID. We can make an annotator that depends on the dbsnp annotator, the use the rsID to lookup our values.
+
+Edit `annotator.yml` and add a secondary data source
+
+```yaml
+secondary_inputs:
+  dbsnp: {}
+```
+
+Now, in the `annotate` method of `annotator.py`, the `secondary_data` argument will contain data from dbSNP.
+
+```python
+secondary_data['dbsnp'][0]['snp']
+```
+
+We also want to make sure that users who install our annotator have dbsnp installed. Do do this, we need to add an install requirement to our annotator's config.
+
+```yaml
+requires:
+- dbsnp
+```
+If you need to require certain version of the secondary annotator, you can do so with boolean expressions similar to those in pip requirements.
+
+```text
+dbsnp==2.0.0
+dbsnp>=2.0.0
+dbsnp<2.0.0
+```
+Specifying a version is discouraged unless **absolutely needed**. OpenCRAVAT has very limited ability to resolve dependency issues between modules. [More information here.](https://en.wikipedia.org/wiki/Dependency_hell)
