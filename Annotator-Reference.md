@@ -87,32 +87,36 @@ The developer should close any active database connections or file-handlers duri
 
 Annotators can be piped together so that the output of one annotator can be used in the input of another annotator. This can be useful to create annotators that summarize groups of other annotators, or to use the data from another annotator in a query.
 
-For example, lets say we have data that is indexed on dbSNP rsID. We can make an annotator that depends on the dbsnp annotator, the use the rsID to lookup our values.
+For example, lets say we have data that is indexed on ClinVar IDs. We can make an annotator that depends on the clinvar annotator, then use the ID to lookup our values.
 
-Edit `annotator.yml` and add a secondary data source
+Edit `annotator.yml` and add a secondary data input.
 
 ```yaml
 secondary_inputs:
-  dbsnp: {}
+  clinvar: {}
 ```
 
-Now, in the `annotate` method of `annotator.py`, the `secondary_data` argument will contain data from dbSNP.
+Now, in the `annotate` method of `annotator.py`, the `secondary_data` argument will sometimes contain data from clinvar.
 
 ```python
-secondary_data['dbsnp'][0]['snp']
+if secondary_data['clinvar']:
+    clinvar_id = secondary_data['clinvar'][0]['id']
+else:
+    clinvar_id = None
 ```
 
-We also want to make sure that users who install our annotator have dbsnp installed. Do do this, we need to add an install requirement to our annotator's config.
+We also want to make sure that users who install our annotator have clinvar installed. Do do this, we need to add an install requirement to our annotator's config.
 
 ```yaml
 requires:
-- dbsnp
+- clinvar
 ```
-If you need to require certain version of the secondary annotator, you can do so with boolean expressions similar to those in pip requirements.
+
+If you need to require certain version of the secondary annotator, you can do so with boolean expressions similar to those in pip install.
 
 ```text
-dbsnp==2.0.0
-dbsnp>=2.0.0
-dbsnp<2.0.0
+clinvar==2.0.0
+clinvar>=2.0.0
+clinvar<2.0.0
 ```
-Specifying a version is discouraged unless **absolutely needed**. OpenCRAVAT has very limited ability to resolve dependency issues between modules. [More information here.](https://en.wikipedia.org/wiki/Dependency_hell)
+Specifying a version is discouraged unless **absolutely needed**. OpenCRAVAT has very limited ability to resolve dependency issues between modules.
