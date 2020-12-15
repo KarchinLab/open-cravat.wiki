@@ -3,12 +3,12 @@
 September 17, 2020
 
 Core
-* OpenCRAVAT runs on Python 3.8 in Windows machine.
-* Module-specific options can be given to converter modules through `oc run`.
+* OpenCRAVAT runs on Python 3.8 on Windows machines.
 * Improved the stability of downloading input files over the internet through `oc run http://...`.
-* Better error message when a result database file does not exist
+* Better error message when a result database file does not exist.
 * Fixed a bug on converting the genomic positions the orientation of which is different between assemblies.
 * Fixed the number of unique input variants when multiple input files are given to `oc run`.
+* Module-specific options can be given to converter modules through `oc run`.
 
 GUI
 * Result SQLite files can be imported into the job table on GUI.
