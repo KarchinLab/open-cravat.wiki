@@ -4,11 +4,13 @@ OpenCRAVAT can perform basic comparisons between case and control cohorts in a s
 
 ## Installing
 
-Simply install the `casecontrol` module. This module may not be available in older versions of OpenCRAVAT.
+Install the `casecontrol` module. This module may not be available in older versions of OpenCRAVAT.
 
 ```bash
 oc module install casecontrol
 ```
+
+Case/Control requires scipy to perform statistical tests. On most systems, this can be installed with `pip3 install scipy`, but consult the [scipy website](https://www.scipy.org/install.html) for more specific instructions.
 
 ## Running
 
@@ -23,6 +25,7 @@ sample_1    control
 
 Samples which are not in the cohorts file, or are assigned a cohort other than case or control, will not be included in the analysis.
 
+You will be notified if samples in the cohorts file cannot be found in the job. In some cases, this is because multiple input files were used. In that situation, the sample ID must be prefixed with the filename of the input it came from, and a double underscore. For example, a sample called `sample_0` from file `input.vcf` would become `input.vcf__sample_0`.
 ### Command line
 
 Run casecontrol in the command line by pointing the module to the cohorts file.
