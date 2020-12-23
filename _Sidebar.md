@@ -11,6 +11,8 @@
   * [Command line usage](./2.-Command-line-usage)
   * [Viewing Results](./3.-Viewing-Results)
   * [Variant Report](./OpenCRAVAT-Variant-Report)
+  * [Filter Tutorial](./Filter-Tutorial)
+  * [Case Control](./Case-Control)
 * [API](./API)
 * [Cloud](./Cloud)
 * [Update Instructions](./Update-Instructions)

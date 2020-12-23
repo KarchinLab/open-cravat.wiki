@@ -1,14 +1,49 @@
+## 2.2.0
+
+December 10, 2020
+
+Core
+* Improved format of `oc module ls -a`
+* `oc module info` with a non-existing module name will gracefully end.
+* Secondary input data will always be an empty list if it does not have any data.
+* `oc store publish` will ask for a password if missing.
+* `pyvcf` has been included in the installation requirement of OpenCRAVAT.
+* `oc module install` with a version number (`-v` option) will skip installation if the same version of the requested module(s) already exists on the user's system.
+* Reporters are now not run by default unless `reporter=` option is defined in `cravat.yml`.
+* Post-aggregators will be announced in the output of `oc run` only if they are run.
+* Fixed bugs related to doing `oc run` with an OpenCRAVAT result sqlite file.
+* An annotator can provide a list of supported chromosomes to the base annotator for more graceful handling of alternate chromosomes which the annotator does not cover.
+* `oc run --silent` will be more completely silent.
+* `oc run` with `--mp` option will enforce the correct number of processes for the gene mapper.
+* `oc run` and `oc report` can receive `--concise-report` option to tell reporters to produce reports only with the default columns defined by annotators.
+* Exact report file paths will be shown after `oc report`.
+* The versions of OpenCRAVAT, gene mapper, annotators, and reporters will be written to job log files with `oc run`.
+* `oc run` will stop if there is no valid input after the converter step.
+* Minor bug fixes.
+
+GUI
+* Case-control analysis option has been added.
+* In the multi-user mode, temporary passwords will be randomly generated.
+* If a job result cannot be viewed, a more graceful message will be shown.
+* Minor bug fixes.
+
+Result Viewer
+* Filters for a job can be exported into json files and then imported to another job's result with buttons on the Interactive Result Viewer.
+
+Modules
+* `casecontrol`, a case-control analysis module has been published.
+
 ## 2.1.1
 
 September 17, 2020
 
 Core
-* OpenCRAVAT runs on Python 3.8 in Windows machine.
-* Module-specific options can be given to converter modules through `oc run`.
+* OpenCRAVAT runs on Python 3.8 on Windows machines.
 * Improved the stability of downloading input files over the internet through `oc run http://...`.
-* Better error message when a result database file does not exist
+* Better error message when a result database file does not exist.
 * Fixed a bug on converting the genomic positions the orientation of which is different between assemblies.
 * Fixed the number of unique input variants when multiple input files are given to `oc run`.
+* Module-specific options can be given to converter modules through `oc run`.
 
 GUI
 * Result SQLite files can be imported into the job table on GUI.
